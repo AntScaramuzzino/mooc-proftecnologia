@@ -483,29 +483,19 @@
   function initModuleNav() {
     const navEl = document.querySelector('[data-modulo-nav]');
     if (!navEl) return;
-    const links = Array.from(document.querySelectorAll('.md-nav--primary .md-nav__link'))
-      .filter(a => {
-        const href = a.getAttribute('href') || '';
-        return href && href.match(/\d{2}-[a-z]/) && !href.startsWith('#');
-      });
-    let curIdx = -1;
-    const here = location.pathname.replace(/\/$/, '');
-    links.forEach((a, i) => {
-      const linkHref = (a.getAttribute('href') || '').replace(/\/$/, '');
-      if (linkHref && here.endsWith(linkHref)) curIdx = i;
-    });
-    const prev = navEl.querySelector('[data-prev]');
+    const moduli = (window.MOOC_MANIFEST && window.MOOC_MANIFEST.modules) || [];
+    const qui = moduli.findIndex(m => m.slug === currentModuleSlug());
+    if (qui < 0) return;
+    function collega(a, href, testo) {
+      if (!a) return;
+      a.href = href;
+      a.textContent = testo;
+      a.style.display = 'inline-block';
+    }
+    if (qui > 0) collega(navEl.querySelector('[data-prev]'), '../' + moduli[qui - 1].slug + '/index.html', '← Modulo ' + qui);
     const next = navEl.querySelector('[data-next]');
-    if (curIdx > 0 && prev) {
-      const a = links[curIdx - 1];
-      prev.href = a.getAttribute('href');
-      prev.style.display = 'inline-block';
-    }
-    if (curIdx >= 0 && curIdx < links.length - 1 && next) {
-      const a = links[curIdx + 1];
-      next.href = a.getAttribute('href');
-      next.style.display = 'inline-block';
-    }
+    if (qui < moduli.length - 1) collega(next, '../' + moduli[qui + 1].slug + '/index.html', 'Vai al modulo ' + (qui + 2) + ' →');
+    else collega(next, '../portfolio.html', 'Vai al portfolio →');
   }
 
   function ensureToolbar() {
