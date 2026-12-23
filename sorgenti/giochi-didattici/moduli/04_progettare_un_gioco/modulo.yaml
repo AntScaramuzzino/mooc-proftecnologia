@@ -11,3 +11,4 @@ in_classe: "Sperimentazione 2. Prova il prototipo con 4-6 studenti per 20-30 min
 risorse:
   - {nome: "Game Design Canvas: il progetto in sei passi", url: "https://www.proftecnologia.it/giochi/game-design"}
   - {nome: "Schede e modelli del corso, da stampare (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/schede-e-modelli.pdf"}
+prompt: "Questo è il brief del mio gioco: [incolla i cinque campi essenziali]. Comportati da collega critico: indica i punti in cui l'ipotesi non è verificabile o il contenuto non sta nella mossa. Per ogni punto dimmi cosa hai notato, perché è un problema, cosa proveresti. Non riscrivere il brief al posto mio."

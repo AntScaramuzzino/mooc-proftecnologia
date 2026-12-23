@@ -10,3 +10,4 @@ in_classe: "Condividi con la classe, in forma aggregata, che cosa è cambiato tr
 risorse:
   - {nome: "Kit di valutazione: cinque domande per ogni gioco (PDF)", url: "https://www.proftecnologia.it/giochi/kit-valutazione-giochi.pdf"}
   - {nome: "Rubriche e portfolio del corso in presenza (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/valutazione-e-portfolio.pdf"}
+prompt: "Risposte corrette della classe, sommate e anonime, prima e dopo un gioco: [incolla solo i numeri totali per domanda]. Aiutami a distinguere le conclusioni che questi dati sostengono da quelle che non permettono. Fammi notare i limiti: una sola classe, nessun gruppo di confronto."

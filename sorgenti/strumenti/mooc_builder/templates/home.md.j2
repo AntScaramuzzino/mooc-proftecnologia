@@ -6,38 +6,70 @@ hide:
 
 <div class="gs-hero" markdown="0">
 <div class="gs-hero-inner">
-<div class="gs-hero-eyebrow">Corso online per docenti di Tecnologia · Edizione {{ corso.anno }}</div>
-<h1 class="gs-hero-title">{{ corso.titolo }}</h1>
-<p class="gs-hero-sub">{{ corso.sottotitolo }}</p>
+<div class="gs-hero-eyebrow">MOOC · Docenti di Tecnologia · Edizione {{ corso.anno }}</div>
+<h1 class="gs-hero-title">{{ corso.slogan }}</h1>
+<p class="gs-hero-sub">{{ corso.titolo }}</p>
 <p class="gs-hero-desc">{{ corso.descrizione }}</p>
 <div class="gs-hero-cta">
-<a href="{{ modules[0].slug }}/index.html" class="gs-btn gs-btn-primary" id="inizia">Inizia dal modulo 1</a>
-<a href="#programma" class="gs-btn gs-btn-ghost">Vedi il programma</a>
+<a href="{{ modules[0].slug }}/index.html" class="gs-btn gs-btn-primary" id="inizia">Inizia dal Modulo 1 →</a>
+<a href="#programma" class="gs-btn gs-btn-ghost">Esplora il programma</a>
 </div>
 <div class="gs-hero-chips">
-<span class="gs-chip">Gratuito</span>
-<span class="gs-chip">Senza iscrizione</span>
-<span class="gs-chip">Al tuo ritmo</span>
+<span class="gs-chip">⏱ {{ corso.durata_ore }} ore</span>
+<span class="gs-chip">📚 {{ modules|length }} moduli</span>
+<span class="gs-chip">🎓 {% if corso.attestato_url %}Attestato{% else %}Quiz finale{% endif %}</span>
+<span class="gs-chip">🆓 Gratuito</span>
+<span class="gs-chip">📱 Self-paced</span>
 </div>
 </div>
 </div>
 
 <section class="gs-stats" markdown="0">
-<div class="gs-stat"><div class="gs-stat-num">{{ modules|length }}</div><div class="gs-stat-label">moduli</div></div>
-<div class="gs-stat"><div class="gs-stat-num">{{ corso.durata_ore }}</div><div class="gs-stat-label">ore circa<br>di studio online</div></div>
-<div class="gs-stat"><div class="gs-stat-num">{{ n_schede }}</div><div class="gs-stat-label">schede da compilare<br>per la tua classe</div></div>
-<div class="gs-stat"><div class="gs-stat-num">{{ n_domande }}</div><div class="gs-stat-label">domande di verifica<br>con spiegazione</div></div>
-<div class="gs-stat"><div class="gs-stat-num">60</div><div class="gs-stat-label">giochi del Book<br>tra cui scegliere</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ modules|length }}</div><div class="gs-stat-label">Moduli tematici<br>tutti self-paced</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ corso.durata_ore }}h</div><div class="gs-stat-label">Durata complessiva<br>di formazione</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ n_domande }}</div><div class="gs-stat-label">Domande di quiz<br>autovalutative</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ n_video or n_slide }}</div><div class="gs-stat-label">{% if n_video %}Video{% else %}Slide{% endif %}<br>del corso</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ n_termini }}</div><div class="gs-stat-label">Termini di glossario<br>interattivo</div></div>
 </section>
 
 <div class="overall-progress" id="mooc-progress" markdown="0">
-<h3 style="margin:0">Il tuo avanzamento</h3>
+<h3 style="margin:0">Il tuo avanzamento nel corso</h3>
 <div id="overall-progress-bar"><div id="overall-progress-fill" style="width:0%"></div></div>
 <div id="overall-progress-stats">0 di {{ modules|length }} moduli completati</div>
 </div>
 
 {{ homepage_extra }}
 
-<h2 id="programma">Programma</h2>
+<h2 id="programma">Programma del corso</h2>
 
-<div class="mooc-modules-grid" markdown="0">{% for m in modules %}<a class="mooc-module-card" href="{{ m.slug }}/index.html" data-modulo="{{ m.slug }}">{% if m.meta.figura %}<img class="mmc-img" src="assets/img/{{ m.meta.figura.file }}" alt="" width="960" height="540" loading="lazy">{% endif %}<div class="mmc-header"><div class="mmc-eyebrow">MODULO {{ loop.index }}</div><div class="mmc-duration">{{ m.meta.durata_minuti // 60 }}h{% if m.meta.durata_minuti % 60 %} {{ m.meta.durata_minuti % 60 }}m{% endif %}</div></div><div class="mmc-title">{{ m.meta.titolo.split(' — ')[-1] }}</div><div class="mmc-summary">{{ m.meta.sommario }}</div><div class="card-progress"><div class="card-progress-fill" style="width:0%"></div></div></a>{% endfor %}</div>
+<p class="gs-section-lead">{{ modules|length }} moduli costruiti intorno a domande della pratica didattica. Le schede si appoggiano una all'altra: conviene seguire l'ordine, con il tuo ritmo.</p>
+
+<div class="mooc-modules-grid" markdown="0">{% for m in modules %}<a class="mooc-module-card" href="{{ m.slug }}/index.html" data-modulo="{{ m.slug }}"><div class="mmc-header"><div class="mmc-eyebrow">MODULO {{ loop.index }}</div><div class="mmc-duration">{{ m.meta.durata_minuti // 60 }}h{% if m.meta.durata_minuti % 60 %} {{ m.meta.durata_minuti % 60 }}m{% endif %}</div></div><div class="mmc-title">{{ m.meta.titolo.split(' — ')[-1] }}</div><div class="mmc-summary">{{ m.meta.sommario }}</div><div class="card-progress"><div class="card-progress-fill" style="width:0%"></div></div><div class="mmc-cta">Apri il modulo →</div></a>{% endfor %}</div>
+
+<h2 id="contenuti">Cosa trovi in ogni modulo</h2>
+
+<div class="gs-features" markdown="0">
+{% for f in funzioni %}<div class="gs-feature"><div class="gs-feature-icon">{{ f[0] }}</div><h3>{{ f[1] }}</h3><p>{{ f[2] }}</p></div>
+{% endfor %}
+</div>
+
+<h2 id="credenziali">Cosa ottieni a fine corso</h2>
+
+<div class="gs-credentials" markdown="0">
+<div class="gs-cred-card"><div class="gs-cred-icon">🎓</div>
+{% if corso.attestato_url %}<h3>Attestato di partecipazione</h3><p>Superi il quiz finale ({{ finale.soglia }}/{{ finale.domande|length }} risposte corrette) e chiedi l'attestato, che ricevi via email.</p>
+{% else %}<h3>Quiz finale</h3><p>{{ finale.domande|length }} domande su tutti i moduli, superate con {{ finale.soglia }} risposte corrette. Alla fine vedi che cosa ripassare, modulo per modulo.</p>
+{% endif %}<div class="gs-cred-meta">Durata stimata: <strong>{{ corso.durata_ore }} ore</strong></div></div>
+<div class="gs-cred-card"><div class="gs-cred-icon">🧠</div><h3>Competenze acquisite</h3><p>Scegliere un gioco partendo dalla competenza, condurre la partita e il debriefing, progettare un gioco tuo, farne progettare uno alla classe e leggere i risultati.</p><div class="gs-cred-meta">In relazione con <strong>DigCompEdu</strong>, aree 4 e 5</div></div>
+<div class="gs-cred-card"><div class="gs-cred-icon">🛠️</div><h3>Toolkit pronto all'uso</h3><p>Il <a href="portfolio.html">portfolio</a> con le tue {{ n_schede }} schede compilate, più dispense, slide e schede vuote in PDF dalle risorse di ciascun modulo.</p><div class="gs-cred-meta">© {{ corso.anno }} <strong>{{ corso.autore }}</strong></div></div>
+</div>
+
+<div class="gs-final-cta" markdown="0">
+<h2>Pronto a iniziare?</h2>
+<p>{{ modules|length }} moduli, {{ corso.durata_ore }} ore, il tuo ritmo. Inizia dal primo modulo o salta direttamente a quello che ti interessa di più.</p>
+<div class="gs-final-cta-buttons">
+<a href="{{ modules[0].slug }}/index.html" class="gs-btn gs-btn-primary">▶ Inizia il MOOC</a>
+<a href="bibliografia.html" class="gs-btn gs-btn-ghost">📚 Bibliografia</a>
+<a href="about.html" class="gs-btn gs-btn-ghost">ℹ️ Informazioni</a>
+</div>
+</div>

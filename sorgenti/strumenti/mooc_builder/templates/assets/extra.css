@@ -634,6 +634,128 @@ h2.learn-card-header .headerlink { display: none; }
   font-weight: 500;
 }
 
+/* ============ SLIDE CAROUSEL ============ */
+.slide-carousel {
+  margin: 0;
+}
+.slide-stage {
+  background: #000;
+  border-radius: var(--c-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  margin: 1em auto;
+  overflow: hidden;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;     /* mantiene proporzione anche con immagini broken */
+}
+.slide-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;       /* NO crop, mantiene proporzioni */
+  cursor: zoom-in;
+  display: block;
+}
+/* Visual fallback se l'immagine è 0 bytes / broken */
+.slide-img[src]:not([src=""]) { background: transparent; }
+.slide-stage::before {
+  content: "Slide non disponibile";
+  position: absolute;
+  color: #94a3b8;
+  font-size: 0.95em;
+  letter-spacing: 0.05em;
+  z-index: 0;
+}
+.slide-stage { position: relative; }
+.slide-img { position: relative; z-index: 1; }
+.slide-img.hidden { display: none; }
+.slide-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.slide-counter {
+  font-size: 0.9em;
+  color: var(--c-text-muted);
+  font-weight: 500;
+}
+.slide-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+body.lightbox-open { overflow: hidden; }
+.slide-lightbox .lightbox-img {
+  max-width: 90vw;
+  max-height: 88vh;
+  display: block;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+  border-radius: 4px;
+  user-select: none;
+}
+.slide-lightbox .lightbox-prev,
+.slide-lightbox .lightbox-next,
+.slide-lightbox .lightbox-close {
+  position: absolute;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+  cursor: pointer;
+  border-radius: 50%;
+  font-weight: 400;
+  line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s, transform 0.05s;
+}
+.slide-lightbox .lightbox-prev:hover,
+.slide-lightbox .lightbox-next:hover,
+.slide-lightbox .lightbox-close:hover { background: rgba(255,255,255,0.22); }
+.slide-lightbox .lightbox-prev:active,
+.slide-lightbox .lightbox-next:active,
+.slide-lightbox .lightbox-close:active { transform: scale(0.95); }
+.slide-lightbox .lightbox-prev[disabled],
+.slide-lightbox .lightbox-next[disabled] { opacity: 0.3; cursor: not-allowed; }
+.slide-lightbox .lightbox-prev,
+.slide-lightbox .lightbox-next {
+  top: 50%; transform: translateY(-50%);
+  width: 56px; height: 56px;
+  font-size: 2.4em;
+  padding-bottom: 4px;
+}
+.slide-lightbox .lightbox-prev { left: 24px; }
+.slide-lightbox .lightbox-next { right: 24px; }
+.slide-lightbox .lightbox-close {
+  top: 18px; right: 18px;
+  width: 44px; height: 44px;
+  font-size: 1.8em;
+  padding-bottom: 3px;
+}
+.slide-lightbox .lightbox-counter {
+  position: absolute;
+  bottom: 18px; left: 50%; transform: translateX(-50%);
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.95em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+@media (max-width: 600px) {
+  .slide-lightbox .lightbox-prev,
+  .slide-lightbox .lightbox-next { width: 44px; height: 44px; font-size: 1.8em; }
+  .slide-lightbox .lightbox-prev { left: 8px; }
+  .slide-lightbox .lightbox-next { right: 8px; }
+}
+
 /* ============ TOOLBAR FISSA (font-size + auth) ============ */
 /* Strisica unica posizionata SOTTO il main header di MkDocs Material,
    per evitare conflitti con search/hamburger. */
@@ -694,6 +816,130 @@ h2.learn-card-header .headerlink { display: none; }
 [data-md-color-scheme="slate"] .mooc-fs-toggle {
   background: #1f2937; border-color: #374151;
 }
+
+/* ============ VIDEOTUTORIAL GRID ============ */
+/* SEMPRE 3 colonne su tutti gli schermi non-mobile.
+   !important per blindare contro regole concorrenti / cache CSS. */
+.videotutorial-grid,
+.md-typeset .videotutorial-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-flow: row;
+  gap: 0.8em;
+  margin: 1em 0;
+  width: 100%;
+}
+.vt-card { min-width: 0; }   /* evita push out-of-grid */
+.vt-embed { min-width: 0; }
+@media (max-width: 560px) {
+  .videotutorial-grid,
+  .md-typeset .videotutorial-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1em;
+  }
+}
+.vt-card {
+  background: var(--c-bg);
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.15s, transform 0.05s;
+  box-shadow: var(--c-shadow-sm);
+}
+.vt-card:hover {
+  box-shadow: var(--c-shadow-md);
+}
+.vt-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.vt-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.vt-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #94a3b8;
+}
+.vt-placeholder-icon {
+  font-size: 3em;
+  opacity: 0.5;
+  filter: grayscale(0.6);
+}
+.vt-placeholder-text {
+  font-size: 0.95em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.vt-card-placeholder {
+  opacity: 0.85;
+}
+.vt-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px 12px;
+}
+.vt-num {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  background: var(--c-primary);
+  color: white;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.72em;
+}
+.vt-text { flex: 1; min-width: 0; }
+.vt-title {
+  display: block;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--c-text);
+  margin-bottom: 3px;
+  line-height: 1.3;
+  /* Max 2 righe per il titolo */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vt-desc {
+  margin: 0 0 5px;
+  font-size: 0.75em;
+  color: var(--c-text-muted);
+  line-height: 1.4;
+  /* Limita a 2 righe per stare compatte nelle card strette */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.vt-duration {
+  font-size: 0.72em;
+  color: var(--c-text-light);
+  font-weight: 500;
+}
+[data-md-color-scheme="slate"] .vt-card {
+  background: #1f2937;
+  border-color: #374151;
+}
+[data-md-color-scheme="slate"] .vt-title { color: #f3f4f6; }
+[data-md-color-scheme="slate"] .vt-desc { color: #cbd5e1; }
+[data-md-color-scheme="slate"] .vt-duration { color: #94a3b8; }
 
 /* ============ GLOSSARIO ============ */
 .glossario {
@@ -1002,6 +1248,305 @@ h2.learn-card-header .headerlink { display: none; }
   .flashcards-display { height: 200px; }
   .module-nav { flex-direction: column; }
   .module-nav a { width: 100%; text-align: center; }
+}
+
+/* ============ QUIZ FINALE — GATE / LUCCHETTO ============ */
+.quiz-gate { max-width: 720px; margin: 1.6em auto; }
+.quiz-gate .gate-locked,
+.quiz-gate .gate-unlocked {
+  background: var(--c-bg);
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius-md);
+  padding: 2.4em 2em;
+  text-align: center;
+}
+.quiz-gate .gate-unlocked { display: none; }
+.quiz-gate.unlocked .gate-locked { display: none; }
+.quiz-gate.unlocked .gate-unlocked { display: block; }
+
+.lock-icon, .unlock-icon {
+  font-size: 4em;
+  line-height: 1;
+  margin-bottom: 0.4em;
+  filter: grayscale(20%);
+}
+.unlock-icon { animation: bounce 0.6s ease; }
+@keyframes bounce {
+  0% { transform: scale(0.5); opacity: 0; }
+  60% { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.quiz-gate h2 {
+  margin: 0.4em 0 0.8em 0;
+  font-size: 1.5em;
+  color: var(--c-text);
+  text-align: center;
+}
+.gate-locked p, .gate-locked ul { text-align: left; }
+
+.gate-progress {
+  margin: 1.8em 0;
+  background: var(--c-bg-card-soft);
+  padding: 1em 1.2em;
+  border-radius: var(--c-radius-sm);
+}
+.gate-progress-bar {
+  height: 10px;
+  background: white;
+  border: 1px solid var(--c-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.gate-progress-fill {
+  height: 100%;
+  background: var(--c-primary);
+  transition: width 0.5s ease;
+  width: 0%;
+}
+.gate-progress-stats {
+  margin-top: 0.6em;
+  font-size: 0.9em;
+  color: var(--c-text-muted);
+  font-weight: 600;
+}
+
+.gate-missing {
+  text-align: left;
+  list-style: none;
+  padding: 0;
+  margin: 1em 0;
+}
+.gate-missing li {
+  padding: 0.5em 0.9em;
+  margin: 0.3em 0;
+  background: var(--c-bg-card-soft);
+  border-radius: var(--c-radius-sm);
+  font-size: 0.92em;
+  border-left: 3px solid #cf222e;
+}
+.gate-missing li.done {
+  border-left-color: var(--c-success);
+  background: var(--c-success-bg);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+.gate-missing li::before {
+  content: "○ ";
+  color: #cf222e;
+  font-weight: bold;
+  margin-right: 0.4em;
+}
+.gate-missing li.done::before {
+  content: "✓ ";
+  color: var(--c-success);
+}
+
+.gate-unlocked p, .gate-unlocked ul { text-align: left; }
+.gate-unlocked strong { color: var(--c-primary); }
+
+.gate-cta { text-align: center; margin: 2em 0 1em 0; }
+.gate-button {
+  font-size: 1.1em !important;
+  padding: 0.85em 2em !important;
+}
+
+/* Le icone lucchetto/🎓 del quiz finale sono gestite dinamicamente dal JS
+   in buildCustomSidebar(): non servono ::before CSS per evitare il doppio. */
+
+/* ============ AUTH BOX (dentro .mooc-toolbar) ============ */
+.mooc-auth-box {
+  display: flex; align-items: center; gap: 8px;
+}
+.mooc-auth-box .auth-user {
+  display: flex; align-items: center; gap: 6px;
+  background: white; border: 1px solid var(--c-border);
+  border-radius: 999px; padding: 3px 4px 3px 4px;
+  box-shadow: var(--c-shadow-md);
+  font-size: 0.82em;
+  height: 32px;
+}
+.mooc-auth-box .auth-user img,
+.mooc-auth-box .auth-avatar-fallback {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--c-primary); color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.8em;
+  flex-shrink: 0;
+}
+.mooc-auth-box .auth-user img { object-fit: cover; }
+.mooc-auth-box .auth-name {
+  max-width: 140px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-weight: 600; color: var(--c-text);
+  padding: 0 4px;
+}
+@media (max-width: 500px) {
+  .mooc-auth-box .auth-name { max-width: 70px; font-size: 0.85em; }
+}
+.mooc-auth-box .auth-edit,
+.mooc-auth-box .auth-reset,
+.mooc-auth-box .auth-logout {
+  background: transparent; border: 0; cursor: pointer;
+  color: var(--c-text-muted); font-size: 0.9em;
+  line-height: 1; padding: 5px 7px;
+  border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+.mooc-auth-box .auth-edit:hover { background: var(--c-bg-soft); color: var(--c-primary); }
+.mooc-auth-box .auth-reset:hover { background: #FFF4E0; color: #D97706; }
+.mooc-auth-box .auth-logout:hover { color: #c81f1f; }
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-user {
+  background: #1f2937; border-color: #374151;
+}
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-name { color: #f3f4f6; }
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-edit,
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-reset { color: #cbd5e1; }
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-edit:hover { background: #374151; }
+[data-md-color-scheme="slate"] .mooc-auth-box .auth-reset:hover { background: #4b3a1f; color: #fbbf24; }
+.mooc-auth-box .auth-signin {
+  background: var(--c-primary); color: white;
+  border: 0; border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.85em; font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--c-shadow-sm);
+}
+.mooc-auth-box .auth-signin:hover { background: var(--c-primary-dark); }
+
+/* ============ MODALE IDENTIFICAZIONE CORSISTA ============ */
+.mooc-user-modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(3px);
+  z-index: 10000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  animation: mum-fade-in 0.2s ease;
+}
+body.mooc-modal-open { overflow: hidden; }
+@keyframes mum-fade-in { from { opacity: 0; } to { opacity: 1; } }
+.mooc-user-modal {
+  background: var(--c-bg-card, white);
+  color: var(--c-text);
+  border-radius: var(--c-radius-lg, 12px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  max-width: 520px; width: 100%;
+  padding: 32px 32px 24px;
+  animation: mum-pop-in 0.22s cubic-bezier(.2,.9,.3,1.2);
+}
+@keyframes mum-pop-in {
+  from { transform: scale(0.95) translateY(8px); opacity: 0; }
+  to { transform: scale(1) translateY(0); opacity: 1; }
+}
+.mooc-user-modal h2 {
+  margin: 0 0 12px;
+  font-size: 1.5em; font-weight: 700;
+  color: var(--c-text);
+}
+.mooc-user-modal p {
+  color: var(--c-text-muted);
+  font-size: 0.95em;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+.mooc-user-modal form { display: flex; flex-direction: column; gap: 14px; }
+.mooc-user-modal label {
+  display: flex; flex-direction: column; gap: 6px;
+  font-size: 0.88em; font-weight: 600;
+  color: var(--c-text);
+}
+.mooc-user-modal input {
+  font: inherit; font-weight: 400;
+  padding: 10px 12px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius-md, 8px);
+  background: var(--c-bg);
+  color: var(--c-text);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.mooc-user-modal input:focus {
+  border-color: var(--c-primary);
+  box-shadow: 0 0 0 3px rgba(0, 86, 210, 0.15);
+}
+.mooc-user-modal .mum-err {
+  color: #c81f1f; font-size: 0.88em; font-weight: 500;
+  min-height: 1em;
+}
+.mooc-user-modal .mum-actions {
+  display: flex; justify-content: flex-end; gap: 10px;
+  margin-top: 4px;
+}
+.mooc-user-modal .mum-actions button {
+  font: inherit; font-weight: 600;
+  padding: 10px 18px;
+  border-radius: var(--c-radius-md, 8px);
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.15s, transform 0.05s;
+}
+.mooc-user-modal .mum-actions button:active { transform: translateY(1px); }
+.mooc-user-modal .mum-submit {
+  background: var(--c-primary); color: white;
+}
+.mooc-user-modal .mum-submit:hover { background: var(--c-primary-dark); }
+.mooc-user-modal .mum-cancel {
+  background: transparent; color: var(--c-text-muted);
+  border-color: var(--c-border);
+}
+.mooc-user-modal .mum-cancel:hover { background: var(--c-bg-soft); }
+.mooc-user-modal .mum-privacy {
+  margin-top: 18px;
+  font-size: 0.8em;
+  color: var(--c-text-light);
+  border-top: 1px solid var(--c-border);
+  padding-top: 12px;
+}
+
+/* ============ Quiz Finale: blocco dati corsista ============ */
+.gate-user-info { margin: 16px 0; }
+.gate-user-card {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 12px 16px;
+  background: var(--c-primary-light, #E7F1FE);
+  border-left: 4px solid var(--c-primary);
+  border-radius: var(--c-radius-md, 8px);
+  font-size: 0.95em;
+}
+.gate-user-card.gate-user-missing {
+  background: #FFF4E0; border-left-color: #D97706;
+}
+.gate-user-card .gate-user-school { color: var(--c-text-muted); }
+.gate-user-card .gate-user-edit {
+  background: transparent; border: 1px solid var(--c-primary);
+  color: var(--c-primary);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.85em; font-weight: 600;
+  cursor: pointer; margin-left: auto;
+}
+.gate-user-card .gate-user-edit:hover { background: var(--c-primary); color: white; }
+.gate-user-note {
+  font-size: 0.85em;
+  color: var(--c-text-muted);
+  margin: 8px 0 0;
+}
+
+/* Theme scuro: modale */
+[data-md-color-scheme="slate"] .mooc-user-modal {
+  background: #1f2937;
+  color: #f3f4f6;
+}
+[data-md-color-scheme="slate"] .mooc-user-modal h2 { color: #f3f4f6; }
+[data-md-color-scheme="slate"] .mooc-user-modal p { color: #cbd5e1; }
+[data-md-color-scheme="slate"] .mooc-user-modal label { color: #f3f4f6; }
+[data-md-color-scheme="slate"] .mooc-user-modal input {
+  background: #111827; border-color: #374151; color: #f3f4f6;
+}
+[data-md-color-scheme="slate"] .mooc-user-modal .mum-privacy {
+  color: #94a3b8; border-color: #374151;
 }
 
 /* ============================================================
@@ -1537,6 +2082,167 @@ h2.learn-card-header .headerlink { display: none; }
 }
 
 /* ============================================================
+   PROMPT LAB — bottone fluttuante + drawer per provare prompt
+   ============================================================ */
+.mooc-pl-fab {
+  position: fixed;
+  bottom: 24px; right: 24px;
+  z-index: 9970;
+  background: linear-gradient(135deg, var(--c-primary) 0%, #6B4FE0 100%);
+  color: white;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 20px 12px 16px;
+  font-size: 0.95em;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 6px 24px rgba(0, 86, 210, 0.35);
+  transition: transform 0.15s, box-shadow 0.15s, opacity 0.15s;
+}
+.mooc-pl-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 86, 210, 0.45);
+}
+.mooc-pl-fab:active { transform: translateY(0); }
+.mooc-pl-fab.hidden { opacity: 0; pointer-events: none; transform: scale(0.8); }
+@media (max-width: 600px) {
+  .mooc-pl-fab-label { display: none; }
+  .mooc-pl-fab { padding: 12px; }
+}
+
+.mooc-pl-drawer {
+  position: fixed;
+  bottom: 24px; right: 24px;
+  z-index: 9971;
+  width: 400px; max-width: calc(100vw - 32px);
+  background: white;
+  border-radius: var(--c-radius-lg);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+  padding: 18px 18px 16px;
+  transform: scale(0.85) translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: bottom right;
+  transition: transform 0.22s cubic-bezier(.2,.9,.3,1.2), opacity 0.18s;
+}
+.mooc-pl-drawer.open {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+.mooc-pl-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 0.4em;
+}
+.mooc-pl-header h3 {
+  margin: 0; font-size: 1.1em; font-weight: 700;
+  color: var(--c-text);
+}
+.mooc-pl-close {
+  background: transparent; border: 0; cursor: pointer;
+  font-size: 1.5em; line-height: 1; color: var(--c-text-muted);
+  padding: 2px 8px; border-radius: 999px;
+}
+.mooc-pl-close:hover { background: var(--c-bg-soft); color: var(--c-text); }
+.mooc-pl-hint {
+  font-size: 0.82em;
+  color: var(--c-text-muted);
+  line-height: 1.45;
+  margin: 0 0 10px;
+}
+.mooc-pl-hint kbd {
+  background: var(--c-bg-soft);
+  border: 1px solid var(--c-border);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 0.85em;
+  font-family: ui-monospace, monospace;
+}
+.mooc-pl-ta {
+  width: 100%;
+  font: inherit;
+  font-size: 0.9em;
+  line-height: 1.4;
+  border: 1.5px solid var(--c-border);
+  border-radius: var(--c-radius-sm);
+  padding: 10px 12px;
+  resize: vertical;
+  min-height: 100px;
+  background: var(--c-bg);
+  color: var(--c-text);
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s;
+}
+.mooc-pl-ta:focus { border-color: var(--c-primary); }
+.mooc-pl-actions {
+  display: flex; flex-direction: column; gap: 6px;
+  margin-top: 12px;
+}
+.mooc-pl-actions-sec {
+  display: flex; gap: 6px;
+  margin-top: 8px;
+  border-top: 1px solid var(--c-border);
+  padding-top: 8px;
+}
+.mooc-pl-go {
+  border: 0;
+  border-radius: var(--c-radius-sm);
+  padding: 9px 14px;
+  font: inherit;
+  font-size: 0.9em;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  text-align: left;
+  transition: opacity 0.12s, transform 0.05s;
+}
+.mooc-pl-go:hover { opacity: 0.92; }
+.mooc-pl-go:active { transform: translateY(1px); }
+.mooc-pl-go-gemini  { background: linear-gradient(90deg, #4796E6 0%, #6B4FE0 100%); }
+.mooc-pl-go-gpt     { background: #10A37F; }
+.mooc-pl-go-claude  { background: #D97757; }
+.mooc-pl-copy,
+.mooc-pl-clear {
+  flex: 1;
+  background: transparent;
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius-sm);
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 0.82em;
+  color: var(--c-text-muted);
+  cursor: pointer;
+}
+.mooc-pl-copy:hover,
+.mooc-pl-clear:hover { background: var(--c-bg-soft); color: var(--c-text); }
+.mooc-pl-footer {
+  margin: 10px 0 0;
+  font-size: 0.74em;
+  color: var(--c-text-light);
+}
+
+/* Dark mode */
+[data-md-color-scheme="slate"] .mooc-pl-drawer {
+  background: #1f2937;
+  color: #f3f4f6;
+}
+[data-md-color-scheme="slate"] .mooc-pl-header h3 { color: #f3f4f6; }
+[data-md-color-scheme="slate"] .mooc-pl-hint { color: #cbd5e1; }
+[data-md-color-scheme="slate"] .mooc-pl-ta {
+  background: #111827; border-color: #374151; color: #f3f4f6;
+}
+[data-md-color-scheme="slate"] .mooc-pl-copy,
+[data-md-color-scheme="slate"] .mooc-pl-clear {
+  color: #cbd5e1; border-color: #374151;
+}
+[data-md-color-scheme="slate"] .mooc-pl-actions-sec { border-color: #374151; }
+[data-md-color-scheme="slate"] .mooc-pl-footer { color: #94a3b8; }
+
+/* ============================================================
    OTTIMIZZAZIONI MOBILE (≤ 768px)
    ============================================================ */
 @media (max-width: 768px) {
@@ -1699,7 +2405,15 @@ h2.learn-card-header .headerlink { display: none; }
 }
 
 
+/* ===== Wiki IA a scuola — stile bottone header ===== */
+.mmc-wiki-link { opacity: 0.8; transition: opacity .2s; }
+.mmc-wiki-link:hover { opacity: 1; }
+.mmc-wiki-link svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
+
 /* ===================== DURABLE FIX: infografiche + popup non clippato ===================== */
+/* Infografiche/slide a piena larghezza e intere (no riquadro 16:9) */
+.slide-stage{aspect-ratio:auto !important;min-height:0 !important;background:transparent !important;overflow:visible !important;display:block !important}
+.slide-img{width:100% !important;height:auto !important;max-height:none !important;border-radius:8px;border:1px solid var(--c-border,#E5E5E5)}
 /* Popup glossario non clippato dalle tabelle: ::after disattivato, popup #gloss-pop fixed (vedi extra.js) */
 .g-term::after{content:none !important;}
 #gloss-pop{position:fixed;z-index:1000;max-width:320px;background:var(--c-text,#1F1F1F);color:#fff;padding:.7em .9em;border-radius:6px;font-size:.86em;line-height:1.45;font-weight:400;box-shadow:0 6px 24px rgba(0,0,0,.28);pointer-events:none;opacity:0;visibility:hidden;transition:opacity .15s;white-space:normal;text-align:left}

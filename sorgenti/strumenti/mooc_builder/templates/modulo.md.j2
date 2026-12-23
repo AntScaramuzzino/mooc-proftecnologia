@@ -3,15 +3,16 @@ description: "{{ m.sommario }}"
 title: "{{ m.titolo }}"
 ---
 
-<div class="course-page-header" data-modulo="{{ slug }}">
+<div class="course-page-header" data-modulo="{{ slug }}"{% if m.prompt %} data-prompt="{{ m.prompt|e }}"{% endif %}>
   <div class="cph-eyebrow">MODULO {{ idx if idx else "" }}</div>
   <h1 class="cph-title">{{ m.titolo.split(' — ')[-1] }}</h1>
 {% if m.sommario %}
   <p class="cph-summary">{{ m.sommario }}</p>
 {% endif %}
   <div class="cph-meta">
-{% if m.durata_minuti %}    <span class="cph-meta-item"><strong>{{ m.durata_minuti }} min</strong></span>
-{% endif %}    <span class="cph-meta-item"><span data-read></span></span>
+{% if m.durata_minuti %}    <span class="cph-meta-item">⏱ <strong>{{ m.durata_minuti }} min</strong></span>
+{% endif %}    <span class="cph-meta-item">📖 <span data-read></span></span>
+    <span class="cph-meta-item"><strong>{{ n_elementi }}</strong> elementi di apprendimento</span>
   </div>
 </div>
 
@@ -30,15 +31,61 @@ title: "{{ m.titolo }}"
 </div>
 {% endif %}
 
+{% if has_audio %}
 <div class="learn-card" markdown="1">
 
-## Guarda · Dispensa { .learn-card-header #leggere-dispensa }
+## Ascoltare · Podcast { .learn-card-header #ascoltare-podcast }
+
+<div class="learn-card-body" markdown="1">
+
+Il modulo da ascoltare, anche lontano dallo schermo.
+
+<audio controls preload="none" style="width:100%;margin-top:0.6em">
+  <source src="{{ audio_file }}" type="{% if audio_file.endswith('.m4a') %}audio/mp4{% elif audio_file.endswith('.wav') %}audio/wav{% else %}audio/mpeg{% endif %}">
+</audio>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if slide %}
+<div class="learn-card" markdown="1">
+
+## Guardare · Slide { .learn-card-header #guardare-slide }
+
+<div class="learn-card-body" markdown="1">
+
+Le idee del modulo in {{ slide|length }} slide. Usa le frecce per scorrere, clicca sull'immagine per ingrandire.
+
+<div class="slide-carousel" data-modulo="{{ slug }}" markdown="0"><div class="slide-stage">{% for s in slide %}<img src="slide/{{ s.file }}" class="slide-img{% if not loop.first %} hidden{% endif %}" data-index="{{ loop.index0 }}" width="1600" height="900" alt="Slide {{ loop.index }} di {{ slide|length }}: {{ s.testo }}" loading="{% if loop.first %}eager{% else %}lazy{% endif %}" decoding="async" fetchpriority="{% if loop.first %}high{% else %}low{% endif %}">{% endfor %}</div><div class="slide-controls"><button class="learn-btn slide-prev" aria-label="Slide precedente">← Precedente</button><span class="slide-counter"><span class="slide-current">1</span> / <span class="slide-total">{{ slide|length }}</span></span><button class="learn-btn slide-next" aria-label="Slide successiva">Successiva →</button></div></div>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if videotutorial %}
+<div class="learn-card" markdown="1">
+
+## Vedere · Video tutorial { .learn-card-header #video-tutorial }
+
+<div class="learn-card-body" markdown="1">
+
+Video tutorial di approfondimento. Guardali in ordine o salta a quello che ti interessa.
+
+<div class="videotutorial-grid" data-modulo="{{ slug }}" markdown="0">{% for v in videotutorial %}<div class="vt-card{% if v.youtube_id and v.youtube_id.startswith('PLACEHOLDER') %} vt-card-placeholder{% endif %}"><div class="vt-embed">{% if v.youtube_id and not v.youtube_id.startswith('PLACEHOLDER') %}<iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube_id }}?enablejsapi=1&rel=0{% if v.start %}&start={{ v.start }}{% endif %}" title="{{ v.titolo|default('Video tutorial ' ~ loop.index) }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>{% else %}<div class="vt-placeholder"><div class="vt-placeholder-icon">🎬</div><div class="vt-placeholder-text">Video in arrivo</div></div>{% endif %}</div><div class="vt-meta"><span class="vt-num">{{ loop.index }}</span><div class="vt-text"><strong class="vt-title">{{ v.titolo|default('Video ' ~ loop.index) }}</strong>{% if v.descrizione %}<p class="vt-desc">{{ v.descrizione }}</p>{% endif %}{% if v.durata %}<span class="vt-duration">⏱ {{ v.durata }}</span>{% endif %}</div></div></div>{% endfor %}</div>
+
+</div>
+
+</div>
+{% endif %}
+
+<div class="learn-card" markdown="1">
+
+## Leggere · Dispensa { .learn-card-header #leggere-dispensa }
 
 <div class="learn-card-body" markdown="1" data-reading-content>
-
-{% if m.figura %}
-<figure class="fig-gioco" markdown="0"><img src="../assets/img/{{ m.figura.file }}" alt="{{ m.figura.alt }}" width="960" height="540"><figcaption>{{ m.figura.alt.replace('Schermata del gioco ', '') }}, dal catalogo dei giochi del Book ProfTecnologIA.</figcaption></figure>
-{% endif %}
 
 {{ dispensa }}
 
@@ -49,7 +96,7 @@ title: "{{ m.titolo }}"
 {% if lab.esercizi %}
 <div class="learn-card" markdown="1">
 
-## Prova · Esercizi { .learn-card-header #provare-esercizi }
+## Provare · Esercizi { .learn-card-header #provare-esercizi }
 
 <div class="learn-card-body" markdown="1">
 
@@ -63,7 +110,7 @@ title: "{{ m.titolo }}"
 {% if lab.scheda %}
 <div class="learn-card" markdown="1">
 
-## Costruisci · Scheda { .learn-card-header #costruire-scheda }
+## Costruire · Scheda { .learn-card-header #costruire-scheda }
 
 <div class="learn-card-body" markdown="1">
 
@@ -79,13 +126,13 @@ title: "{{ m.titolo }}"
 {% if quiz and quiz.domande %}
 <div class="learn-card" markdown="1">
 
-## Verifica · Quiz { .learn-card-header #verificare-quiz }
+## Verificare · Quiz { .learn-card-header #verificare-quiz }
 
 <div class="learn-card-body" markdown="1">
 
-Cinque situazioni da decidere, su una pagina a parte. Dopo la verifica trovi la spiegazione di ogni risposta.
+Il quiz è in una **pagina separata**, per rispondere senza cercare nella dispensa. Dopo la verifica trovi la spiegazione di ogni risposta.
 
-<a href="quiz.html" class="learn-btn learn-btn-primary" style="margin-top:0.6em">Apri il quiz ({{ quiz.domande|length }} domande) →</a>
+<a href="quiz.html" class="learn-btn learn-btn-primary" style="margin-top:0.6em">📝 Apri il quiz ({{ quiz.domande|length }} domande) →</a>
 
 <p style="font-size:0.85em;color:var(--c-text-muted);margin-top:0.8em">Soglia di superamento: 60% di risposte corrette. Puoi riprovare se non passi al primo tentativo.</p>
 
@@ -97,7 +144,7 @@ Cinque situazioni da decidere, su una pagina a parte. Dopo la verifica trovi la 
 {% if flashcards and flashcards.carte %}
 <div class="learn-card" markdown="1">
 
-## Ripassa · Flashcard { .learn-card-header #ripassare-flashcard }
+## Ripassare · Flashcard { .learn-card-header #ripassare-flashcard }
 
 <div class="learn-card-body" markdown="1">
 
@@ -110,35 +157,19 @@ Rispondi a mente, poi gira la carta.
 </div>
 {% endif %}
 
-{% if glossario and glossario.termini %}
+{% if risorse or m.in_classe or m.risorse %}
 <div class="learn-card" markdown="1">
 
-## Consulta · Glossario { .learn-card-header #consultare-glossario }
+## Scaricare · Risorse { .learn-card-header #scaricare-risorse }
 
 <div class="learn-card-body" markdown="1">
 
-<dl class="glossario">
-{% for t in glossario.termini %}
-<div class="glossario-item">
-  <dt>{{ t.termine }}</dt>
-  <dd>{{ t.definizione }}</dd>
-</div>
+{% for r in risorse %}- [{{ r.nome }}](risorse/{{ r.file }}){ download }
 {% endfor %}
-</dl>
 
-</div>
-
-</div>
+{% if m.in_classe %}
+**In classe (facoltativo).** {{ m.in_classe }}
 {% endif %}
-
-{% if m.in_classe or m.risorse %}
-<div class="learn-card" markdown="1">
-
-## In classe { .learn-card-header #in-classe }
-
-<div class="learn-card-body" markdown="1">
-
-{{ m.in_classe }}
 
 {% for r in m.risorse %}- [{{ r.nome }}]({{ r.url }}){ target="_blank" rel="noopener" }
 {% endfor %}

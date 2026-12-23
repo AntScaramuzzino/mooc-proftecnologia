@@ -10,3 +10,4 @@ in_classe: "Facoltativa. Conduci con la tua classe una lezione del corso «Diven
 risorse:
   - {nome: "Corso ragazzi «Diventa game designer»", url: "https://www.proftecnologia.it/giochi/corso/ragazzi"}
   - {nome: "Griglia per valutare il prototipo degli studenti (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-ragazzi/griglia-prototipo.pdf"}
+prompt: "Devo adattare questa griglia per valutare i giochi progettati da studenti di [classe]: collegamento con l'argomento, regole comprensibili, ciclo che funziona, modifica motivata. Per ogni riga scrivi due esempi osservabili, con parole che un ragazzo di 11-14 anni capisce."

@@ -4,17 +4,17 @@ A docenti di Tecnologia della secondaria di primo grado. Non serve saper program
 
 ## Come si studia
 
-Ogni modulo ha cinque passi: obiettivo, dispensa, esercizi, una scheda da compilare, un quiz. La durata indicata è una stima dello studio online. Il lavoro in classe è a parte, ed è facoltativo: per ogni attività c'è un'alternativa con i colleghi.
+Ogni modulo ha le stesse parti: obiettivi, slide, dispensa, esercizi, una scheda da compilare, quiz, flashcard e risorse in PDF. Quando hai completato i sei moduli si apre il [quiz finale](quiz-finale.md). Il lavoro in classe è a parte, ed è facoltativo: per ogni attività c'è un'alternativa con i colleghi.
 
-Consigliamo l'ordine dal modulo 1 al 6, perché le schede si appoggiano alle precedenti. Nulla è bloccato: puoi aprire il modulo che ti serve.
+Consigliamo l'ordine dal modulo 1 al 6, perché le schede si appoggiano alle precedenti. I moduli sono tutti aperti: puoi cominciare da quello che ti serve.
 
 ## Corso online e corso in presenza
 
-Esiste anche la [versione in presenza di 25 ore](https://www.proftecnologia.it/giochi/corso/insegnanti), con incontri, conduzione simulata tra colleghi e sperimentazione in classe. Questo corso online ne riprende i contenuti e li adatta allo studio individuale. Non la sostituisce e non rilascia un attestato.
+Esiste anche la [versione in presenza di 25 ore](https://www.proftecnologia.it/giochi/corso/insegnanti), con incontri, conduzione simulata tra colleghi e sperimentazione in classe. Questo corso online ne riprende i contenuti e li adatta allo studio individuale. Non la sostituisce e, per ora, non rilascia un attestato.
 
 ## I tuoi dati
 
-Il corso non chiede nome, email o iscrizione. Avanzamento, risposte e schede restano nel browser che stai usando e non vengono inviati a nessuno. Per questo:
+Non c'è iscrizione. Al primo accesso puoi scrivere nome, email e scuola, oppure continuare senza: servono solo a intestare il portfolio. Dati, avanzamento, risposte e schede restano nel browser che stai usando e non vengono inviati a nessuno. Il pulsante «Prova il prompt» apre un assistente di intelligenza artificiale in un'altra finestra: gli arriva solo il testo che scrivi lì. Per questo:
 
 - se cambi dispositivo, esporta le schede dalla pagina [Il mio portfolio](portfolio.md) e importale su quello nuovo;
 - se cancelli i dati del browser, le perdi: ogni tanto salvane una copia;

@@ -361,7 +361,8 @@
         });
       }
       function disegna() {
-        corpo.replaceChildren(...sezioni().map(s => el('article', { class: 'pf-scheda' + (s.parti.length ? '' : ' vuota') },
+        const u = window.MOOC && window.MOOC.utente();
+        corpo.replaceChildren(...(u && u.name ? [el('p', { class: 'pf-autore' }, u.name + (u.school ? ', ' + u.school : ''))] : []), ...sezioni().map(s => el('article', { class: 'pf-scheda' + (s.parti.length ? '' : ' vuota') },
           el('p', { class: 'cph-eyebrow' }, s.modulo.split(' — ')[0].toUpperCase()),
           el('h2', {}, s.scheda.titolo),
           s.parti.length ? s.parti.map(z => [el('h3', {}, z.titolo), el('dl', {}, z.campi.map(c => [el('dt', {}, c.label), el('dd', {}, c.righe.map(r => el('div', {}, r)))]))])
@@ -399,8 +400,80 @@
     });
   }
 
+  // ================= QUIZ FINALE =================
+  function finale() {
+    const box = document.getElementById('domande-finali');
+    if (!box) return;
+    const K = CORSO + ':quiz-finale';
+    const domande = [...box.querySelectorAll('.quiz-question')];
+    const soglia = Number(box.dataset.soglia);
+    const trova = c => box.querySelector(c);
+    const [verifica, riprova, punti, avviso, esito] = ['.quiz-check', '.quiz-retry', '.quiz-score', '#finale-avviso', '#finale-esito'].map(trova);
+    const scelta = d => d.querySelector('input:checked');
+    const giusta = d => { const s = scelta(d); return !!s && s.value === d.dataset.correct; };
+
+    function superato(r) {
+      const attestato = box.dataset.attestato;
+      return [
+        el('h2', {}, 'Quiz finale superato'),
+        el('p', {}, 'Hai risposto bene a ' + r.punti + ' domande su ' + domande.length + ', il ' + new Date(r.data).toLocaleDateString('it-IT') + '.'),
+        el('p', { class: 'finale-azioni' },
+          attestato && el('a', { class: 'learn-btn learn-btn-primary', href: attestato, target: '_blank', rel: 'noopener' }, 'Chiedi l’attestato →'),
+          el('a', { class: 'learn-btn', href: 'portfolio.html' }, 'Apri il portfolio'))];
+    }
+
+    verifica.addEventListener('click', () => {
+      const vuote = domande.filter(d => !scelta(d));
+      if (vuote.length) {
+        avviso.textContent = vuote.length === 1 ? 'Manca una risposta.' : 'Mancano ' + vuote.length + ' risposte.';
+        vuote[0].scrollIntoView({ block: 'center' });
+        vuote[0].querySelector('input').focus({ preventScroll: true });
+        return;
+      }
+      avviso.textContent = '';
+      const moduli = {};
+      domande.forEach(d => {
+        const ok = giusta(d), m = moduli[d.dataset.modulo] = moduli[d.dataset.modulo] || { ok: 0, su: 0 };
+        m.su++; if (ok) m.ok++;
+        d.querySelectorAll('input').forEach(i => {
+          i.disabled = true;
+          i.closest('label').classList.toggle('correct-pick', i.value === d.dataset.correct);
+          i.closest('label').classList.toggle('wrong-pick', i.checked && !ok);
+        });
+        const f = d.querySelector('.quiz-feedback');
+        f.style.display = 'block';
+        f.classList.toggle('correct', ok); f.classList.toggle('wrong', !ok);
+        d.querySelector('.quiz-result').textContent = ok ? '✓ Corretto' : '✗ Non corretto: la risposta giusta è evidenziata';
+      });
+      const n = domande.filter(giusta).length, r = { punti: n, data: Date.now() };
+      punti.textContent = 'Punteggio: ' + n + ' / ' + domande.length;
+      punti.style.display = 'inline-block';
+      verifica.style.display = 'none'; riprova.style.display = 'inline-block';
+      if (n >= soglia) scrivi(K, r);
+      const deboli = Object.entries(moduli).filter(([, m]) => m.ok < m.su);
+      const slug = i => window.MOOC_MANIFEST.modules[i - 1].slug;
+      esito.replaceChildren(...(n >= soglia ? superato(r) : [el('h2', {}, 'Non ancora'), el('p', {}, 'Servono ' + soglia + ' risposte corrette. Riguarda i moduli qui sotto e riprova quando vuoi.')]),
+        ...(deboli.length ? [el('h3', {}, 'Da ripassare'), el('ul', {}, deboli.map(([i, m]) => el('li', {}, el('a', { href: slug(i) + '/index.html' }, 'Modulo ' + i), ': ' + m.ok + ' giuste su ' + m.su)))] : []));
+      esito.scrollIntoView({ block: 'center' });
+    });
+
+    riprova.addEventListener('click', () => {
+      domande.forEach(d => {
+        d.querySelectorAll('input').forEach(i => { i.disabled = false; i.checked = false; i.closest('label').classList.remove('correct-pick', 'wrong-pick'); });
+        d.querySelector('.quiz-feedback').style.display = 'none';
+      });
+      esito.replaceChildren();
+      punti.style.display = riprova.style.display = 'none'; verifica.style.display = 'inline-block';
+      domande[0].scrollIntoView({ block: 'center' });
+    });
+
+    const prima = leggi(K);
+    if (prima.punti >= soglia) esito.replaceChildren(...superato(prima));
+  }
+
   function avvia() {
     portfolio();
+    finale();
     const src = document.getElementById('lab-dati');
     if (!src) return;
     const dati = JSON.parse(src.textContent);

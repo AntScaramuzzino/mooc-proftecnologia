@@ -10,3 +10,4 @@ obiettivi:
 in_classe: "Prova la variante con la classe e annota che cosa cambia rispetto alla prima partita: un comportamento nuovo, uno che sparisce."
 risorse:
   - {nome: "Game Design Lab: glossario delle meccaniche, profili, tavola periodica", url: "https://www.proftecnologia.it/giochi/game-design"}
+prompt: "Queste sono le regole di un gioco didattico: [incolla le regole]. Elenca le meccaniche che riconosci, dalla mossa più ripetuta. Poi proponi tre varianti che cambiano una sola regola ciascuna e, per ognuna, l'effetto che dovrei osservare in classe."

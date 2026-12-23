@@ -1,0 +1,28 @@
+- {tipo: copertina}
+- tipo: tabella
+  titolo: "Tre strade per avere un gioco"
+  colonne: ["Strada", "Quando conviene"]
+  righe: [["Usare", "La mossa più ripetuta esercita già la MC"], ["Adattare", "La struttura va bene, contenuti o durata no"], ["Progettare", "Nessun gioco tocca la MC, o vuoi far progettare la classe"]]
+- {tipo: frase, sopra: "Il brief", titolo: "Una pagina che descrive il gioco prima di costruirlo.", nota: "È il disegno quotato del gioco: decide le misure prima di tagliare il materiale."}
+- tipo: passi
+  titolo: "I cinque campi essenziali"
+  voci: [["Competenza", "Codice e titolo della MC"], ["Frase obiettivo", "«Voglio che lo studente cominci a…»"], ["Errore tipico", "Quello che il gioco deve far emergere"], ["Ipotesi", "Se fa X capisce Y: lo vediamo da…"], ["Integrazione", "Se tolgo la MC, il gioco non regge"]]
+- tipo: esempio
+  titolo: "Il podere: un brief ricostruito"
+  img: il-podere.webp
+  voci: ["**Obiettivo:** cominciare a pianificare le colture su più anni.", "**Errore tipico:** la monocoltura, che rende subito e poi crolla.", "**Segnale:** una leguminosa prima di una coltura che consuma azoto."]
+- {tipo: frase, sopra: "L'errore si progetta", titolo: "Un gioco che non fa mai sbagliare non insegna niente.", nota: "L'errore deve emergere presto, avere una conseguenza visibile e potersi correggere."}
+- tipo: passi
+  titolo: "Perché il primo prototipo è di carta"
+  voci: [["Veloce", "Una regola si corregge con una penna"], ["Economico", "Buttare un mazzo di carte non costa niente"], ["Onesto", "Niente animazioni a coprire una meccanica debole"]]
+- tipo: passi
+  titolo: "La prova delle 3 estranee"
+  voci: [["Tre persone", "Non conoscono il gioco"], ["Solo regole scritte", "Leggono e giocano"], ["Il designer tace", "Guarda e annota"], ["Ogni dubbio", "È un difetto delle regole"]]
+- tipo: griglia
+  titolo: "Controllo di qualità in dieci domande"
+  voci: ["Chiarezza nel primo minuto", "Integrazione con la MC", "Feedback dopo l'errore", "Almeno due strategie", "Un'idea nuova alla volta", "Aiuto che si ritira", "Premi che nominano capacità", "Solo ciò che serve a decidere", "Accessibilità", "Riflessione finale sulla MC"]
+- tipo: passi
+  titolo: "Un feedback che serve"
+  voci: [["Cosa", "Al secondo turno due giocatori si sono fermati"], ["Perché", "La regola sullo scambio è nella pagina dei punteggi"], ["Cosa provare", "Spostarla nel paragrafo del turno"]]
+  nota: "Sul gioco, mai sulla persona."
+- {tipo: frase, sopra: "Da portare via", titolo: "Il gioco è un'ipotesi, e l'ipotesi si mette alla prova.", nota: "Adesso: la scheda «Brief, prototipo e prova»."}

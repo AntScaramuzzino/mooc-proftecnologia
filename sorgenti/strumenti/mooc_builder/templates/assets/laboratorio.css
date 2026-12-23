@@ -1,13 +1,14 @@
-/* Esercizi, schede e portfolio */
-.md-typeset .mooc-modules-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+/* Esercizi, schede, portfolio e quiz finale */
+@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 200 900; font-display: swap; src: url(font/source-sans-3-latin-wght-normal.woff2) format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-style: italic; font-weight: 200 900; font-display: swap; src: url(font/source-sans-3-latin-wght-italic.woff2) format("woff2"); }
+.finale-azioni { display: flex; flex-wrap: wrap; gap: .8em; }
+.md-typeset .finale-esito h2 { margin-top: 1em; }
+.slide-stage .slide-img { height: auto; }
+.pf-autore { font-size: 1.15em; font-weight: 600; }
 .md-main { background: var(--c-bg); }
 .md-search__input::placeholder { color: #4B5563; opacity: 1; }
 .md-search__form { background: var(--c-bg-card-soft) !important; }
 .md-typeset table:not([class]) { font-size: .95em; }
-.fig-gioco { margin: 0 0 1.6em !important; width: 100% !important; max-width: none; }
-.fig-gioco img { width: 100%; height: auto; border-radius: var(--c-radius-md); border: 1px solid var(--c-border); display: block; }
-.md-typeset .fig-gioco figcaption { max-width: none; margin: .5em 0 0; font-style: normal; font-size: .86em; color: var(--c-text-muted); text-align: left; }
-.mmc-img { width: calc(100% + 2.8em); max-width: none !important; height: auto; margin: -1.4em -1.4em 1em; display: block; border-radius: var(--c-radius-md) var(--c-radius-md) 0 0; }
 
 .lab-es, .lab-sez { margin: 2em 0 0; }
 .md-typeset .lab-tit { font-size: 1.15em; font-weight: 700; margin: 0 0 .4em; color: var(--c-text); }
@@ -108,3 +109,5 @@
 [data-md-color-scheme="slate"] .md-search__input::placeholder, [data-md-color-scheme="slate"] .gloss-search::placeholder { color: #B0B6C8; opacity: 1; }
 [data-md-color-scheme="slate"] .md-search__icon[for=__search] { color: #B0B6C8; }
 @media print { .pf-scheda h3 { break-after: avoid; } }
+[data-md-color-scheme="slate"] .mmc-cta { color: #7FB0FF; }
+.mooc-user-modal .mum-form label + label { margin-top: .9em; }

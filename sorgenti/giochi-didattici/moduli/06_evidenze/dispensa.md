@@ -145,7 +145,7 @@ un gioco migliore o per un esercizio che faccia meglio lo stesso lavoro (modulo 
 
 ## 6.5 Il portfolio di evidenze e i 90 giorni dopo
 
-Il corso non si valuta con un quiz, ma con un **portfolio di evidenze**: la raccolta dei
+I quiz controllano i concetti. Quello che sapete fare lo mostra un **portfolio di evidenze**: la raccolta dei
 materiali prodotti e delle prove raccolte in classe. Dentro ci sono la scheda di scelta del
 gioco, il piano di regia, la scomposizione e la variante, il brief e il prototipo, la griglia
 adattata per i giochi degli studenti, i dati aggregati e la decisione motivata.

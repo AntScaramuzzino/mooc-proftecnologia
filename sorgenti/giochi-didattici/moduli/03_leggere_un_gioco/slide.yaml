@@ -1,0 +1,28 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Quando una partita va bene, o va male, quale regola l'ha prodotto?", nota: "Dal «è piaciuto» al «perché ha funzionato»."}
+- tipo: tabella
+  titolo: "Game Design Lab: le famiglie di meccaniche"
+  colonne: ["Famiglia", "Che cosa raccoglie"]
+  righe: [["Fondamenti", "Gli elementi di base che ogni gioco ha"], ["Motori di gioco", "I meccanismi che fanno girare la partita"], ["Premi", "Come il gioco riconosce i risultati"], ["Persuasive", "Ciò che spinge a un comportamento: da usare con cautela"]]
+  nota: "In più: Da tavolo, Librogame, Gamification. Ogni carta ha un codice e un pittogramma."
+- tipo: tabella
+  titolo: "Non tutti giocano per la stessa ragione"
+  colonne: ["Un profilo", "L'altro capo dell'asse"]
+  righe: [["Pensatore: capire come funziona", "Pragmatico: fare e vedere il risultato"], ["Metodico: regole chiare", "Esteta: libertà di esplorare"], ["Individualista: mettersi alla prova", "Altruista: il bene del gruppo"]]
+- {tipo: frase, sopra: "Tavola periodica e molecole", titolo: "Un gioco è una molecola: pochi elementi, legati in un certo modo.", nota: "In un gioco didattico almeno un elemento porta il contenuto della MC."}
+- tipo: passi
+  titolo: "Dal comportamento alla regola"
+  voci: [["Osservo", "Un fatto visto in classe, non un'impressione"], ["Risalgo", "Quale regola lo ha reso possibile o necessario?"], ["Controllo", "Quel comportamento esercita la MC?"]]
+- tipo: esempio
+  titolo: "Il quadro guasto, scomposto"
+  img: quadro-guasto.webp
+  voci: ["**Informazione divisa tra ruoli:** obbliga a usare le parole della MC.", "**Misure a pagamento:** obbligano a ragionare per esclusione.", "**Effetto:** la legge di Ohm diventa uno strumento per decidere."]
+- tipo: confronto
+  titolo: "Tema e meccanica non sono la stessa cosa"
+  a: {titolo: "Il tema", voci: ["L'ambientazione", "Una centrale, un podere, una valle"]}
+  b: {titolo: "La meccanica", voci: ["La regola che produce le scelte", "La prova dell'integrazione si fa qui"]}
+- {tipo: frase, sopra: "La variante", titolo: "Si cambia una regola, e una sola.", nota: "Come in un esperimento: se ne cambio tre, non so quale ha funzionato."}
+- tipo: passi
+  titolo: "Il controllo etico della variante"
+  voci: [["Niente fretta o classifiche", "«Vince la più veloce» le introduce entrambe"], ["Nessuno resta fermo", "Niente eliminazioni"], ["Non solo colore", "Serve anche una forma, una scritta o un simbolo"], ["Un ruolo per tutti", "Che ciascuno possa svolgere"]]
+- {tipo: frase, sopra: "Da portare via", titolo: "Che cosa produce questa regola? E se la cambiassi?", nota: "Il docente regista non subisce il gioco: lo regola."}

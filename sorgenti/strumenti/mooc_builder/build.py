@@ -182,7 +182,9 @@ def render_module(env, module: dict, output_dir: Path, idx: int = 0):
         if ris_out.exists():
             shutil.rmtree(ris_out)
         shutil.copytree(module["risorse_dir"], ris_out)
-        risorse_list = [p.name for p in sorted(module["risorse_dir"].iterdir()) if p.is_file()]
+        risorse_list = [
+            {"file": p.name, "nome": f"{p.stem.replace('-', ' ').capitalize()} ({p.suffix[1:].upper()}, {max(1, round(p.stat().st_size / 1024))} KB)"}
+            for p in sorted(module["risorse_dir"].iterdir()) if p.is_file()]
     else:
         risorse_list = []
 
@@ -193,7 +195,9 @@ def render_module(env, module: dict, output_dir: Path, idx: int = 0):
         if sl_out.exists():
             shutil.rmtree(sl_out)
         shutil.copytree(module["slide_dir"], sl_out)
+        testi = [t.get("titolo") or module["meta"]["titolo"] for t in load_yaml(module["path"] / "slide.yaml") or []]
         slide_list = [p.name for p in sorted(module["slide_dir"].iterdir()) if p.is_file() and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")]
+        slide_list = [{"file": f, "testo": testi[i] if i < len(testi) else module["meta"]["titolo"]} for i, f in enumerate(slide_list)]
 
     # Dati di esercizi e scheda, letti da assets/laboratorio.js (su una riga sola, per Markdown)
     lab_json = json.dumps(module["laboratorio"], ensure_ascii=False, default=str).replace("</", "<\\/")
@@ -211,6 +215,7 @@ def render_module(env, module: dict, output_dir: Path, idx: int = 0):
         glossario=module["glossario"],
         lab=module["laboratorio"],
         lab_json=lab_json,
+        n_elementi=len(attivita(module)),
         risorse=risorse_list,
         slide=slide_list,
         videotutorial=module.get("videotutorial") or [],
@@ -229,6 +234,24 @@ def render_module(env, module: dict, output_dir: Path, idx: int = 0):
         (mod_out / "quiz.md").write_text(quiz_md, encoding="utf-8")
 
 
+def funzioni_del_corso(modules: list) -> list:
+    """Riquadri «Cosa trovi in ogni modulo»: solo ciò che il corso contiene davvero."""
+    ha = lambda f: any(f(m) for m in modules)
+    voci = [
+        (True, "📖", "Dispensa", "Il testo del modulo, con le parole chiave spiegate sul posto."),
+        (ha(lambda m: m["has_audio"]), "🎧", "Podcast", "Il modulo da ascoltare, anche lontano dallo schermo."),
+        (ha(lambda m: m["slide_dir"]), "🖼️", "Slide", "Le idee del modulo in poche immagini, da sfogliare e ingrandire."),
+        (ha(lambda m: m["videotutorial"]), "▶️", "Video tutorial", "Video scelti per approfondire i temi del modulo."),
+        (ha(lambda m: m["laboratorio"].get("esercizi")), "🎲", "Esercizi", "Un gioco da provare e casi da decidere, con una spiegazione per ogni risposta."),
+        (ha(lambda m: m["laboratorio"].get("scheda")), "📝", "Scheda", "Un documento per la tua classe, che entra nel portfolio."),
+        (ha(lambda m: m["quiz"]), "❓", "Quiz", "5 domande autovalutative con feedback immediato e spiegazioni."),
+        (ha(lambda m: m["flashcards"]), "🃏", "Flashcard", "Carte interattive per ripassare i concetti chiave."),
+        (ha(lambda m: m["glossario"]), "📚", "Glossario", "I termini del corso, con la definizione a portata di clic."),
+        (ha(lambda m: m["risorse_dir"]), "⬇️", "Risorse", "Dispensa, slide e scheda vuota in PDF, da scaricare e stampare."),
+    ]
+    return [v[1:] for v in voci if v[0]]
+
+
 def render_homepage(env, corso: dict, modules: list, output_dir: Path):
     tmpl = env.get_template("home.md.j2")
     home_md_path = output_dir.parent / "homepage.md"
@@ -239,6 +262,10 @@ def render_homepage(env, corso: dict, modules: list, output_dir: Path):
         corso=corso, modules=modules, homepage_extra=homepage_extra,
         n_domande=sum(len(m["quiz"].get("domande", [])) for m in modules),
         n_termini=len(termini_del_corso(modules)),
+        n_slide=sum(len(list(m["slide_dir"].iterdir())) for m in modules if m["slide_dir"]),
+        n_video=sum(len(m["videotutorial"]) for m in modules),
+        funzioni=funzioni_del_corso(modules),
+        finale=load_yaml(output_dir.parent / "quiz-finale.yaml"),
         n_schede=sum(1 for m in modules if m["laboratorio"].get("scheda")),
     )
     (output_dir / "index.md").write_text(md, encoding="utf-8")
@@ -257,7 +284,9 @@ def termini_del_corso(modules: list) -> list:
 def render_pagine_comuni(env, modules: list, output_dir: Path):
     """Glossario completo e portfolio (le schede compilate, lette dal browser)."""
     (output_dir / "glossario.md").write_text(
-        env.get_template("glossario.md.j2").render(termini=termini_del_corso(modules)), encoding="utf-8")
+        env.get_template("glossario.md.j2").render(
+            termini=termini_del_corso(modules),
+            lettere=sorted({t["termine"][0].upper() for t in termini_del_corso(modules)})), encoding="utf-8")
     (output_dir / "portfolio.md").write_text(
         env.get_template("portfolio.md.j2").render(), encoding="utf-8")
     schede = [
@@ -267,50 +296,47 @@ def render_pagine_comuni(env, modules: list, output_dir: Path):
     (output_dir / "assets" / "schede.json").write_text(json.dumps(schede, ensure_ascii=False), encoding="utf-8")
 
 
-def render_about(env, corso: dict, output_dir: Path):
+def render_about(env, corso: dict, modules: list, output_dir: Path):
     tmpl = env.get_template("about.md.j2")
     about_path = output_dir.parent / "about.md"
     about_extra = ""
     if about_path.exists():
         about_extra = about_path.read_text(encoding="utf-8")
-    md = tmpl.render(corso=corso, about_extra=about_extra)
+    md = tmpl.render(corso=corso, modules=modules, about_extra=about_extra)
     (output_dir / "about.md").write_text(md, encoding="utf-8")
 
 
-def write_manifest(corso_id: str, modules: list, output_dir: Path, has_bibliografia: bool = False, has_quiz_finale: bool = False):
+def attivita(m: dict) -> list:
+    """Attività di un modulo, nell'ordine della pagina."""
+    lab = m["laboratorio"]
+    voci = [
+        (m["has_audio"], {"id": "ascoltare-podcast", "label": "Ascoltare · Podcast"}),
+        (m["slide_dir"], {"id": "guardare-slide", "label": "Guardare · Slide"}),
+        (m["videotutorial"], {"id": "video-tutorial", "label": "Vedere · Video tutorial"}),
+        (m["has_dispensa"], {"id": "leggere-dispensa", "label": "Leggere · Dispensa"}),
+        (lab.get("esercizi"), {"id": "provare-esercizi", "label": "Provare · Esercizi"}),
+        (lab.get("scheda"), {"id": "costruire-scheda", "label": "Costruire · Scheda"}),
+        # Quiz in sotto-pagina dedicata: href esplicito invece dell'ancora
+        (m["quiz"].get("domande"), {"id": "verificare-quiz", "label": "Verificare · Quiz", "href": "quiz.html"}),
+        (m["flashcards"].get("carte"), {"id": "ripassare-flashcard", "label": "Ripassare · Flashcard"}),
+        (m["risorse_dir"], {"id": "scaricare-risorse", "label": "Scaricare · Risorse"}),
+    ]
+    return [v for c, v in voci if c]
+
+
+def write_manifest(corso_id: str, modules: list, output_dir: Path, has_bibliografia: bool = False, has_quiz_finale: bool = False, attestato: bool = False):
     """Scrive assets/manifest.js con lista moduli + items per la sidebar collassabile."""
     import json as _json
     items_data = []
     for m in modules:
         slug = m["slug"]
         title = m["meta"].get("titolo", m["id"])
-        mod_items = []
-        if m["has_audio"]:
-            mod_items.append({"id": "ascoltare-podcast", "label": "Ascoltare · Podcast"})
-        if m.get("slide_dir"):
-            mod_items.append({"id": "guardare-slide", "label": "Guardare · Slide"})
-        if m.get("videotutorial"):
-            mod_items.append({"id": "video-tutorial", "label": "Vedere · Video tutorial"})
-        if m["has_dispensa"]:
-            mod_items.append({"id": "leggere-dispensa", "label": "Guarda · Dispensa"})
-        if m["laboratorio"].get("esercizi"):
-            mod_items.append({"id": "provare-esercizi", "label": "Prova · Esercizi"})
-        if m["laboratorio"].get("scheda"):
-            mod_items.append({"id": "costruire-scheda", "label": "Costruisci · Scheda"})
-        if m["quiz"] and m["quiz"].get("domande"):
-            # Quiz in sotto-pagina dedicata: usa href esplicito invece dell'anchor di default.
-            mod_items.append({"id": "verificare-quiz", "label": "Verifica · Quiz", "href": "quiz.html"})
-        if m["flashcards"] and m["flashcards"].get("carte"):
-            mod_items.append({"id": "ripassare-flashcard", "label": "Ripassa · Flashcard"})
-        if m["glossario"] and m["glossario"].get("termini"):
-            mod_items.append({"id": "consultare-glossario", "label": "Consulta · Glossario"})
-        if m["risorse_dir"]:
-            mod_items.append({"id": "scaricare-risorse", "label": "Scaricare · Risorse"})
-        items_data.append({"slug": slug, "title": title, "items": mod_items})
+        items_data.append({"slug": slug, "title": title, "items": attivita(m)})
     manifest = {
         "corso": corso_id,
         "hasGlossario": True,
         "hasPortfolio": True,
+        "attestato": attestato,
         "modules": items_data,
         "hasBibliografia": has_bibliografia,
         "hasQuizFinale": has_quiz_finale,
@@ -332,25 +358,26 @@ def render_bibliografia(corso: dict, output_dir: Path) -> bool:
     return True
 
 
-def render_quiz_finale(corso: dict, output_dir: Path) -> bool:
-    """Copia quiz-finale.md (se presente) in docs/. Ritorna True se esiste."""
-    src = output_dir.parent / "quiz-finale.md"
-    if not src.exists():
+def render_quiz_finale(env, corso: dict, modules: list, output_dir: Path) -> bool:
+    """Pagina del quiz finale, da quiz-finale.yaml. Ritorna True se esiste."""
+    finale = load_yaml(output_dir.parent / "quiz-finale.yaml")
+    if not finale:
         return False
-    (output_dir / "quiz-finale.md").write_text(src.read_text(encoding="utf-8"), encoding="utf-8")
+    (output_dir / "quiz-finale.md").write_text(
+        env.get_template("quiz-finale.md.j2").render(corso=corso, modules=modules, finale=finale), encoding="utf-8")
     return True
 
 
 def render_mkdocs_config(corso: dict, modules: list, output_dir: Path, has_bibliografia: bool = False, has_quiz_finale: bool = False):
     """Generates mkdocs.yml at the root of the build output."""
     nav = [{"Home": "index.md"}]
-    for m in modules:
+    for i, m in enumerate(modules, start=1):
         mod_title = m["meta"].get("titolo", m["id"])
         if m.get("quiz") and m["quiz"].get("domande"):
             # Modulo con sotto-pagine: index + quiz
             nav.append({mod_title: [
-                {"Modulo": f"{m['slug']}/index.md"},
-                {"Quiz": f"{m['slug']}/quiz.md"},
+                {mod_title: f"{m['slug']}/index.md"},
+                {f"Quiz del modulo {i}": f"{m['slug']}/quiz.md"},
             ]})
         else:
             nav.append({mod_title: f"{m['slug']}/index.md"})
@@ -388,13 +415,12 @@ def render_mkdocs_config(corso: dict, modules: list, output_dir: Path, has_bibli
             "logo": "assets/img/icona.svg",
             "features": [
                 "navigation.indexes",
-                "navigation.top", "navigation.tracking",
+                "navigation.top", "navigation.tracking", "navigation.footer",
                 "content.code.copy", "content.tabs.link",
                 "toc.follow",
                 "search.suggest", "search.highlight",
             ],
         },
-        "extra": {"generator": False},
         "extra_css": ["assets/extra.css", "assets/laboratorio.css"],
         "extra_javascript": ["assets/manifest.js", "assets/extra.js", "assets/laboratorio.js"],
         "markdown_extensions": [
@@ -461,17 +487,18 @@ def build_mooc(corso_dir: Path, output_dir: Path) -> Path:
     render_homepage(env, corso, modules, docs_dir)
     for i, m in enumerate(modules, start=1):
         render_module(env, m, docs_dir, idx=i)
-    render_about(env, corso, docs_dir)
+    render_about(env, corso, modules, docs_dir)
     has_biblio = render_bibliografia(corso, docs_dir)
-    has_quiz = render_quiz_finale(corso, docs_dir)
+    has_quiz = render_quiz_finale(env, corso, modules, docs_dir)
     copy_assets(docs_dir)
     if (corso_dir / "img").exists():
-        shutil.copytree(corso_dir / "img", docs_dir / "assets" / "img")
+        # le schermate servono solo a materiali.py: nel sito vanno le icone
+        shutil.copytree(corso_dir / "img", docs_dir / "assets" / "img", ignore=shutil.ignore_patterns("*.webp"))
     if (corso_dir / "dati").exists():
         for f in (corso_dir / "dati").iterdir():
             shutil.copy(f, docs_dir / "assets" / f.name)
     render_pagine_comuni(env, modules, docs_dir)
-    write_manifest(corso.get("id") or corso_dir.name, modules, docs_dir, has_bibliografia=has_biblio, has_quiz_finale=has_quiz)
+    write_manifest(corso.get("id") or corso_dir.name, modules, docs_dir, has_bibliografia=has_biblio, has_quiz_finale=has_quiz, attestato=bool(corso.get("attestato_url")))
     render_mkdocs_config(corso, modules, docs_dir, has_bibliografia=has_biblio, has_quiz_finale=has_quiz)
 
     # Build con MkDocs
