@@ -1,0 +1,12 @@
+id: giochi-didattici
+titolo: "Giocare per imparare la Tecnologia"
+sottotitolo: "Scegliere, condurre e progettare giochi didattici"
+slogan: "Porta il gioco nella lezione, con metodo."
+descrizione: "Corso online gratuito per docenti di Tecnologia della secondaria di primo grado. Scegli un gioco per un argomento del tuo programma, lo conduci in classe con una regia, ne leggi l'effetto e costruisci il prototipo di un gioco tuo."
+autore: "Antonio Scaramuzzino"
+anno: 2026
+durata_ore: 9
+# Indirizzo del modulo per chiedere l'attestato. Finché è vuoto il corso non ne parla.
+attestato_url: ""
+lingua: it
+url: "https://mooc.proftecnologia.it/giochi-didattici/"

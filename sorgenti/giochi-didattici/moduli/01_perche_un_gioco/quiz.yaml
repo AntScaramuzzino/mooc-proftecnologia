@@ -1,0 +1,41 @@
+domande:
+  - testo: "In un gioco dell'oca sui metalli si tira il dado, si avanza e si risponde a una domanda; se si sbaglia si torna indietro. Che cosa dice la prova dell'integrazione?"
+    opzioni:
+      - "Il gioco è integrato, perché tutte le domande riguardano i metalli"
+      - "È un quiz travestito: senza le domande si gioca lo stesso"
+      - "Dipende da quante domande ci sono nel mazzo"
+      - "È integrato, purché chi sbaglia torni davvero indietro"
+    corretta: 1
+    spiegazione: "La mossa ripetuta è tirare il dado, e resta identica anche senza i metalli. Il contenuto è un pedaggio, non il motore del gioco."
+  - testo: "Nel modello MDA, che cosa scrive direttamente chi progetta il gioco?"
+    opzioni:
+      - "Le estetiche, cioè le esperienze che il giocatore vive"
+      - "Le dinamiche, cioè i comportamenti che nascono in partita"
+      - "Le meccaniche, cioè le regole"
+      - "Tutti e tre i livelli, nello stesso modo"
+    corretta: 2
+    spiegazione: "Il designer controlla solo le regole. Comportamenti ed esperienze si ottengono, e si verificano giocando."
+  - testo: "Hai una sola ora. La partita dura 45 minuti e le prove prima e dopo circa 5 minuti ciascuna. Che cosa fai?"
+    opzioni:
+      - "Salto il debriefing: la partita è la parte che insegna"
+      - "Gioco lo stesso e chiudo con un voto veloce sulla partita"
+      - "Spiego le regole in un minuto e recupero così il debriefing"
+      - "Distribuisco il lavoro su due lezioni o scelgo un gioco più breve"
+    corretta: 3
+    spiegazione: "Senza 10-15 minuti di debriefing l'esperienza resta confusa. Meglio spezzare, rimandare o cambiare gioco che giocare senza chiudere."
+  - testo: "Che cosa ci permettono di dire le meta-analisi sui giochi didattici?"
+    opzioni:
+      - "In media danno risultati positivi, e il modo in cui il gioco è progettato fa differenza"
+      - "Ogni gioco didattico migliora i risultati della classe"
+      - "Un gioco rende sempre più di una lezione frontale"
+      - "I giochi servono alla motivazione ma non all'apprendimento"
+    corretta: 0
+    spiegazione: "Le medie mettono insieme studi molto diversi. Se il gioco ha funzionato con la tua classe lo verifichi tu, con le evidenze."
+  - testo: "In quale di queste situazioni un gioco è la scelta meno adatta?"
+    opzioni:
+      - "La classe conosce i concetti di base e deve imparare a usarli per decidere"
+      - "Gli studenti devono memorizzare una sequenza fissa di passaggi"
+      - "Vuoi che le squadre confrontino strategie diverse sullo stesso problema"
+      - "L'errore tipico della MC ha conseguenze che si possono mostrare in partita"
+    corretta: 1
+    spiegazione: "Per una procedura da ricordare un esercizio ben fatto costa meno tempo e rende di più. Un gioco integrato serve quando c'è qualcosa da decidere."

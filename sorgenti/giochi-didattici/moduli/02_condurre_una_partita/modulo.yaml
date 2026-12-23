@@ -1,0 +1,15 @@
+titolo: "Modulo 2 — Condurre una partita"
+sommario: "La regia in tre tempi, il debriefing con tre domande e la prova prima/dopo: quello che trasforma una partita in una lezione."
+durata_minuti: 80
+figura: {file: router-umani.webp, alt: "Schermata del gioco Router umani"}
+obiettivi:
+  - "Condurre una partita con il piano di regia in tre tempi"
+  - "Condurre un debriefing di 10-15 minuti con le tre domande, nell'ordine giusto"
+  - "Somministrare la prova prima/dopo e leggerne i risultati aggregati"
+  - "Verificare che il gioco rispetti le regole etiche e sia accessibile a tutta la classe"
+in_classe: "Sperimentazione 1. Una lezione: prova «prima», partita, debriefing, prova «dopo». Servono l'autorizzazione del dirigente e, se il tuo istituto la prevede, l'informativa alle famiglie. Se in classe non puoi, gioca con due o tre colleghi nel ruolo di studenti."
+risorse:
+  - {nome: "Kit di valutazione: cinque domande per ogni gioco (PDF)", url: "https://www.proftecnologia.it/giochi/kit-valutazione-giochi.pdf"}
+  - {nome: "Protocollo di sperimentazione in classe (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/protocollo-sperimentazione.pdf"}
+  - {nome: "Schede e modelli del corso, da stampare (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/schede-e-modelli.pdf"}
+prompt: "Devo condurre un debriefing dopo il gioco [nome e regole in tre righe], sull'argomento [argomento]. Proponi due domande per ciascun passo: cosa è successo, perché, cosa c'entra con l'argomento. Solo domande aperte, adatte a studenti di 11-14 anni, senza anticipare le risposte."

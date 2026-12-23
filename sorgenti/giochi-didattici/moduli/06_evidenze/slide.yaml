@@ -1,0 +1,30 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Che cosa possiamo dire, onestamente, dopo aver giocato con una sola classe?", nota: "I dati di una classe sono come la produzione di un pannello in un giorno solo."}
+- tipo: passi
+  titolo: "Tre limiti da dichiarare"
+  voci: [["Nessun gruppo di confronto", "Partita, debriefing e domande già viste si sommano"], ["Numeri piccoli", "Su venti studenti, uno vale cinque punti percentuali"], ["Cinque domande", "Coprono una parte della MC"]]
+- tipo: confronto
+  titolo: "Si legge domanda per domanda"
+  a: {titolo: "Ferme", voci: ["Il gioco esercita davvero quel pezzo?", "Il debriefing ci è arrivato?", "Era già alta prima? È l'effetto soffitto"]}
+  b: {titolo: "Migliorate", voci: ["Quale meccanica ci ha lavorato?", "Quale momento del debriefing?"]}
+- tipo: esempio
+  titolo: "Il quadro guasto, riletto con i dati"
+  img: quadro-guasto.webp
+  voci: ["**Sale** la domanda sul trovare il guasto per esclusione.", "**Resta ferma** quella sulla legge di Ohm.", "**Prima correzione:** la regia, se nel debriefing non se n'è parlato."]
+  nota: "Esempio costruito, senza dati reali."
+- tipo: passi
+  titolo: "Tre momenti per verificare"
+  voci: [["Mentre si costruisce", "Il playtest: si capisce? Si gioca?"], ["Subito dopo", "Il kit: che cosa è cambiato?"], ["Dopo 3-4 settimane", "Le stesse domande: che cosa è rimasto?"]]
+- tipo: confronto
+  titolo: "Che cosa posso scrivere"
+  a: {titolo: "Non permesso", voci: ["«Il gioco funziona»", "«È meglio della lezione frontale»", "Frasi su un singolo studente"]}
+  b: {titolo: "Sostenuto", voci: ["«Più studenti di questa classe hanno risposto bene alla domanda 2»", "«La domanda 5 è rimasta ferma»"]}
+- tipo: tabella
+  titolo: "Tenere, rivedere, ritirare"
+  colonne: ["Decisione", "Quando"]
+  righe: [["Tenere", "Domande principali migliorate, debriefing arrivato alla MC"], ["Rivedere", "Qualche domanda ferma, ma l'integrazione c'è"], ["Ritirare", "Niente integrazione, regole etiche violate, o nessun lavoro sulla MC dopo una revisione"]]
+- {tipo: frase, sopra: "La motivazione", titolo: "«Non mi è piaciuto» non è un'evidenza.", nota: "«La domanda 3 è rimasta ferma e nessuno ha usato le parole della MC» lo è."}
+- tipo: passi
+  titolo: "Il lavoro continua"
+  voci: [["30 giorni", "Quali giochi ho ripreso?"], ["60 giorni", "Quali decisioni ho cambiato?"], ["90 giorni", "Che cosa è rimasto nella pratica?"]]
+- {tipo: frase, sopra: "Da portare via", titolo: "Questo gioco, con questa classe, ha fatto il lavoro che gli avevamo chiesto?", nota: "La risposta sta nelle evidenze, lette con onestà."}

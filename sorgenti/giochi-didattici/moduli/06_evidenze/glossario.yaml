@@ -1,0 +1,30 @@
+termini:
+- termine: Conclusione sostenuta / conclusione non permessa
+  definizione: Una conclusione sostenuta dice solo ciò che i dati aggregati di una classe mostrano («più studenti di questa classe hanno risposto correttamente alla domanda 2»). Una conclusione non permessa generalizza a tutte le classi, confronta senza un gruppo di confronto o parla di singoli studenti.
+  forme:
+  - Conclusione sostenuta
+- termine: Dati aggregati
+  definizione: Risultati sommati per tutta la classe, senza riferimento ai singoli studenti. È l'unica forma in cui si leggono e si condividono i risultati del kit di valutazione.
+  forme:
+  - dati aggregati
+  - risultati aggregati
+- termine: DigCompEdu
+  definizione: Quadro europeo delle competenze digitali dei docenti (Redecker 2017, JRC, Commissione europea). Qui è richiamato per le aree dedicate alla valutazione e alla valorizzazione degli studenti.
+- termine: Domanda migliorata / domanda ferma
+  definizione: Nella lettura del kit prima/dopo, una domanda è migliorata se le risposte corrette aumentano in modo netto, ferma se restano quasi uguali. La prima indica dove il gioco ha lavorato; la seconda dove guardare, nel gioco o nella regia.
+  forme:
+  - domande ferme
+  - domanda ferma
+  - domanda è migliorata
+- termine: Portfolio di evidenze
+  definizione: Raccolta dei materiali prodotti nel corso e delle evidenze raccolte in classe. In questo corso online si compone da solo nella pagina «Il mio portfolio».
+- termine: Prova prima/dopo
+  definizione: Somministrazione delle stesse 5 domande del kit di valutazione prima della partita e dopo il debriefing.
+  forme:
+  - prima/dopo
+- termine: Tenere / rivedere / ritirare
+  definizione: Decisione finale su un gioco, motivata con le evidenze raccolte.
+  forme:
+  - tenere, rivedere o ritirare
+- termine: Effetto soffitto
+  definizione: Una domanda a cui quasi tutti rispondono bene già nella prova «prima» ha poco spazio per migliorare. Dice poco sul gioco.

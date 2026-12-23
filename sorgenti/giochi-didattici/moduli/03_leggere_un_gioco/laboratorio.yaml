@@ -1,0 +1,70 @@
+intro: "Apri il Game Design Lab in un'altra scheda del browser: ti serve il glossario delle meccaniche con i codici."
+gioca:
+  - {nome: "Game Design Lab", url: "https://www.proftecnologia.it/giochi/game-design", minuti: "15 minuti", nota: "Sfoglia le famiglie delle carte, poi cerca nella tavola periodica un gioco famoso che conosci."}
+esercizi:
+  - id: famiglie
+    titolo: "In quale famiglia sta?"
+    consegna: "Assegna ogni meccanica alla sua famiglia. I nomi sono quelli delle carte del Lab."
+    opzioni: ["Fondamenti", "Motori di gioco", "Premi", "Persuasive"]
+    voci:
+      - testo: "Risorse limitate (B08): budget, energia o mosse non bastano per tutto."
+        giusta: 0
+        perche: "Un elemento di base: è la scarsità che obbliga a scegliere."
+      - testo: "Motore produttivo (P03): le risorse si trasformano in catena, con colli di bottiglia."
+        giusta: 1
+        perche: "Fa girare la partita: ogni turno alimenta il successivo."
+      - testo: "Stelle (R03) a fine partita."
+        giusta: 2
+        perche: "Restituiscono un risultato. Nei giochi del Book ogni stella nomina una capacità."
+      - testo: "Conto alla rovescia (X03)."
+        giusta: 3
+        perche: "Spinge con la fretta. Il Lab lo segna tra le meccaniche da usare con cautela."
+      - testo: "Sconfitta che spiega (B04): si perde, si vede perché, si riparte subito."
+        giusta: 0
+        perche: "Sta nei Fondamenti: trasforma l'errore in informazione."
+      - testo: "Classifica tra singoli (X05)."
+        giusta: 3
+        perche: "Mette in fila le persone. Nei giochi per la classe non entra."
+  - id: porta
+    titolo: "Quale regola porta la MC?"
+    consegna: "Un solo elemento, di solito, porta il contenuto. Cercalo con la prova dell'integrazione."
+    voci:
+      - testo: "«La gru» · MC-ENE-3-01, Macchine semplici"
+        opzioni:
+          - {t: "A ogni turno si sceglie tra due commesse", ok: false, perche: "È una buona scelta, ma funzionerebbe anche con consegne di pizze."}
+          - {t: "Si calcola il vantaggio meccanico che serve per sollevare il carico", ok: true, perche: "Senza il calcolo resta una scelta a caso tra macchine. È la mossa ripetuta a ogni commessa."}
+          - {t: "Alla fine si ricevono tre stelle", ok: false, perche: "Le stelle restituiscono il risultato, non esercitano la MC."}
+      - testo: "«Il podere» · MC-ALI-2-01, Tecniche agronomiche"
+        opzioni:
+          - {t: "La fertilità del suolo cambia secondo le colture dell'anno prima", ok: true, perche: "È la regola che rende sensata la rotazione. Se la togli, le scelte perdono le conseguenze."}
+          - {t: "La partita dura otto anni", ok: false, perche: "Dà il tempo di vedere gli effetti, ma da sola non porta il contenuto."}
+          - {t: "Il gioco è ambientato in un'azienda agricola", ok: false, perche: "Quello è il tema. La prova si fa sulla meccanica."}
+scheda:
+  titolo: "Scomposizione e variante"
+  intro: "Scomponi il gioco che hai usato in classe. Se non l'hai ancora usato, prendi quello del modulo 1 dopo averlo giocato."
+  sezioni:
+    - titolo: "Le meccaniche"
+      campi:
+        - {id: gioco, tipo: gioco, label: "Gioco", obbligatorio: true, eredita: "01:gioco"}
+        - {id: meccaniche, tipo: tabella, label: "Regole che il giocatore usa davvero, dalla mossa più ripetuta", obbligatorio: true, righe: 5, colonne: [{t: "Regola, a parole", larga: true}, {t: "Famiglia", opzioni: ["Fondamenti", "Motori di gioco", "Premi", "Persuasive", "Da tavolo", "Librogame", "Gamification"]}, {t: "Codice"}], aiuto: "I codici si prendono dal glossario del Lab. Se una meccanica non c'è, lascia vuoto il codice."}
+        - id: profili
+          tipo: spunte
+          label: "Profili motivazionali che trovano qualcosa da fare"
+          voci: ["Pensatore: capire come funziona", "Pragmatico: fare e vedere il risultato", "Metodico: regole chiare", "Esteta: libertà di esplorare", "Individualista: mettersi alla prova", "Altruista: il bene del gruppo"]
+    - titolo: "Quale meccanica porta la MC"
+      campi:
+        - {id: porta, tipo: area, label: "La meccanica che porta la MC, e che cosa succede se la tolgo", obbligatorio: true}
+        - {id: fatto, tipo: area, label: "Il comportamento che ha prodotto: un fatto, non un'impressione", aiuto: "Se non hai ancora giocato in classe, scrivi che cosa ti aspetti di vedere e controllalo dopo."}
+    - titolo: "La variante"
+      campi:
+        - {id: cambio, tipo: area, label: "La sola regola che cambio", righe: 2, obbligatorio: true}
+        - {id: effetto, tipo: area, label: "Il comportamento che voglio ottenere, e da che cosa lo vedrò", righe: 2, obbligatorio: true}
+        - id: etica
+          tipo: spunte
+          label: "La variante passa il controllo:"
+          voci: ["non aggiunge classifiche individuali, serie, premi casuali o fretta", "nessuno resta fermo o viene eliminato", "nessuna informazione è affidata solo al colore", "ogni studente ha un ruolo che può svolgere"]
+  criteri:
+    - "Ho indicato almeno quattro meccaniche"
+    - "La meccanica che porta la MC è collegata a un comportamento"
+    - "La variante cambia una sola regola"
+    - "L'effetto atteso riguarda la MC, non solo il divertimento"

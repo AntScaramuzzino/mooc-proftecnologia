@@ -1,0 +1,23 @@
+termini:
+- termine: Famiglie del glossario
+  definizione: 'I gruppi in cui il Game Design Lab ordina le carte delle meccaniche: Fondamenti, Motori di gioco, Premi, Persuasive; accanto, le sezioni su meccaniche da tavolo, librogame, gamification e pattern.'
+- termine: Game Design Lab
+  definizione: 'Pagina www.proftecnologia.it/giochi/game-design: glossario delle meccaniche a carte con codici (famiglie Fondamenti, Motori di gioco, Premi, Persuasive; meccaniche da tavolo, librogame, gamification, pattern), profili motivazionali, tavola periodica, 100 giochi famosi scomposti in molecole.'
+- termine: Meccaniche
+  definizione: 'Nel modello MDA, le regole scritte dal designer: che cosa si può fare, quanto costa, quando finisce. Sono l''unico livello del gioco che il designer controlla direttamente.'
+  forme:
+  - Meccaniche
+  - meccanica
+- termine: Molecola
+  definizione: Nel Game Design Lab, la combinazione di meccaniche che compone un gioco. Il Lab scompone 100 giochi famosi in molecole.
+- termine: Profili motivazionali
+  definizione: Nel Game Design Lab, descrizioni delle diverse ragioni per cui le persone giocano. Aiutano a prevedere a chi parla un gioco e chi rischia di restare ai margini.
+  forme:
+  - Profili motivazionali
+  - profilo motivazionale
+- termine: Tavola periodica
+  definizione: Nel Game Design Lab, la disposizione delle meccaniche in una tavola, da cui si compongono le molecole dei giochi.
+- termine: Tema
+  definizione: 'L''ambientazione di un gioco (una valle, un laboratorio, un podere). Da non confondere con la meccanica: la prova dell''integrazione si fa sempre sulla meccanica.'
+- termine: Variante
+  definizione: Un gioco con una sola regola cambiata, per ottenere un effetto dichiarato. Passa sempre il controllo etico.

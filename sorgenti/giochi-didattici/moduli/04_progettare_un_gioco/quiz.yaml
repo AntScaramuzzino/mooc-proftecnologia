@@ -1,0 +1,41 @@
+domande:
+  - testo: "Quale di queste è una frase obiettivo utile per un brief?"
+    opzioni:
+      - "Far conoscere agli studenti le energie rinnovabili"
+      - "Rendere più divertente la lezione sulle fonti di energia"
+      - "Voglio che lo studente cominci a scegliere la fonte in base al luogo e alla stagione"
+      - "Voglio che lo studente sappia tutto sul fotovoltaico"
+    corretta: 2
+    spiegazione: "La frase obiettivo descrive un comportamento che si può osservare in partita."
+  - testo: "Perché il brief chiede di indicare un errore tipico?"
+    opzioni:
+      - "Perché il gioco deve farlo emergere, con una conseguenza visibile e la possibilità di correggersi"
+      - "Perché le regole devono impedire allo studente di commetterlo"
+      - "Perché chi lo commette deve perdere la partita"
+      - "Perché serve a scrivere le domande della verifica"
+    corretta: 0
+    spiegazione: "Un gioco che non fa mai sbagliare non insegna. L'errore deve arrivare presto e potersi correggere."
+  - testo: "Durante la prova delle 3 estranee un giocatore chiede se può scambiare le carte. Che cosa fai?"
+    opzioni:
+      - "Rispondo in fretta, per non rovinare la partita"
+      - "Fermo la prova e riscrivo subito la regola"
+      - "Gli dico di decidere con gli altri e considero chiuso il dubbio"
+      - "Non rispondo e annoto il dubbio: è un difetto delle regole"
+    corretta: 3
+    spiegazione: "In classe non potrai spiegare a ogni tavolo. Il dubbio indica la riga delle regole da riscrivere."
+  - testo: "Quale feedback a un collega segue la struttura cosa, perché, cosa provare?"
+    opzioni:
+      - "«Le regole non sono chiare, le riscriverei»"
+      - "«Al secondo turno si sono fermati: la regola sullo scambio è nella pagina dei punteggi. La sposterei nel paragrafo del turno»"
+      - "«Bel gioco, i ragazzi si divertiranno; magari accorcialo un po'»"
+      - "«Forse non hai pensato abbastanza a chi legge le regole per la prima volta»"
+    corretta: 1
+    spiegazione: "Descrive un fatto, ne dà la causa e propone una prova. Riguarda il gioco, non la persona."
+  - testo: "Perché il primo prototipo è di carta?"
+    opzioni:
+      - "Perché i giochi digitali non sono adatti alla scuola"
+      - "Perché gli studenti preferiscono i materiali da toccare"
+      - "Perché una regola si corregge con una penna e la grafica non copre una meccanica debole"
+      - "Perché il prototipo di carta non ha bisogno di essere provato"
+    corretta: 2
+    spiegazione: "È veloce, economico e onesto. La versione digitale, se serve, arriva dopo che la carta ha superato le prove."

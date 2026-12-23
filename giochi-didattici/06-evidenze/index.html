@@ -1,0 +1,1668 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Leggere i dati di una classe senza far dire loro troppo, e decidere se tenere, rivedere o ritirare un gioco.">
+      
+      
+        <meta name="author" content="Antonio Scaramuzzino">
+      
+      
+        <link rel="canonical" href="https://mooc.proftecnologia.it/giochi-didattici/06-evidenze/index.html">
+      
+      
+        <link rel="prev" href="../05-far-progettare/quiz.html">
+      
+      
+        <link rel="next" href="quiz.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/img/icona.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Modulo 6 — Evidenze e decisioni - Giocare per imparare la Tecnologia</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/extra.24d4eaf6.css">
+    
+      <link rel="stylesheet" href="../assets/laboratorio.f9afb753.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#obiettivi-del-modulo" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href="../index.html" title="Giocare per imparare la Tecnologia" class="md-header__button md-logo" aria-label="Giocare per imparare la Tecnologia" data-md-component="logo">
+      
+  <img src="../assets/img/icona.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Giocare per imparare la Tecnologia
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Modulo 6 — Evidenze e decisioni
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Passa alla modalità scura"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità scura" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Passa alla modalità chiara"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità chiara" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Giocare per imparare la Tecnologia" class="md-nav__button md-logo" aria-label="Giocare per imparare la Tecnologia" data-md-component="logo">
+      
+  <img src="../assets/img/icona.svg" alt="logo">
+
+    </a>
+    Giocare per imparare la Tecnologia
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../01-perche-un-gioco/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 1 — Perché un gioco, e quando no
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 1 — Perché un gioco, e quando no
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-perche-un-gioco/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../02-condurre-una-partita/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 2 — Condurre una partita
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 2 — Condurre una partita
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-condurre-una-partita/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../03-leggere-un-gioco/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 3 — Leggere un gioco come un designer
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 3 — Leggere un gioco come un designer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-leggere-un-gioco/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../04-progettare-un-gioco/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 4 — Progettare o adattare un gioco
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 4 — Progettare o adattare un gioco
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-progettare-un-gioco/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../05-far-progettare/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 5 — Far progettare i giochi agli studenti
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 5 — Far progettare i giochi agli studenti
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-far-progettare/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 6 — Evidenze e decisioni
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 6 — Evidenze e decisioni
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quiz-finale.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz finale
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bibliografia.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliografia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../portfolio.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Il mio portfolio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossario.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Informazioni
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#obiettivi-del-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Obiettivi del modulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#guardare-slide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guardare · Slide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leggere-dispensa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Leggere · Dispensa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Leggere · Dispensa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-che-cosa-dicono-e-che-cosa-non-dicono-i-dati-di-una-classe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Che cosa dicono, e che cosa non dicono, i dati di una classe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-leggere-il-primadopo-domanda-per-domanda-migliorate-e-ferme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Leggere il prima/dopo domanda per domanda: migliorate e ferme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6.2 Leggere il prima/dopo domanda per domanda: migliorate e ferme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#la-terza-prova-che-cosa-resta-dopo-qualche-settimana" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        La terza prova: che cosa resta dopo qualche settimana
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-conclusione-sostenuta-e-conclusione-non-permessa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Conclusione sostenuta e conclusione non permessa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-tenere-rivedere-o-ritirare-una-decisione-motivata-dalle-evidenze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Tenere, rivedere o ritirare: una decisione motivata dalle evidenze
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65-il-portfolio-di-evidenze-e-i-90-giorni-dopo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 Il portfolio di evidenze e i 90 giorni dopo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#riflessione-finale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Riflessione finale
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#portare-in-classe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portare in classe
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#provare-esercizi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provare · Esercizi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#costruire-scheda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Costruire · Scheda
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verificare-quiz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verificare · Quiz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ripassare-flashcard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ripassare · Flashcard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scaricare-risorse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scaricare · Risorse
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div class="course-page-header" data-modulo="06-evidenze" data-prompt="Risposte corrette della classe, sommate e anonime, prima e dopo un gioco: [incolla solo i numeri totali per domanda]. Aiutami a distinguere le conclusioni che questi dati sostengono da quelle che non permettono. Fammi notare i limiti: una sola classe, nessun gruppo di confronto.">
+  <div class="cph-eyebrow">MODULO 6</div>
+  <h1 class="cph-title">Evidenze e decisioni</h1>
+  <p class="cph-summary">Leggere i dati di una classe senza far dire loro troppo, e decidere se tenere, rivedere o ritirare un gioco.</p>
+  <div class="cph-meta">
+    <span class="cph-meta-item">⏱ <strong>80 min</strong></span>
+    <span class="cph-meta-item">📖 <span data-read></span></span>
+    <span class="cph-meta-item"><strong>7</strong> elementi di apprendimento</span>
+  </div>
+</div>
+
+<div class="learn-card learn-card-objectives">
+<h2 class="learn-card-header" id="obiettivi-del-modulo">Obiettivi del modulo<a class="headerlink" href="#obiettivi-del-modulo" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<ul>
+<li>Leggere i dati aggregati prima/dopo distinguendo le domande migliorate da quelle ferme</li>
+<li>Riconoscere una conclusione che i dati sostengono e una che non permettono</li>
+<li>Decidere se tenere, rivedere o ritirare un gioco, motivando la decisione con le evidenze</li>
+</ul>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="guardare-slide">Guardare · Slide<a class="headerlink" href="#guardare-slide" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Le idee del modulo in 11 slide. Usa le frecce per scorrere, clicca sull'immagine per ingrandire.</p>
+<div class="slide-carousel" data-modulo="06-evidenze">
+<div class="slide-stage"><img src="slide/01.webp" class="slide-img" data-index="0" width="1600" height="900" alt="Slide 1 di 11: Modulo 6 — Evidenze e decisioni" loading="eager" decoding="async" fetchpriority="high"><img src="slide/02.webp" class="slide-img hidden" data-index="1" width="1600" height="900" alt="Slide 2 di 11: Che cosa possiamo dire, onestamente, dopo aver giocato con una sola classe?" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/03.webp" class="slide-img hidden" data-index="2" width="1600" height="900" alt="Slide 3 di 11: Tre limiti da dichiarare" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/04.webp" class="slide-img hidden" data-index="3" width="1600" height="900" alt="Slide 4 di 11: Si legge domanda per domanda" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/05.webp" class="slide-img hidden" data-index="4" width="1600" height="900" alt="Slide 5 di 11: Il quadro guasto, riletto con i dati" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/06.webp" class="slide-img hidden" data-index="5" width="1600" height="900" alt="Slide 6 di 11: Tre momenti per verificare" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/07.webp" class="slide-img hidden" data-index="6" width="1600" height="900" alt="Slide 7 di 11: Che cosa posso scrivere" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/08.webp" class="slide-img hidden" data-index="7" width="1600" height="900" alt="Slide 8 di 11: Tenere, rivedere, ritirare" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/09.webp" class="slide-img hidden" data-index="8" width="1600" height="900" alt="Slide 9 di 11: «Non mi è piaciuto» non è un'evidenza." loading="lazy" decoding="async" fetchpriority="low"><img src="slide/10.webp" class="slide-img hidden" data-index="9" width="1600" height="900" alt="Slide 10 di 11: Il lavoro continua" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/11.webp" class="slide-img hidden" data-index="10" width="1600" height="900" alt="Slide 11 di 11: Questo gioco, con questa classe, ha fatto il lavoro che gli avevamo chiesto?" loading="lazy" decoding="async" fetchpriority="low"></div>
+<div class="slide-controls"><button class="learn-btn slide-prev" aria-label="Slide precedente">← Precedente</button><span class="slide-counter"><span class="slide-current">1</span> / <span class="slide-total">11</span></span><button class="learn-btn slide-next" aria-label="Slide successiva">Successiva →</button></div>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="leggere-dispensa">Leggere · Dispensa<a class="headerlink" href="#leggere-dispensa" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body" data-reading-content="data-reading-content">
+<p><strong>Domanda di fondo.</strong> Che cosa possiamo dire, onestamente, dopo aver giocato con una sola
+classe?</p>
+<h4 id="61-che-cosa-dicono-e-che-cosa-non-dicono-i-dati-di-una-classe">6.1 Che cosa dicono, e che cosa non dicono, i dati di una classe<a class="headerlink" href="#61-che-cosa-dicono-e-che-cosa-non-dicono-i-dati-di-una-classe" title="Permanent link">&para;</a></h4>
+<p>Dopo la sperimentazione 1 abbiamo in mano i <span class="g-term" data-def="Risultati sommati per tutta la classe, senza riferimento ai singoli studenti. È l&#39;unica forma in cui si leggono e si condividono i risultati del kit di valutazione." tabindex="0">risultati aggregati</span> del kit: cinque domande,
+risposte prima e dopo la partita (modulo 2). È il momento di leggerli, e la prima cosa da
+chiarire è il loro limite.</p>
+<p>Un'analogia dalle energie rinnovabili. Un pannello fotovoltaico, in una giornata di sole, produce
+molto. In una giornata nuvolosa produce poco. Nessuno valuterebbe un impianto da una sola
+giornata, e nessuno ne dedurrebbe quanto produrrà un impianto identico in un'altra regione. I
+dati di una classe sono come una giornata di produzione: dicono qualcosa di vero su quella
+giornata, e poco su tutte le altre.</p>
+<p>Che cosa dicono, allora? Dicono come ha risposto quella classe, a quelle cinque domande, prima e
+dopo quella lezione. È un'informazione preziosa per noi, perché riguarda proprio i nostri
+studenti. Non dice che il gioco funziona in generale, né che funziona meglio di un'altra
+lezione.</p>
+<p>Tre limiti da tenere presenti:</p>
+<ol>
+<li><strong>Non c'è un gruppo di confronto.</strong> Tra la prova «prima» e la prova «dopo» ci sono la
+   partita, il debriefing e anche il semplice fatto di aver già visto le domande una volta. Non
+   possiamo separare questi effetti.</li>
+<li><strong>I numeri sono piccoli.</strong> In una classe di venti studenti, ogni studente vale cinque punti
+   percentuali. Due risposte in più o in meno spostano molto la percentuale.</li>
+<li><strong>Le domande sono cinque.</strong> Coprono una parte della MC, non tutta.</li>
+</ol>
+<h4 id="62-leggere-il-primadopo-domanda-per-domanda-migliorate-e-ferme">6.2 Leggere il prima/dopo domanda per domanda: migliorate e ferme<a class="headerlink" href="#62-leggere-il-primadopo-domanda-per-domanda-migliorate-e-ferme" title="Permanent link">&para;</a></h4>
+<p>I dati si leggono per domanda. Per ognuna delle cinque si confronta la quota di risposte
+corrette prima e dopo. La tabella interattiva di questo modulo fa i conti; a noi resta la
+parte che conta, cioè l'interpretazione.</p>
+<p>Le domande si dividono in due gruppi:</p>
+<table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Che cosa indica</th>
+<th>Domanda da farsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Migliorate</strong></td>
+<td>La partita e il debriefing hanno lavorato su quel pezzo di MC</td>
+<td>Quale meccanica, o quale momento del debriefing, l'ha toccato?</td>
+</tr>
+<tr>
+<td><strong>Ferme</strong></td>
+<td>Quel pezzo di MC non è stato toccato, oppure era già noto prima</td>
+<td>Il gioco lo esercita davvero? Il debriefing ci è arrivato?</td>
+</tr>
+</tbody>
+</table>
+<p>Una <span class="g-term" data-def="Nella lettura del kit prima/dopo, una domanda è migliorata se le risposte corrette aumentano in modo netto, ferma se restano quasi uguali. La prima indica dove il gioco ha lavorato; la seconda dove guardare, nel gioco o nella regia." tabindex="0">domanda ferma</span> non è un fallimento. È un'indicazione precisa: dice dove guardare. Se la
+domanda ferma riguarda un aspetto della MC che il gioco non esercita, il problema è nel gioco.
+Se il gioco lo esercita ma nel debriefing non ne abbiamo parlato, il problema è nella regia. Le
+due correzioni sono diverse.</p>
+<p>Attenzione anche alle domande già alte nella prova «prima»: se quasi tutta la classe risponde
+bene già prima di giocare, la domanda non può migliorare molto. Si chiama <span class="g-term" data-def="Una domanda a cui quasi tutti rispondono bene già nella prova «prima» ha poco spazio per migliorare. Dice poco sul gioco." tabindex="0">effetto soffitto</span>. Non è un difetto del gioco: è un
+contenuto che la classe aveva già.</p>
+<div class="admonition example">
+<p class="admonition-title">Esempio — Rileggere «Il quadro guasto» con i dati</p>
+<p>MC-ENE-3-04, Elettricità e circuiti. Esempio costruito per mostrare il ragionamento, senza dati
+reali.</p>
+<p>Supponiamo che nel kit migliori la domanda sul trovare un guasto per esclusione e resti ferma
+quella sulla legge di Ohm. La scomposizione del modulo 3 ci dice che le misure a pagamento
+spingono a ragionare per esclusione: è plausibile che quella domanda salga. Per la legge di
+Ohm la scheda del gioco propone una domanda precisa per la discussione finale: perché in una
+serie interrotta tutta la tensione si trova ai capi del punto aperto? Se quella domanda nel
+debriefing non è stata posta, la prima correzione da provare è nella regia, non nel gioco.</p>
+</div>
+<h5 id="la-terza-prova-che-cosa-resta-dopo-qualche-settimana">La terza prova: che cosa resta dopo qualche settimana<a class="headerlink" href="#la-terza-prova-che-cosa-resta-dopo-qualche-settimana" title="Permanent link">&para;</a></h5>
+<p>Un gioco si verifica in tre momenti, e ognuno risponde a una domanda diversa. Mentre lo costruiamo
+il playtest dice se si capisce e si gioca (modulo 4). Subito dopo la partita il kit dice che cosa
+è cambiato. A distanza di qualche settimana una terza prova dice che cosa è rimasto. È quella che si
+salta più spesso, eppure è la più vicina al nostro obiettivo.</p>
+<p>Come si fa: dopo tre o quattro settimane riproponete le stesse cinque domande, senza avvisare e
+senza voto, e aggiungete una colonna alla tabella della classe. L'intervallo è una nostra scelta
+pratica, non una soglia stabilita dalla ricerca. Se una domanda era salita e poi è scesa, l'idea va
+ripresa: un esercizio breve, o una seconda partita.</p>
+<p>Due cautele. Nel frattempo la classe ha fatto altre lezioni, e rispondere di nuovo alle stesse
+domande aiuta di per sé a ricordarle: il risultato non è tutto merito del gioco. Se avete una
+classe parallela che ha svolto l'argomento con la lezione abituale, datele le stesse prove negli
+stessi giorni. Il confronto resta un indizio, non una dimostrazione.</p>
+<p>Sulla durata una meta-analisi dà un'indicazione incoraggiante: in media i serious game superano
+l'insegnamento convenzionale sia nell'apprendimento sia nella memoria a distanza, e rendono di più
+quando si uniscono ad altre attività, in più sessioni e in gruppo. Non risultano invece più
+motivanti in modo significativo (Wouters e altri 2013).</p>
+<h4 id="63-conclusione-sostenuta-e-conclusione-non-permessa">6.3 Conclusione sostenuta e conclusione non permessa<a class="headerlink" href="#63-conclusione-sostenuta-e-conclusione-non-permessa" title="Permanent link">&para;</a></h4>
+<p>Il passaggio più delicato è la frase che scriviamo alla fine. La stessa tabella di dati può
+produrre conclusioni oneste o conclusioni che i dati non permettono.</p>
+<table>
+<thead>
+<tr>
+<th><span class="g-term" data-def="Una conclusione sostenuta dice solo ciò che i dati aggregati di una classe mostrano («più studenti di questa classe hanno risposto correttamente alla domanda 2»). Una conclusione non permessa generalizza a tutte le classi, confronta senza un gruppo di confronto o parla di singoli studenti." tabindex="0">Conclusione sostenuta</span></th>
+<th>Conclusione non permessa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Dopo la partita e il debriefing, più studenti di questa classe hanno risposto correttamente alle domande 2 e 4.»</td>
+<td>«Il gioco funziona.»</td>
+</tr>
+<tr>
+<td>«La domanda 5 è rimasta ferma: il gioco, o il modo in cui l'ho condotto, non ha lavorato su quell'aspetto.»</td>
+<td>«Il gioco migliora l'apprendimento della MC.»</td>
+</tr>
+<tr>
+<td>«I risultati di questa classe suggeriscono di riprovare il gioco cambiando il debriefing.»</td>
+<td>«Il gioco è meglio della lezione frontale.»</td>
+</tr>
+<tr>
+<td>«In questa classe il gioco ha lavorato su un pezzo della MC.»</td>
+<td>Qualunque frase su un singolo studente</td>
+</tr>
+</tbody>
+</table>
+<p>La colonna di destra contiene frasi che generalizzano (da una classe a tutte), confrontano
+(senza un gruppo di confronto) o individualizzano (con dati che sono e restano aggregati). Le
+frasi della colonna di sinistra sono più modeste, e proprio per questo sono vere.</p>
+<div class="admonition question">
+<p class="admonition-title">Che idea di apprendimento c'è dietro?</p>
+<p>Il docente come ricercatore nella propria classe. Non si tratta di fare scienza con una classe
+sola, che non è possibile. Si tratta di prendere decisioni didattiche guardando le evidenze
+invece che l'impressione. L'impressione dice «è piaciuto»; le evidenze dicono «su questo ha
+lavorato, su questo no». È la stessa prudenza che chiediamo agli studenti quando leggono un
+grafico: distinguere ciò che il dato mostra da ciò che vorremmo che mostrasse.</p>
+</div>
+<details class="abstract">
+<summary>Approfondimento — Dai dati di una classe ai dati di molte classi</summary>
+<p>Presi da soli, i dati di una classe dicono poco sul gioco. Messi insieme a quelli di altri colleghi, sempre aggregati e anonimi, cominciano a dire qualcosa di più. Nessuna classe da sola dimostra che un gioco funziona; molte
+classi, con lo stesso kit, cominciano a mostrare dove funziona e dove no. Il quadro <span class="g-term" data-def="Quadro europeo delle competenze digitali dei docenti (Redecker 2017, JRC, Commissione europea). Qui è richiamato per le aree dedicate alla valutazione e alla valorizzazione degli studenti." tabindex="0">DigCompEdu</span> (Redecker 2017) mette la valutazione tra le aree di competenza del docente: leggere e condividere evidenze ne fa parte.</p>
+</details>
+<h4 id="64-tenere-rivedere-o-ritirare-una-decisione-motivata-dalle-evidenze">6.4 Tenere, rivedere o ritirare: una decisione motivata dalle evidenze<a class="headerlink" href="#64-tenere-rivedere-o-ritirare-una-decisione-motivata-dalle-evidenze" title="Permanent link">&para;</a></h4>
+<p>Alla fine del percorso, ogni gioco usato in classe riceve una decisione: <strong><span class="g-term" data-def="Decisione finale su un gioco, motivata con le evidenze raccolte." tabindex="0">tenere, rivedere o
+ritirare</span></strong>. Non è un giudizio sul gioco in assoluto: è una decisione per la nostra classe e il
+nostro programma.</p>
+<table>
+<thead>
+<tr>
+<th>Decisione</th>
+<th>Quando ha senso</th>
+<th>Che cosa si scrive nella motivazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tenere</strong></td>
+<td>Le domande principali sono migliorate e il debriefing ha raggiunto la MC</td>
+<td>Quali domande sono migliorate e quale meccanica ci ha lavorato</td>
+</tr>
+<tr>
+<td><strong>Rivedere</strong></td>
+<td>Qualche domanda è ferma, ma il gioco passa la prova dell'integrazione</td>
+<td>Che cosa si cambia (una regola, la regia, il debriefing) e perché</td>
+</tr>
+<tr>
+<td><strong>Ritirare</strong></td>
+<td>Il gioco non passa la prova dell'integrazione, viola le regole etiche, o non lavora sulla MC anche dopo una revisione</td>
+<td>Quale evidenza ha portato alla decisione</td>
+</tr>
+</tbody>
+</table>
+<p>Una decisione si motiva sempre con le evidenze raccolte: i dati aggregati del kit, le note di
+osservazione, la foto della lavagna del debriefing, il diario di bordo. «Non mi è piaciuto» non
+è una motivazione; «la domanda 3 è rimasta ferma e nelle note di osservazione nessuno ha usato
+le parole della MC» lo è.</p>
+<p>Ritirare non è una sconfitta. È la decisione più rara e, a volte, la più utile: libera tempo per
+un gioco migliore o per un esercizio che faccia meglio lo stesso lavoro (modulo 1).</p>
+<div class="admonition warning">
+<p class="admonition-title">Attenzione — dati, minori e strumenti digitali</p>
+<p>I dati del kit si leggono e si presentano solo aggregati e anonimi, sempre. Nessun nome, nessun
+codice che permetta di risalire a uno studente, nessuna foto di volti nel portfolio. Questo vale
+anche per qualunque strumento di intelligenza artificiale: nessun dato identificabile ci entra,
+nemmeno per farsi aiutare a leggere i risultati. Il kit non è un voto, e i suoi
+risultati non entrano nella valutazione individuale degli studenti. E prima di decidere di
+tenere un gioco, l'ultima verifica è etica: un gioco che migliora le risposte ma introduce
+classifiche individuali, serie di giorni, premi casuali, conti alla rovescia da soli o
+eliminazioni va rivisto comunque.</p>
+</div>
+<h4 id="65-il-portfolio-di-evidenze-e-i-90-giorni-dopo">6.5 Il portfolio di evidenze e i 90 giorni dopo<a class="headerlink" href="#65-il-portfolio-di-evidenze-e-i-90-giorni-dopo" title="Permanent link">&para;</a></h4>
+<p>I quiz controllano i concetti. Quello che sapete fare lo mostra un <strong><span class="g-term" data-def="Raccolta dei materiali prodotti nel corso e delle evidenze raccolte in classe. In questo corso online si compone da solo nella pagina «Il mio portfolio»." tabindex="0">portfolio di evidenze</span></strong>: la raccolta dei
+materiali prodotti e delle prove raccolte in classe. Dentro ci sono la scheda di scelta del
+gioco, il piano di regia, la scomposizione e la variante, il brief e il prototipo, la griglia
+adattata per i giochi degli studenti, i dati aggregati e la decisione motivata.</p>
+<p>In questo corso online il portfolio si compone da solo: ogni scheda che compilate nei moduli finisce nella pagina <a href="../portfolio.html">Il mio portfolio</a>, da stampare o salvare. Non lo consegnate a nessuno: serve a voi, e al collega a cui deciderete di mostrarlo. Per completarlo mettete in conto circa due ore.</p>
+<p>Il lavoro poi continua, in forma diversa. Segnate in agenda tre date, a 30, 60 e 90 giorni: servono a verificare che cosa è rimasto nella pratica, quali giochi avete ripreso, quali decisioni avete cambiato. Il piano personale per i 90 giorni, che scrivete nella scheda di questo modulo, è il punto di partenza. Se potete, fate il percorso con un collega della vostra scuola: confrontare dati, varianti e prototipi in due vale più che da soli.</p>
+<h4 id="riflessione-finale">Riflessione finale<a class="headerlink" href="#riflessione-finale" title="Permanent link">&para;</a></h4>
+<p>Abbiamo cominciato chiedendoci perché un gioco, e quando no. Chiudiamo con una domanda più
+precisa: questo gioco, con questa classe, ha fatto il lavoro che gli avevamo chiesto? La
+risposta non sta nell'entusiasmo della partita, né nella media di una meta-analisi. Sta nelle
+evidenze che abbiamo raccolto, lette con onestà. Quindi il docente regista, alla fine, è anche
+chi decide: tenere, rivedere o ritirare, e sa spiegare perché.</p>
+<h4 id="portare-in-classe">Portare in classe<a class="headerlink" href="#portare-in-classe" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Condividete con la classe, in forma aggregata, che cosa è cambiato tra la prova «prima» e la
+  prova «dopo»: anche gli studenti possono riflettere su quali domande sono migliorate.</li>
+<li>Applicate la decisione presa: riproponete il gioco, provatene la versione rivista, oppure
+  sostituitelo.</li>
+<li>Nel piano dei 90 giorni scegliete una MC per il prossimo gioco, del catalogo o vostro.</li>
+</ul>
+<div class="admonition success">
+<p class="admonition-title">In sintesi</p>
+<ol>
+<li>I dati di una classe dicono come ha risposto quella classe; non dicono che il gioco funziona
+   in generale.</li>
+<li>Si legge per domanda: le migliorate dicono dove il gioco ha lavorato, le ferme dove guardare.</li>
+<li>Si scrivono conclusioni sostenute: niente generalizzazioni, confronti senza gruppo di
+   confronto o frasi su singoli studenti.</li>
+<li>Tenere, rivedere o ritirare: sempre con una motivazione basata sulle evidenze.</li>
+<li>Il corso si chiude con il portfolio e continua con tre verifiche personali a 30, 60 e 90 giorni.</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="provare-esercizi">Provare · Esercizi<a class="headerlink" href="#provare-esercizi" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<div id="lab-prova">
+<p>Per gli esercizi serve JavaScript attivo nel browser.</p>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="costruire-scheda">Costruire · Scheda<a class="headerlink" href="#costruire-scheda" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<div id="lab-scheda">
+<p>Per compilare la scheda serve JavaScript attivo nel browser.</p>
+</div>
+</div>
+</div>
+<script type="application/json" id="lab-dati">{"intro": "Leggi il caso, classifica le domande, poi decidi quali conclusioni reggono.", "caso": {"titolo": "Il caso: un gioco sulle tecniche agronomiche", "avviso": "Caso fittizio. Classe, numeri e diario sono inventati per l'esercizio, e le domande non sono quelle del kit del Book.", "testo": "In una seconda di 20 studenti, tutti presenti a entrambe le prove, il docente conduce un gioco sulla gestione di un campo. La prova «prima» è di lunedì; partita, debriefing e prova «dopo» sono di giovedì.", "totale": 20, "righe": [["D1", "Che cos'è la rotazione delle colture", 17, 18], ["D2", "Perché si alternano le leguminose", 6, 14], ["D3", "Che effetto ha la monocoltura sul suolo", 9, 16], ["D4", "A che cosa serve il sovescio", 8, 9], ["D5", "Quale irrigazione spreca meno acqua", 11, 6]], "note": ["Per mercoledì il docente aveva assegnato a casa due pagine del libro sulla monocoltura.", "Nel gioco l'irrigazione a pioggia costava meno di quella a goccia, e l'acqua consumata non si contava.", "Diario di bordo: «Il sovescio è una carta che nessuna squadra ha giocato»."]}, "esercizi": [{"id": "lettura", "titolo": "Migliorata, ferma o peggiorata?", "consegna": "In questa classe ogni studente vale 5 punti percentuali. Usa questa regola: fino a due risposte di differenza, la domanda è ferma.", "opzioni": ["Migliorata", "Ferma", "Peggiorata"], "voci": [{"testo": "D1 · da 17 a 18", "giusta": 1, "perche": "Una risposta in più. Inoltre partiva dall'85%: aveva poco spazio per salire."}, {"testo": "D2 · da 6 a 14", "giusta": 0, "perche": "Otto risposte in più, dal 30% al 70%."}, {"testo": "D3 · da 9 a 16", "giusta": 0, "perche": "Sette risposte in più, dal 45% all'80%. Sul perché, però, c'è un dubbio: guarda le note."}, {"testo": "D4 · da 8 a 9", "giusta": 1, "perche": "Una sola risposta in più."}, {"testo": "D5 · da 11 a 6", "giusta": 2, "perche": "Cinque risposte in meno, dal 55% al 30%."}]}, {"id": "conclusioni", "titolo": "I dati lo permettono?", "consegna": "Distingui le conclusioni che i dati sostengono da quelle che non permettono.", "opzioni": ["Sostenuta", "Non permessa"], "voci": [{"testo": "«In questa classe le risposte corrette a D2 sono passate da 6 a 14 su 20.»", "giusta": 0, "perche": "Descrive un dato, senza andare oltre."}, {"testo": "«La partita ha fatto capire la monocoltura.»", "giusta": 1, "perche": "Tra le due prove c'è stato anche il compito a casa. I due effetti non si possono separare."}, {"testo": "«Il gioco potrebbe aver suggerito che l'irrigazione a pioggia conviene: è un'ipotesi da controllare.»", "giusta": 0, "perche": "È dichiarata come ipotesi e si appoggia a una regola del gioco. La verifica: contare l'acqua consumata e rigiocare."}, {"testo": "«Questo gioco rende più del libro.»", "giusta": 1, "perche": "Non c'è un gruppo di confronto."}, {"testo": "«Su D4 il gioco non ha lavorato: la carta del sovescio non è mai stata usata.»", "giusta": 0, "perche": "Dato e diario concordano. Indica che cosa rivedere: rendere conveniente quella carta."}]}], "aperta": {"domanda": "Tenere, rivedere o ritirare? Scrivi la tua decisione su questo gioco e motivala con almeno due evidenze. Poi confrontala con la traccia.", "traccia": "Una decisione ragionevole è rivedere. Il gioco lavora su D2, ma D5 peggiora e una sua regola può averne la colpa: l'acqua consumata non si conta. La prima modifica è una sola, contare l'acqua. Il sovescio (D4) si riprende nella versione successiva, perché cambiando due cose insieme non sapresti quale ha funzionato. Su D3 non si conclude nulla: la volta dopo si evita il compito a casa tra le due prove. Ritirare sarebbe prematuro, tenere così com'è rinforzerebbe un'idea sbagliata. Altre risposte vanno bene, se citano le evidenze e ne dichiarano i limiti."}, "scheda": {"titolo": "I miei dati e la mia decisione", "intro": "Usa i risultati aggregati della tua classe. Se hai giocato con i colleghi o non hai ancora giocato, compila il piano dei 90 giorni e torna sui dati più avanti.", "sezioni": [{"titolo": "I dati della classe", "campi": [{"id": "gioco", "tipo": "gioco", "label": "Gioco", "obbligatorio": true, "eredita": "01:gioco"}, {"id": "dati", "tipo": "primadopo", "label": "Risposte corrette, sommate per tutta la classe", "aiuto": "Solo numeri: nessun nome, nessun risultato individuale."}]}, {"titolo": "Che cosa posso dire", "campi": [{"id": "sostenuta", "tipo": "area", "label": "Una conclusione che i miei dati sostengono, con il suo limite", "aiuto": "Senza dati del kit usa il diario, e scrivi che i dati mancano."}, {"id": "nonpermessa", "tipo": "area", "label": "Una conclusione che sarei tentato di scrivere, ma che i dati non permettono", "righe": 2}]}, {"titolo": "La decisione", "campi": [{"id": "decisione", "tipo": "radio", "label": "Questo gioco, per questa classe:", "opzioni": [{"t": "Lo tengo", "ok": true, "msg": "Scrivi anche che cosa controllerai la prossima volta."}, {"t": "Lo rivedo", "ok": true, "msg": "Indica una modifica precisa: una regola, la regia o il debriefing."}, {"t": "Lo ritiro", "ok": true, "msg": "Indica l'alternativa: un altro gioco o un esercizio."}, {"t": "Non posso ancora decidere", "ok": true, "msg": "È una risposta onesta: metti la sperimentazione nel piano dei 90 giorni."}], "obbligatorio": true}, {"id": "motivo", "tipo": "area", "label": "Le evidenze su cui mi appoggio, e che cosa cambio", "obbligatorio": true}]}, {"titolo": "Il piano dei 90 giorni", "campi": [{"id": "piano", "tipo": "area", "label": "Quale gioco, in quale classe, entro quando, con quale evidenza", "obbligatorio": true}, {"id": "g30", "tipo": "data", "label": "Verifica a 30 giorni"}, {"id": "g60", "tipo": "data", "label": "Verifica a 60 giorni"}, {"id": "g90", "tipo": "data", "label": "Verifica a 90 giorni"}]}], "criteri": ["La decisione cita almeno due evidenze", "Ho dichiarato almeno un limite", "Nessuna frase riguarda un singolo studente", "Il piano ha un gioco, una classe, una data e un'evidenza"]}}</script>
+
+<div class="learn-card">
+<h2 class="learn-card-header" id="verificare-quiz">Verificare · Quiz<a class="headerlink" href="#verificare-quiz" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Il quiz è in una <strong>pagina separata</strong>, per rispondere senza cercare nella dispensa. Dopo la verifica trovi la spiegazione di ogni risposta.</p>
+<p><a href="quiz.html" class="learn-btn learn-btn-primary" style="margin-top:0.6em">📝 Apri il quiz (5 domande) →</a></p>
+<p style="font-size:0.85em;color:var(--c-text-muted);margin-top:0.8em">Soglia di superamento: 60% di risposte corrette. Puoi riprovare se non passi al primo tentativo.</p>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="ripassare-flashcard">Ripassare · Flashcard<a class="headerlink" href="#ripassare-flashcard" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Rispondi a mente, poi gira la carta.</p>
+<div class="flashcards-carousel" data-modulo="06-evidenze">
+<div class="flashcards-display">
+<div aria-label="Flashcard 1 di 6" class="flashcard" data-index="0" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Che cosa indica una domanda ferma?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Dove guardare: nel gioco, nella regia o nel debriefing.</span></div>
+</div>
+<div aria-label="Flashcard 2 di 6" class="flashcard hidden" data-index="1" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Che cos'è l'effetto soffitto?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Una domanda già alta nella prova «prima» ha poco spazio per salire.</span></div>
+</div>
+<div aria-label="Flashcard 3 di 6" class="flashcard hidden" data-index="2" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Una conclusione sostenuta</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Dice solo ciò che i dati di quella classe mostrano.</span></div>
+</div>
+<div aria-label="Flashcard 4 di 6" class="flashcard hidden" data-index="3" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Tre conclusioni non permesse</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Generalizzare, confrontare senza un gruppo di confronto, parlare di singoli studenti.</span></div>
+</div>
+<div aria-label="Flashcard 5 di 6" class="flashcard hidden" data-index="4" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Tenere, rivedere o ritirare?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Una decisione per la propria classe, motivata con le evidenze.</span></div>
+</div>
+<div aria-label="Flashcard 6 di 6" class="flashcard hidden" data-index="5" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Perché una terza prova dopo qualche settimana?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Per vedere che cosa è rimasto. È un indizio, non una dimostrazione.</span></div>
+</div>
+</div>
+<div class="flashcards-controls"><button class="learn-btn fc-prev" aria-label="Carta precedente">← Precedente</button><span class="flashcards-counter"><span class="fc-current">1</span> / <span class="fc-total">6</span></span><button class="learn-btn fc-next" aria-label="Carta successiva">Successiva →</button></div>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="scaricare-risorse">Scaricare · Risorse<a class="headerlink" href="#scaricare-risorse" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<ul>
+<li><a download href="risorse/dispensa-modulo-6.pdf">Dispensa modulo 6 (PDF, 239 KB)</a></li>
+<li><a download href="risorse/scheda-modulo-6.pdf">Scheda modulo 6 (PDF, 128 KB)</a></li>
+<li><a download href="risorse/slide-modulo-6.pdf">Slide modulo 6 (PDF, 501 KB)</a></li>
+</ul>
+<p><strong>In classe (facoltativo).</strong> Condividi con la classe, in forma aggregata, che cosa è cambiato tra la prova «prima» e la prova «dopo», e applica la decisione che hai preso.</p>
+<ul>
+<li><a href="https://www.proftecnologia.it/giochi/kit-valutazione-giochi.pdf" rel="noopener" target="_blank">Kit di valutazione: cinque domande per ogni gioco (PDF)</a></li>
+<li><a href="https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/valutazione-e-portfolio.pdf" rel="noopener" target="_blank">Rubriche e portfolio del corso in presenza (PDF)</a></li>
+</ul>
+</div>
+</div>
+<div class="learn-footer">
+  <div class="module-completion" id="mod-completion-06-evidenze">
+    <input type="checkbox" id="cb-06-evidenze" data-modulo="06-evidenze">
+    <label for="cb-06-evidenze">Segna questo modulo come <strong>completato</strong></label>
+  </div>
+  <nav class="module-nav" data-modulo-nav>
+    <a class="learn-btn nav-prev" data-prev href="#" style="display:none">← Modulo precedente</a>
+    <a class="learn-btn learn-btn-primary nav-next" data-next href="#" style="display:none">Vai alla voce successiva →</a>
+  </nav>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Piede" >
+        
+          
+          <a href="../05-far-progettare/quiz.html" class="md-footer__link md-footer__link--prev" aria-label="Precedente: Quiz del modulo 5">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Precedente
+              </span>
+              <div class="md-ellipsis">
+                Quiz del modulo 5
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="quiz.html" class="md-footer__link md-footer__link--next" aria-label="Successivo: Quiz del modulo 6">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Successivo
+              </span>
+              <div class="md-ellipsis">
+                Quiz del modulo 6
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Antonio Scaramuzzino. Tutti i diritti riservati.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "navigation.top", "navigation.tracking", "navigation.footer", "content.code.copy", "content.tabs.link", "toc.follow", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/manifest.d20d658e.js"></script>
+      
+        <script src="../assets/extra.97d7e92b.js"></script>
+      
+        <script src="../assets/laboratorio.312cc867.js"></script>
+      
+    
+  </body>
+</html>

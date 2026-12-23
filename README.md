@@ -72,3 +72,25 @@ come "in arrivo" senza link attivo — utile per annunciare corsi futuri.
 
 Per superare questi limiti servirebbe un vero LMS con backend — fuori dallo scope attuale.
 ```
+
+## Corsi ospitati in questo repository
+
+`giochi-didattici/` («Giocare per imparare la Tecnologia») è generato: non va modificato a mano.
+I contenuti stanno in `sorgenti/giochi-didattici/`, il motore in `sorgenti/strumenti/mooc_builder/`.
+
+```bash
+pip install mkdocs-material pymdown-extensions pyyaml jinja2
+sorgenti/pubblica.sh giochi-didattici
+```
+
+Slide e PDF di ogni modulo si rigenerano a parte, dopo aver cambiato `slide.yaml`, `dispensa.md` o
+`laboratorio.yaml` (serve Node con Playwright):
+
+```bash
+python3 sorgenti/strumenti/materiali.py giochi-didattici
+```
+
+Per attivare l'attestato basta scrivere l'indirizzo del modulo in `attestato_url` (`corso.yaml`).
+Podcast e video compaiono da soli aggiungendo `audio.m4a` e `videotutorial:` ai moduli.
+
+`sorgenti/` è escluso dal sito (`.vercelignore`).

@@ -1,0 +1,41 @@
+---
+title: "Quiz del modulo {{ idx }}"
+hide:
+  - toc
+search:
+  exclude: true
+---
+
+<div class="course-page-header" data-modulo="{{ slug }}">
+<div class="cph-eyebrow">VERIFICA · MODULO {{ idx }}</div>
+<h1 class="cph-title">{{ m.titolo.split(' — ')[-1] }}</h1>
+<p class="cph-summary">Verifica della comprensione. Soglia: <strong>60% di risposte corrette</strong> per completare l'attività.</p>
+<div class="cph-meta">
+  <span class="cph-meta-item"><strong>{{ quiz.domande|length }} domande</strong></span>
+  <span class="cph-meta-item">Soglia: <strong>{{ ((quiz.domande|length) * 0.6) | round(0, 'ceil') | int }}/{{ quiz.domande|length }}</strong></span>
+  <span class="cph-meta-item">Tentativi <strong>illimitati</strong></span>
+</div>
+</div>
+
+<div class="learn-card" markdown="1">
+
+<div class="learn-card-body" markdown="1">
+
+<div class="quiz-container" data-modulo="{{ slug }}" markdown="1">
+{% for d in quiz.domande %}
+<div class="quiz-question" data-correct="{{ d.corretta }}" markdown="0"><p class="quiz-q-text"><span class="q-num">{{ loop.index }}</span><span>{{ d.testo }}</span></p><ul class="quiz-options">{% set outer = loop %}{% for opt in d.opzioni %}<li><label><input type="radio" name="q_{{ slug }}_{{ outer.index0 }}" value="{{ loop.index0 }}"> <span>{{ opt }}</span></label></li>{% endfor %}</ul><div class="quiz-feedback"><p class="quiz-result"></p><p class="quiz-explanation"><em>{{ d.spiegazione }}</em></p></div></div>
+{% endfor %}
+<div class="quiz-actions">
+  <button class="learn-btn learn-btn-primary quiz-check">Verifica le risposte</button>
+  <button class="learn-btn quiz-retry">Riprova</button>
+  <span class="quiz-score"></span>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<div style="margin: 2em 0; text-align: center;">
+<a href="index.html" class="learn-btn">← Torna al Modulo {{ idx }}</a>
+</div>

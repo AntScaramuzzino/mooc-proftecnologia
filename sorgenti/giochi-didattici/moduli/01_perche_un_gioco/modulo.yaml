@@ -1,0 +1,14 @@
+titolo: "Modulo 1 — Perché un gioco, e quando no"
+sommario: "Da premio di fine lezione a strumento: come riconoscere un gioco che insegna davvero e scegliere quello giusto per un tuo argomento."
+durata_minuti: 90
+figura: {file: campione-misterioso.webp, alt: "Schermata del gioco Il campione misterioso"}
+obiettivi:
+  - "Leggere un gioco su tre livelli: regole, comportamenti, esperienze (modello MDA)"
+  - "Riconoscere un quiz travestito da gioco con la prova dell'integrazione"
+  - "Scegliere un gioco per una tua MicroCompetenza (MC) motivando la scelta con tre criteri"
+  - "Indicare almeno un caso in cui quel gioco non va usato"
+in_classe: "Presenta alla classe il gioco che hai scelto: che cosa allena e perché lo giocherete. Il gioco si conduce dopo il modulo 2."
+risorse:
+  - {nome: "Tutti i giochi del Book, con scheda e materiali", url: "https://book.proftecnologia.it/giochi"}
+  - {nome: "Schede e modelli del corso, da stampare (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/schede-e-modelli.pdf"}
+prompt: "Insegno Tecnologia nella secondaria di primo grado. Per l'argomento [scrivi l'argomento] sto valutando il gioco [nome e regole in tre righe]. Fammi una domanda alla volta per verificare: se tolgo il contenuto disciplinare, il gioco funziona ancora? Alla fine riassumi i punti deboli. Non inventare informazioni sul gioco."

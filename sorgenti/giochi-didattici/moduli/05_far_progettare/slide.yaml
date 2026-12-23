@@ -1,0 +1,30 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Che cosa imparano gli studenti quando un gioco lo progettano?", nota: "Devono capire la MC abbastanza bene da trasformarla in una regola."}
+- tipo: griglia
+  titolo: "Il corso «Diventa game designer»: 8 lezioni"
+  voci: ["Che cos'è un gioco?", "Gli ingredienti di base", "Il motore del gioco", "Premi e trucchi", "Chi gioca?", "La molecola del gioco", "Progetta il tuo gioco", "Prova, ascolta, migliora"]
+- tipo: passi
+  titolo: "Ogni lezione, cinque passi"
+  voci: [["Obiettivo", "Che cosa saprò fare"], ["Guarda", "Un concetto con un esempio"], ["Prova", "Lo uso su un gioco"], ["Costruisci", "Produco qualcosa"], ["Verifica", "Controllo che cosa ho capito"]]
+- {tipo: frase, sopra: "Il passaporto del designer", titolo: "Otto timbri. Ognuno dice che cosa lo studente sa fare.", nota: "Non è un punteggio e non si confronta tra compagni."}
+- tipo: tabella
+  titolo: "La griglia per valutare il gioco"
+  colonne: ["Riga", "Che cosa guarda"]
+  righe: [["Collegamento con la MC", "Il contenuto sta nel gioco o è appiccicato sopra?"], ["Regole comprensibili", "Chi legge riesce a giocare?"], ["Ciclo che funziona", "Mossa, turno, partita: si chiude?"], ["Modifica motivata", "Una regola cambiata, con un perché dal playtest"]]
+  nota: "Si consegna prima di progettare."
+- tipo: confronto
+  titolo: "Un gioco dell'oca sulle rinnovabili"
+  a: {titolo: "Versione 1", voci: ["Casella «sole»: pesca una domanda", "Senza domande si gioca lo stesso"]}
+  b: {titolo: "Una direzione per la 2", voci: ["L'energia cambia con la stagione", "Si sceglie dove costruire l'impianto"]}
+  nota: "Esempio costruito, non il gioco di una classe reale."
+- tipo: confronto
+  titolo: "Che cosa si adatta e che cosa no"
+  a: {titolo: "Si adatta", voci: ["Il linguaggio", "Gli esempi che spiegano ogni riga", "Le alternative per chi scrive con fatica"]}
+  b: {titolo: "Resta fisso", voci: ["Le quattro righe", "La MC come primo criterio"]}
+- tipo: tabella
+  titolo: "Aprire il recinto, per gradi"
+  colonne: ["Quanto", "Che cosa fa la classe"]
+  righe: [["Poco", "Gioca, poi confronta due strategie"], ["Un po'", "Cambia una regola, prevede l'effetto, rigioca"], ["Molto", "Progetta un gioco proprio su una MC"]]
+  nota: "Recinto e parco giochi: Marina Bers, ripresa da Mitchel Resnick"
+- {tipo: frase, sopra: "Attenzione", titolo: "Aperto non vuol dire senza guida.", nota: "La scoperta guidata rende più delle altre forme di insegnamento; quella senza aiuto rende meno dell'insegnamento esplicito (Alfieri e altri, 2011)."}
+- {tipo: frase, sopra: "Da portare via", titolo: "Il docente regista qui non conduce la partita: accompagna i designer.", nota: "Adesso: la scheda «La griglia per la mia classe»."}

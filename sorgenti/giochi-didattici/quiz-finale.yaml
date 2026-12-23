@@ -1,0 +1,102 @@
+soglia: 14
+domande:
+  - modulo: 1
+    testo: "Una partita non ha prodotto la discussione che volevi. Secondo il modello MDA, su che cosa puoi intervenire direttamente?"
+    opzioni: ["Sull'esperienza che gli studenti provano", "Sui comportamenti che emergono in partita", "Su una regola del gioco", "Sul punteggio finale delle squadre"]
+    corretta: 2
+    spiegazione: "Chi progetta controlla solo le meccaniche. Dinamiche ed estetiche cambiano di conseguenza."
+  - modulo: 1
+    testo: "In quale di questi giochi il contenuto sta nella mossa più ripetuta?"
+    opzioni: ["Scegli quale prova fare su un materiale ignoto e scarti ipotesi leggendo il risultato", "Avanzi con il dado e rispondi a una domanda sui materiali", "Peschi una carta materiale e chi ha la più alta vince", "Apri un lucchetto dopo ogni definizione corretta"]
+    corretta: 0
+    spiegazione: "Senza le proprietà dei materiali non ci sarebbe niente da scegliere né da scartare: è integrazione intrinseca."
+  - modulo: 1
+    testo: "Aggiungi punti e badge ai compiti che la classe già svolge. Che cosa stai facendo?"
+    opzioni: ["Un gioco didattico", "Gamification", "Un debriefing", "Un playtest"]
+    corretta: 1
+    spiegazione: "La gamification aggiunge elementi di gioco a un'attività che resta la stessa. Un gioco didattico ha regole proprie, con il contenuto dentro."
+  - modulo: 1
+    testo: "«Router umani» ti interessa, ma la classe non ha mai sentito parlare di pacchetti e indirizzi IP. Che cosa fai?"
+    opzioni: ["Lo gioco lo stesso: capiranno giocando", "Spiego tutto durante la partita", "Rinuncio ai giochi per tutta l'unità", "Introduco prima quei concetti, poi gioco"]
+    corretta: 3
+    spiegazione: "Senza i concetti minimi le scelte diventano casuali. La voce «Prima» della scheda serve a questo."
+  - modulo: 2
+    testo: "Per spiegare le regole ti servono dieci minuti. Che cosa indica?"
+    opzioni: ["Il gioco è troppo complicato per quella classe, o la spiegazione va riscritta", "La classe non è adatta ai giochi", "Conviene togliere il debriefing per recuperare tempo", "Le regole vanno lette ad alta voce due volte"]
+    corretta: 0
+    spiegazione: "Tre minuti bastano per il minimo che serve a iniziare. Il resto si scopre giocando."
+  - modulo: 2
+    testo: "Quale domanda apre bene il debriefing?"
+    opzioni: ["«Avete capito che cos'è la congestione?»", "«Chi ha giocato meglio?»", "«A quale passo si è fermata la vostra busta?»", "«Vi è piaciuto?»"]
+    corretta: 2
+    spiegazione: "Si parte dai fatti, senza giudizi. Le cause e il concetto vengono dopo."
+  - modulo: 2
+    testo: "Quale premio rispetta le regole etiche del corso?"
+    opzioni: ["Una carta a sorpresa per chi gioca ogni giorno", "Una stella per aver usato pochi test, scelti bene", "Il primo posto nella classifica della classe", "Punti doppi negli ultimi trenta secondi"]
+    corretta: 1
+    spiegazione: "Nomina una capacità dimostrata. Gli altri premiano fortuna, presenza, posizione o fretta."
+  - modulo: 3
+    testo: "Quale di queste è un'osservazione utile per risalire a una regola?"
+    opzioni: ["La squadra ha misurato prima la pila, poi metà del circuito", "La squadra si è impegnata molto", "La partita è andata bene", "Il gioco è adatto alla classe terza"]
+    corretta: 0
+    spiegazione: "È un fatto che si può collegare a una regola. Le altre sono impressioni o giudizi."
+  - modulo: 3
+    testo: "Nel Game Design Lab, a che cosa servono i codici delle carte?"
+    opzioni: ["A dare un voto ai giochi", "A stabilire l'ordine in cui usarle", "A indicare la classe a cui sono adatte", "A parlare con i colleghi della stessa meccanica"]
+    corretta: 3
+    spiegazione: "Un linguaggio comune permette di confrontare i giochi senza fraintendersi."
+  - modulo: 3
+    testo: "Quale di queste è una variante ben costruita?"
+    opzioni: ["Cambio squadre, durata e punteggio, poi guardo se va meglio", "Tolgo due gettoni-misura per spingere a dividere il circuito in tratti", "Cambio i nomi dei personaggi per renderlo più attuale", "Chi sbaglia una misura salta il resto della partita"]
+    corretta: 1
+    spiegazione: "Una sola regola cambiata e un effetto dichiarato sulla MC. L'ultima, inoltre, lascia uno studente fermo."
+  - modulo: 4
+    testo: "Conosci un gioco da tavolo con una struttura solida, ma parla d'altro. Dove inserisci il contenuto della MC?"
+    opzioni: ["Nella copertina e nei nomi delle carte", "In un foglio di domande alla fine", "Nella meccanica che si ripete più spesso", "Nel premio per chi vince"]
+    corretta: 2
+    spiegazione: "Se cambiano solo nomi e figure, si impara quello che si imparava prima."
+  - modulo: 4
+    testo: "Quale di queste è un'ipotesi di design completa?"
+    opzioni: ["Se il gioco è divertente, la classe imparerà", "Se vede crollare il raccolto dopo la monocoltura, capirà la rotazione: lo vediamo quando alterna una leguminosa", "Il gioco parla di rotazione delle colture", "Alla fine facciamo una verifica scritta"]
+    corretta: 1
+    spiegazione: "Ci sono l'azione, ciò che ci aspettiamo che lo studente capisca e il segnale da osservare."
+  - modulo: 4
+    testo: "Hai scritto quattro dei cinque campi essenziali: manca la prova dell'integrazione. Che cosa fai?"
+    opzioni: ["Costruisco il prototipo e ci penso dopo", "Compilo gli altri nove campi", "Passo alla versione digitale", "Non costruisco ancora: il gioco non è pronto"]
+    corretta: 3
+    spiegazione: "I cinque campi decidono se il gioco ha senso. Gli altri si possono rivedere dopo le prime prove."
+  - modulo: 4
+    testo: "Uno studente sbaglia due volte sullo stesso punto. Come si comporta un «aiuto che si ritira»?"
+    opzioni: ["Compare, diventa più esplicito se serve, e sparisce quando lo studente riesce", "Resta visibile per tutta la partita", "Dà subito la soluzione", "Toglie punti a ogni richiesta"]
+    corretta: 0
+    spiegazione: "Sostiene quando serve e poi lascia fare da soli."
+  - modulo: 5
+    testo: "Che cosa dice un timbro del passaporto del designer?"
+    opzioni: ["Quante lezioni di seguito lo studente ha frequentato", "In che posizione è rispetto ai compagni", "Che cosa lo studente sa fare", "Il voto del gioco progettato"]
+    corretta: 2
+    spiegazione: "Nomina una capacità. Non è un punteggio e non si confronta."
+  - modulo: 5
+    testo: "Una squadra cambia una regola nella versione 2 «perché così è più bello». Quale riga della griglia è debole?"
+    opzioni: ["Regole comprensibili", "Modifica motivata", "Collegamento con la MC", "Ciclo che funziona"]
+    corretta: 1
+    spiegazione: "Il motivo del cambiamento deve venire da un'osservazione del playtest."
+  - modulo: 5
+    testo: "Vuoi mostrare ai colleghi i giochi costruiti dalla classe. Come fai?"
+    opzioni: ["Con nome e cognome degli autori, per valorizzarli", "Con le foto delle squadre al lavoro", "Con i voti accanto a ogni gioco", "In forma anonima, senza volti né nomi"]
+    corretta: 3
+    spiegazione: "Sono opere di minorenni: si condividono solo anonime."
+  - modulo: 6
+    testo: "In una classe di 20 studenti una domanda passa da 11 a 12 risposte corrette. Come la leggi?"
+    opzioni: ["Differenza minima: è uno studente in più, non basta per concludere", "Il gioco ha funzionato", "Il gioco va ritirato", "Lo studente che ha cambiato risposta va premiato"]
+    corretta: 0
+    spiegazione: "Con numeri piccoli una risposta sposta cinque punti percentuali. E i dati non si leggono mai per singolo studente."
+  - modulo: 6
+    testo: "Perché da una sola classe non puoi dire che il gioco è meglio della lezione frontale?"
+    opzioni: ["Perché i giochi non si possono valutare", "Perché servono almeno dieci domande", "Perché non hai un gruppo di confronto", "Perché i dati sono anonimi"]
+    corretta: 2
+    spiegazione: "Senza una classe che ha seguito un'altra strada non puoi separare l'effetto del gioco dal resto."
+  - modulo: 6
+    testo: "Quale motivazione sostiene la decisione di rivedere un gioco?"
+    opzioni: ["«Un collega lo usa in modo diverso»", "«La domanda 3 è rimasta ferma e nelle note nessuno ha usato le parole della MC»", "«Alcuni studenti si sono annoiati, mi pare»", "«Ne ho trovato uno più nuovo»"]
+    corretta: 1
+    spiegazione: "Cita due evidenze raccolte in classe e indica dove intervenire."

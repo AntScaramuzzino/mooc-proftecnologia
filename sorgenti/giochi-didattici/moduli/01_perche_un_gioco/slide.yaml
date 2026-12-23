@@ -1,0 +1,31 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Che cosa deve succedere perché una partita diventi apprendimento?", nota: "Spesso il gioco arriva come premio di fine lezione. Il problema non è il gioco: è il posto che gli diamo."}
+- tipo: passi
+  titolo: "La pratica che proviamo a cambiare"
+  voci: [["Scegliere", "a partire da una MicroCompetenza (MC)"], ["Condurre", "con una regia in tre tempi"], ["Chiudere", "con un debriefing"], ["Misurare", "con la prova prima/dopo"]]
+- tipo: tabella
+  titolo: "Leggere un gioco con il modello MDA"
+  colonne: ["Livello", "Che cos'è", "Chi lo decide"]
+  righe: [["Meccaniche", "Le regole", "Il designer, per iscritto"], ["Dinamiche", "I comportamenti che le regole producono", "Nessuno: emergono in partita"], ["Estetiche", "Le esperienze di chi gioca", "Il giocatore, mentre gioca"]]
+  nota: "Hunicke, LeBlanc, Zubek (2004)"
+- tipo: esempio
+  titolo: "Il campione misterioso, letto con MDA"
+  img: campione-misterioso.webp
+  voci: ["**Meccaniche.** Ogni test costa un gettone e restituisce un referto.", "**Dinamiche.** Con i gettoni contati si smette di provare a caso.", "**Estetiche.** Indagine, esclusione, collaborazione."]
+- {tipo: frase, sopra: "La prova dell'integrazione", titolo: "Se tolgo il contenuto della MC, il gioco funziona ancora?", nota: "Se la risposta è sì, è un quiz travestito da gioco."}
+- tipo: confronto
+  titolo: "Dove sta il contenuto?"
+  a: {titolo: "Quiz travestito", voci: ["Tiri il dado e avanzi", "Il contenuto è un pedaggio da pagare", "Senza domande si gioca lo stesso"]}
+  b: {titolo: "Gioco integrato", voci: ["Scegli un test e leggi il referto", "Il contenuto serve per decidere", "Senza le proprietà dei materiali il gioco sparisce"]}
+- tipo: confronto
+  titolo: "Che cosa dice la ricerca"
+  a: {titolo: "Non dice", voci: ["Che ogni gioco funziona", "Che funzionerà nella tua classe"]}
+  b: {titolo: "Dice", voci: ["In media gli effetti sono positivi", "Il modo in cui il gioco è progettato fa differenza"]}
+  nota: "Clark, Tanner-Smith, Killingsworth (2016); Sailer, Homner (2020)"
+- tipo: passi
+  titolo: "Tre criteri per scegliere"
+  voci: [["Legame con la MC", "La mossa più ripetuta esercita la MC che devo svolgere?"], ["Tempo", "Ci stanno partita, debriefing e prove prima/dopo?"], ["Gruppo classe", "Quanti studenti, quali ruoli, quali prerequisiti?"]]
+- tipo: passi
+  titolo: "Quando un gioco non serve"
+  voci: [["Procedura da memorizzare", "Un esercizio ben fatto costa meno tempo e rende di più"], ["Mancano i concetti minimi", "Le scelte diventano casuali"], ["Non c'è tempo per il debriefing", "Meglio rimandare la partita"]]
+- {tipo: frase, sopra: "Da portare via", titolo: "Il primo gesto del docente regista avviene prima della partita, con la scheda del gioco in mano.", nota: "Adesso: dispensa, esercizi e la scheda «Il gioco giusto per la mia MC»."}

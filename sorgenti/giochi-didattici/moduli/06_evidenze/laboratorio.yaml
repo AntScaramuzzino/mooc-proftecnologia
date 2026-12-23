@@ -1,0 +1,75 @@
+intro: "Leggi il caso, classifica le domande, poi decidi quali conclusioni reggono."
+caso:
+  titolo: "Il caso: un gioco sulle tecniche agronomiche"
+  avviso: "Caso fittizio. Classe, numeri e diario sono inventati per l'esercizio, e le domande non sono quelle del kit del Book."
+  testo: "In una seconda di 20 studenti, tutti presenti a entrambe le prove, il docente conduce un gioco sulla gestione di un campo. La prova «prima» è di lunedì; partita, debriefing e prova «dopo» sono di giovedì."
+  totale: 20
+  righe:
+    - ["D1", "Che cos'è la rotazione delle colture", 17, 18]
+    - ["D2", "Perché si alternano le leguminose", 6, 14]
+    - ["D3", "Che effetto ha la monocoltura sul suolo", 9, 16]
+    - ["D4", "A che cosa serve il sovescio", 8, 9]
+    - ["D5", "Quale irrigazione spreca meno acqua", 11, 6]
+  note:
+    - "Per mercoledì il docente aveva assegnato a casa due pagine del libro sulla monocoltura."
+    - "Nel gioco l'irrigazione a pioggia costava meno di quella a goccia, e l'acqua consumata non si contava."
+    - "Diario di bordo: «Il sovescio è una carta che nessuna squadra ha giocato»."
+esercizi:
+  - id: lettura
+    titolo: "Migliorata, ferma o peggiorata?"
+    consegna: "In questa classe ogni studente vale 5 punti percentuali. Usa questa regola: fino a due risposte di differenza, la domanda è ferma."
+    opzioni: ["Migliorata", "Ferma", "Peggiorata"]
+    voci:
+      - {testo: "D1 · da 17 a 18", giusta: 1, perche: "Una risposta in più. Inoltre partiva dall'85%: aveva poco spazio per salire."}
+      - {testo: "D2 · da 6 a 14", giusta: 0, perche: "Otto risposte in più, dal 30% al 70%."}
+      - {testo: "D3 · da 9 a 16", giusta: 0, perche: "Sette risposte in più, dal 45% all'80%. Sul perché, però, c'è un dubbio: guarda le note."}
+      - {testo: "D4 · da 8 a 9", giusta: 1, perche: "Una sola risposta in più."}
+      - {testo: "D5 · da 11 a 6", giusta: 2, perche: "Cinque risposte in meno, dal 55% al 30%."}
+  - id: conclusioni
+    titolo: "I dati lo permettono?"
+    consegna: "Distingui le conclusioni che i dati sostengono da quelle che non permettono."
+    opzioni: ["Sostenuta", "Non permessa"]
+    voci:
+      - {testo: "«In questa classe le risposte corrette a D2 sono passate da 6 a 14 su 20.»", giusta: 0, perche: "Descrive un dato, senza andare oltre."}
+      - {testo: "«La partita ha fatto capire la monocoltura.»", giusta: 1, perche: "Tra le due prove c'è stato anche il compito a casa. I due effetti non si possono separare."}
+      - {testo: "«Il gioco potrebbe aver suggerito che l'irrigazione a pioggia conviene: è un'ipotesi da controllare.»", giusta: 0, perche: "È dichiarata come ipotesi e si appoggia a una regola del gioco. La verifica: contare l'acqua consumata e rigiocare."}
+      - {testo: "«Questo gioco rende più del libro.»", giusta: 1, perche: "Non c'è un gruppo di confronto."}
+      - {testo: "«Su D4 il gioco non ha lavorato: la carta del sovescio non è mai stata usata.»", giusta: 0, perche: "Dato e diario concordano. Indica che cosa rivedere: rendere conveniente quella carta."}
+aperta:
+  domanda: "Tenere, rivedere o ritirare? Scrivi la tua decisione su questo gioco e motivala con almeno due evidenze. Poi confrontala con la traccia."
+  traccia: "Una decisione ragionevole è rivedere. Il gioco lavora su D2, ma D5 peggiora e una sua regola può averne la colpa: l'acqua consumata non si conta. La prima modifica è una sola, contare l'acqua. Il sovescio (D4) si riprende nella versione successiva, perché cambiando due cose insieme non sapresti quale ha funzionato. Su D3 non si conclude nulla: la volta dopo si evita il compito a casa tra le due prove. Ritirare sarebbe prematuro, tenere così com'è rinforzerebbe un'idea sbagliata. Altre risposte vanno bene, se citano le evidenze e ne dichiarano i limiti."
+scheda:
+  titolo: "I miei dati e la mia decisione"
+  intro: "Usa i risultati aggregati della tua classe. Se hai giocato con i colleghi o non hai ancora giocato, compila il piano dei 90 giorni e torna sui dati più avanti."
+  sezioni:
+    - titolo: "I dati della classe"
+      campi:
+        - {id: gioco, tipo: gioco, label: "Gioco", obbligatorio: true, eredita: "01:gioco"}
+        - {id: dati, tipo: primadopo, label: "Risposte corrette, sommate per tutta la classe", aiuto: "Solo numeri: nessun nome, nessun risultato individuale."}
+    - titolo: "Che cosa posso dire"
+      campi:
+        - {id: sostenuta, tipo: area, label: "Una conclusione che i miei dati sostengono, con il suo limite", aiuto: "Senza dati del kit usa il diario, e scrivi che i dati mancano."}
+        - {id: nonpermessa, tipo: area, label: "Una conclusione che sarei tentato di scrivere, ma che i dati non permettono", righe: 2}
+    - titolo: "La decisione"
+      campi:
+        - id: decisione
+          tipo: radio
+          label: "Questo gioco, per questa classe:"
+          opzioni:
+            - {t: "Lo tengo", ok: true, msg: "Scrivi anche che cosa controllerai la prossima volta."}
+            - {t: "Lo rivedo", ok: true, msg: "Indica una modifica precisa: una regola, la regia o il debriefing."}
+            - {t: "Lo ritiro", ok: true, msg: "Indica l'alternativa: un altro gioco o un esercizio."}
+            - {t: "Non posso ancora decidere", ok: true, msg: "È una risposta onesta: metti la sperimentazione nel piano dei 90 giorni."}
+          obbligatorio: true
+        - {id: motivo, tipo: area, label: "Le evidenze su cui mi appoggio, e che cosa cambio", obbligatorio: true}
+    - titolo: "Il piano dei 90 giorni"
+      campi:
+        - {id: piano, tipo: area, label: "Quale gioco, in quale classe, entro quando, con quale evidenza", obbligatorio: true}
+        - {id: g30, tipo: data, label: "Verifica a 30 giorni"}
+        - {id: g60, tipo: data, label: "Verifica a 60 giorni"}
+        - {id: g90, tipo: data, label: "Verifica a 90 giorni"}
+  criteri:
+    - "La decisione cita almeno due evidenze"
+    - "Ho dichiarato almeno un limite"
+    - "Nessuna frase riguarda un singolo studente"
+    - "Il piano ha un gioco, una classe, una data e un'evidenza"

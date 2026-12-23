@@ -1,0 +1,48 @@
+---
+title: "Quiz finale"
+hide:
+  - toc
+search:
+  exclude: true
+---
+
+# Quiz finale{% if corso.attestato_url %} di certificazione{% endif %}
+
+<div id="quiz-gate" class="quiz-gate" data-modules-required="{{ modules|length }}" markdown="0">
+<div class="gate-locked">
+<div class="lock-icon">🔒</div>
+<h2>Quiz bloccato</h2>
+<p>Per accedere al quiz finale completa prima <strong>tutte le attività</strong> dei {{ modules|length }} moduli: slide, dispensa, esercizi, scheda, quiz, flashcard e risorse. Se un'attività l'hai già svolta altrove, puoi segnare il modulo come completato in fondo alla sua pagina.</p>
+<div class="gate-progress">
+<div class="gate-progress-bar"><div class="gate-progress-fill" id="gate-progress-fill"></div></div>
+<div class="gate-progress-stats" id="gate-progress-stats">Caricamento…</div>
+</div>
+<h3>Cosa ti manca</h3>
+<ul id="gate-missing" class="gate-missing"><li>Caricamento…</li></ul>
+<p>I tuoi progressi sono salvati nel <strong>browser</strong>. Se cambi browser o cancelli i suoi dati, li perdi.</p>
+</div>
+<div class="gate-unlocked">
+<div class="unlock-icon">🎓</div>
+<h2>Quiz sbloccato</h2>
+<p>Hai completato i {{ modules|length }} moduli.</p>
+<ul>
+<li><strong>{{ finale.domande|length }} domande</strong> sui contenuti di tutti i moduli</li>
+<li><strong>Soglia di superamento</strong>: {{ finale.soglia }} risposte corrette su {{ finale.domande|length }} ({{ (100 * finale.soglia / finale.domande|length)|round|int }}%)</li>
+<li><strong>Tempo</strong>: nessun limite</li>
+<li><strong>Tentativi</strong>: illimitati</li>
+<li><strong>Esito</strong>: {% if corso.attestato_url %}se superi il quiz trovi qui il modulo per chiedere l'attestato{% else %}le risposte e il punteggio restano nel tuo browser. Questo corso, per ora, non rilascia un attestato{% endif %}</li>
+</ul>
+</div>
+</div>
+
+<div id="domande-finali" class="quiz-container" data-finale data-soglia="{{ finale.soglia }}"{% if corso.attestato_url %} data-attestato="{{ corso.attestato_url }}"{% endif %} markdown="0" hidden>
+{% for d in finale.domande %}<div class="quiz-question" data-correct="{{ d.corretta }}" data-modulo="{{ d.modulo }}"><p class="quiz-q-text"><span class="q-num">{{ loop.index }}</span><span>{{ d.testo }}</span></p><ul class="quiz-options">{% set outer = loop %}{% for opt in d.opzioni %}<li><label><input type="radio" name="f_{{ outer.index0 }}" value="{{ loop.index0 }}"> <span>{{ opt }}</span></label></li>{% endfor %}</ul><div class="quiz-feedback"><p class="quiz-result"></p><p class="quiz-explanation"><em>{{ d.spiegazione }}</em></p></div></div>
+{% endfor %}
+<p id="finale-avviso" class="lab-msg" aria-live="polite"></p>
+<div class="quiz-actions">
+<button type="button" class="learn-btn learn-btn-primary quiz-check">Verifica le risposte</button>
+<button type="button" class="learn-btn quiz-retry">Riprova</button>
+<span class="quiz-score"></span>
+</div>
+<div id="finale-esito" class="finale-esito" aria-live="polite"></div>
+</div>

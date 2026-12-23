@@ -1,0 +1,62 @@
+intro: "Percorri una lezione del corso ragazzi nei panni di uno studente: capirai dove ci si blocca. Poi prova la griglia su tre giochi."
+gioca:
+  - {nome: "Diventa game designer, lezione 1", url: "https://www.proftecnologia.it/giochi/corso/ragazzi#modulo-1", minuti: "30 minuti", nota: "Annota in quale passo ti sei bloccato e che cosa dovrebbe preparare il docente."}
+esercizi:
+  - id: griglia
+    titolo: "Tre giochi di studenti, una griglia"
+    consegna: "I tre giochi sono inventati per l'esercizio. Per ognuno scegli la prima cosa da chiedere alla squadra."
+    voci:
+      - testo: "«Raccolta lampo». Si pescano oggetti e si mettono nel bidone giusto. Chi sbaglia paga lo smaltimento con le proprie monete; chi finisce le monete chiede aiuto al vicino. Le regole sono scritte in dieci righe fitte e nessuno, fuori dalla squadra, ha capito quando finisce la partita."
+        opzioni:
+          - {t: "Collegamento con la MC", ok: false, perche: "Qui è forte: la mossa ripetuta è decidere dove va un rifiuto, e l'errore ha un costo."}
+          - {t: "Regole comprensibili e chiusura della partita", ok: true, perche: "Il contenuto sta nella mossa. Quello che manca è come finisce, scritto in modo che un'altra squadra lo capisca."}
+          - {t: "La grafica delle carte", ok: false, perche: "Non è tra le quattro righe della griglia."}
+      - testo: "«Il giro del pane». Plancia bellissima con grano, mulino e forno. Si tira il dado; sulle caselle rosse si risponde a una domanda sulla filiera. Regole chiare, partita di venti minuti."
+        opzioni:
+          - {t: "Regole comprensibili", ok: false, perche: "Funzionano: il gioco dell'oca lo conoscono tutti."}
+          - {t: "Ciclo che funziona", ok: false, perche: "La partita si chiude, il ciclo c'è."}
+          - {t: "Collegamento con la MC", ok: true, perche: "Senza domande si gioca lo stesso. Una richiesta possibile: e se ogni passaggio della filiera fosse una scelta che cambia costo e qualità del pane?"}
+      - testo: "«Ponte sicuro». Con dieci listelli si costruisce un ponte sulla plancia; ogni turno passa un peso maggiore. Nella versione 2 i listelli sono diventati otto. Alla domanda «perché?» la squadra risponde: «Così è più difficile»."
+        opzioni:
+          - {t: "Modifica motivata", ok: true, perche: "La modifica c'è, ma non nasce da un'osservazione. Chiedi: che cosa avete visto nella prova che vi ha fatto togliere due listelli?"}
+          - {t: "Collegamento con la MC", ok: false, perche: "La struttura del ponte decide se regge: il contenuto sta nella mossa."}
+          - {t: "Ciclo che funziona", ok: false, perche: "Turno e progressione del peso sono chiari."}
+  - id: recinto
+    titolo: "Quanto si apre il recinto?"
+    consegna: "Colloca ogni attività."
+    opzioni: ["Poco", "Un po'", "Molto"]
+    voci:
+      - testo: "Dopo la partita due squadre confrontano le loro strategie."
+        giusta: 0
+        perche: "Obiettivo e regole restano quelli. Si apre la discussione, in una decina di minuti."
+      - testo: "Ogni squadra cambia una regola, prevede che cosa succederà e rigioca."
+        giusta: 1
+        perche: "Una sola scelta aperta, con una previsione da controllare."
+      - testo: "Le squadre progettano un gioco proprio su una MC."
+        giusta: 2
+        perche: "Decidono obiettivo, regole e materiali. Tema, esempi e feedback restano compito tuo."
+scheda:
+  titolo: "La griglia per la mia classe"
+  intro: "Le quattro righe non cambiano. Cambiano le parole e gli esempi, che devono essere quelli dei tuoi studenti."
+  sezioni:
+    - titolo: "Le quattro righe, con parole loro"
+      campi:
+        - {id: r1, tipo: area, label: "Collegamento con la MC: si vede quando…", righe: 2, obbligatorio: true, esempio: "Se tolgo l'argomento, il nostro gioco si rompe."}
+        - {id: r2, tipo: area, label: "Regole comprensibili: si vede quando…", righe: 2, obbligatorio: true}
+        - {id: r3, tipo: area, label: "Ciclo che funziona: si vede quando…", righe: 2, obbligatorio: true}
+        - {id: r4, tipo: area, label: "Modifica motivata: si vede quando…", righe: 2, obbligatorio: true}
+    - titolo: "Adattamenti"
+      campi:
+        - {id: alternative, tipo: area, label: "Alternative per chi scrive con fatica", righe: 2, esempio: "Regole dettate, oppure disegnate a fumetto"}
+        - id: apertura
+          tipo: radio
+          label: "Da dove comincio con questa classe?"
+          opzioni:
+            - {t: "Poco: confronto di strategie dopo la partita", ok: true, msg: "Un buon primo passo: dieci minuti dopo una partita già prevista."}
+            - {t: "Un po': una regola cambiata e una previsione", ok: true, msg: "Prevedi una lezione. Usa la scheda variante del modulo 3."}
+            - {t: "Molto: un gioco progettato dalla classe", ok: true, msg: "Usa il corso «Diventa game designer»: 8 incontri da 2 ore, o la versione corta da un'ora."}
+        - {id: blocco, tipo: area, label: "Dove mi sono bloccato nella lezione del corso ragazzi, e che cosa preparerei"}
+  criteri:
+    - "Ogni riga descrive qualcosa che si può osservare"
+    - "Il collegamento con la MC è rimasto il primo criterio"
+    - "Uno studente di 11-14 anni capirebbe ogni parola"

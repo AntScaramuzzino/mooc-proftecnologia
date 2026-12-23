@@ -1,0 +1,20 @@
+termini:
+- termine: Corso ragazzi «Diventa game designer»
+  definizione: 'Corso per studenti di 11-14 anni, 8 incontri da 2 ore, che porta ogni squadra a progettare un gioco da tavolo su un argomento di Tecnologia, provato da un''altra squadra e migliorato. Pagina: www.proftecnologia.it/giochi/corso/ragazzi.'
+  forme:
+  - Diventa game designer
+- termine: Feedback cosa/perché/cosa provare
+  definizione: 'Struttura di ogni feedback, sia del gioco allo studente sia del collega al collega: che cosa è successo, perché, che cosa provare. Riguarda il compito, mai la persona.'
+  forme:
+  - cosa, perché, cosa provare
+  - cosa/perché/cosa provare
+- termine: Griglia per i giochi degli studenti
+  definizione: 'Strumento di valutazione del prototipo nel corso ragazzi, a quattro righe: collegamento con la MC, regole comprensibili, ciclo che funziona, modifica motivata. Si consegna prima di progettare.'
+- termine: Passaporto del designer
+  definizione: Nel corso ragazzi, 8 timbri, uno per lezione; ogni timbro dice che cosa lo studente sa fare. Non è un punteggio e non si confronta tra compagni.
+- termine: Recinto / parco giochi
+  definizione: Metafora di Marina Bers ripresa da Mitchel Resnick. Il recinto è un gioco con spazi e obiettivi già decisi, adatto a esercitare una regola; il parco giochi lascia allo studente la scelta di che cosa fare e come.
+  forme:
+  - recinto
+- termine: Sperimentazione
+  definizione: 'Lavoro in classe dopo lo studio del modulo: la 1 (conduzione di un gioco con il kit prima/dopo), la 2 (prova del proprio prototipo), la 3 facoltativa (una lezione del corso ragazzi). Ha sempre un''alternativa con i colleghi.'

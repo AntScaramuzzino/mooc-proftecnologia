@@ -1,0 +1,23 @@
+# Bibliografia
+
+Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in inglese.
+
+## Giochi e apprendimento
+
+- Clark, D. B., Tanner-Smith, E. E., Killingsworth, S. S. (2016). *Digital Games, Design, and Learning: A Systematic Review and Meta-Analysis*. Review of Educational Research, 86(1), 79-122.
+- Habgood, M. P. J., Ainsworth, S. E. (2011). *Motivating Children to Learn Effectively: Exploring the Value of Intrinsic Integration in Educational Games*. Journal of the Learning Sciences, 20(2), 169-206.
+- Sailer, M., Homner, L. (2020). *The Gamification of Learning: a Meta-analysis*. Educational Psychology Review, 32(1), 77-112.
+- Wouters, P., van Nimwegen, C., van Oostendorp, H., van der Spek, E. D. (2013). *A meta-analysis of the cognitive and motivational effects of serious games*. Journal of Educational Psychology, 105(2), 249-265.
+
+## Progettare giochi
+
+- Hunicke, R., LeBlanc, M., Zubek, R. (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.
+- Resnick, M. (2018). *Come i bambini. Immagina, crea, gioca e condividi*. Erickson.
+
+## Competenze dei docenti
+
+- Redecker, C. (2017). *European Framework for the Digital Competence of Educators: DigCompEdu*. JRC, Commissione europea.
+
+## Per continuare
+
+La [bibliografia del gioco](https://www.proftecnologia.it/giochi/bibliografia) su ProfTecnologia raccoglie manuali, saggi e ricerche, con l'indicazione di dove sono usati.

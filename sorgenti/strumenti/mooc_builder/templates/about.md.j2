@@ -1,0 +1,18 @@
+# Informazioni
+
+**{{ corso.titolo }}.** {{ corso.descrizione }}
+
+- **Durata**: circa {{ corso.durata_ore }} ore di studio online
+- **Edizione**: {{ corso.anno }}
+- **Autore**: {{ corso.autore }}
+
+## Tempo stimato
+
+| Modulo | Titolo | Studio online |
+|---|---|---|
+{% for m in modules %}| {{ loop.index }} | [{{ m.meta.titolo.split(' — ')[-1] }}]({{ m.slug }}/index.md) | {{ m.meta.durata_minuti // 60 }}h{% if m.meta.durata_minuti % 60 %} {{ m.meta.durata_minuti % 60 }}m{% endif %} |
+{% endfor %}
+
+I tempi sono una stima e non comprendono il lavoro in classe.
+
+{{ about_extra }}

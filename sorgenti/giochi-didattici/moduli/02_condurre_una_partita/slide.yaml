@@ -1,0 +1,29 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Se il gioco è ben progettato, che cosa resta da fare al docente?", nota: "La partita produce esperienze. Il passaggio dall'esperienza al concetto va guidato."}
+- tipo: passi
+  titolo: "Una regia in tre tempi"
+  voci: [["Prima", "Obiettivo, regole, ruoli, prova «prima»"], ["Durante", "Osservare e annotare"], ["Dopo", "Debriefing e prova «dopo»"]]
+- tipo: passi
+  titolo: "Prima della partita"
+  voci: [["Obiettivo alla lavagna", "Una frase, con le parole della MC"], ["Regole in tre minuti", "Il minimo per iniziare"], ["Ruoli", "Decisi prima, con squadre bilanciate"], ["Prova «prima»", "Cinque domande del kit"]]
+- tipo: confronto
+  titolo: "Durante: quando intervenire"
+  a: {titolo: "Osservo e annoto", voci: ["Una strategia perdente", "Una scelta sbagliata", "Un'ipotesi che non regge"]}
+  b: {titolo: "Intervengo", voci: ["Una regola fraintesa o violata", "Il clima del gruppo si guasta"]}
+  nota: "L'errore che si vede in partita è il materiale migliore per il debriefing."
+- tipo: passi
+  titolo: "Il debriefing: tre domande, in quest'ordine"
+  voci: [["Cosa è successo?", "I fatti, senza giudizi"], ["Perché?", "Le cause e le scelte"], ["Cosa c'entra con la MC?", "Il ponte verso il concetto"]]
+- {tipo: frase, sopra: "La regola che fa la differenza", titolo: "Il docente fa domande e scrive alla lavagna. Non dà le risposte.", nota: "Dura 10-15 minuti: vanno messi nei conti della lezione."}
+- tipo: esempio
+  titolo: "Router umani: il debriefing"
+  img: router-umani.webp
+  voci: ["**Cosa è successo?** Il passo a cui è arrivata ogni frase, le buste perse, la coda più lunga.", "**Perché?** Perché la coda si è formata proprio su quel cavo?", "**Cosa c'entra con la MC?** Chi aggiorna le tabelle nella rete vera?"]
+- tipo: passi
+  titolo: "Il kit prima/dopo"
+  voci: [["Cinque domande", "Le stesse, prima della partita e dopo il debriefing"], ["Lettura per domanda", "Mai per studente"], ["Dati aggregati", "Nessun nome, nessun voto"]]
+- tipo: tabella
+  titolo: "Cinque cose da togliere"
+  colonne: ["Da evitare", "Perché"]
+  righe: [["Classifiche individuali", "Espongono chi fa più fatica"], ["Serie di giorni", "Si gioca per non perderle"], ["Premi casuali", "Premiano la fortuna"], ["Conti alla rovescia da soli", "Mettono fretta e basta"], ["Eliminazioni", "Fermano chi avrebbe più bisogno di giocare"]]
+- {tipo: frase, sopra: "Da portare via", titolo: "Il docente regista si misura nei dieci minuti finali.", nota: "Quante parole diciamo noi, e quante ne facciamo dire?"}

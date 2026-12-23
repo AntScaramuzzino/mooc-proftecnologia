@@ -1,0 +1,1628 @@
+
+<!doctype html>
+<html lang="it" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Smontare un gioco in meccaniche, trovare quella che porta il contenuto e cambiare una sola regola con un'intenzione precisa.">
+      
+      
+        <meta name="author" content="Antonio Scaramuzzino">
+      
+      
+        <link rel="canonical" href="https://mooc.proftecnologia.it/giochi-didattici/03-leggere-un-gioco/index.html">
+      
+      
+        <link rel="prev" href="../02-condurre-una-partita/quiz.html">
+      
+      
+        <link rel="next" href="quiz.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/img/icona.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Modulo 3 — Leggere un gioco come un designer - Giocare per imparare la Tecnologia</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/extra.24d4eaf6.css">
+    
+      <link rel="stylesheet" href="../assets/laboratorio.f9afb753.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#obiettivi-del-modulo" class="md-skip">
+          Vai al contenuto
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Intestazione">
+    <a href="../index.html" title="Giocare per imparare la Tecnologia" class="md-header__button md-logo" aria-label="Giocare per imparare la Tecnologia" data-md-component="logo">
+      
+  <img src="../assets/img/icona.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Giocare per imparare la Tecnologia
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Modulo 3 — Leggere un gioco come un designer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Passa alla modalità scura"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità scura" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="blue"  aria-label="Passa alla modalità chiara"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passa alla modalità chiara" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Cerca" placeholder="Cerca" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Cerca">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Cancella" aria-label="Cancella" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inizializza la ricerca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigazione" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Giocare per imparare la Tecnologia" class="md-nav__button md-logo" aria-label="Giocare per imparare la Tecnologia" data-md-component="logo">
+      
+  <img src="../assets/img/icona.svg" alt="logo">
+
+    </a>
+    Giocare per imparare la Tecnologia
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../01-perche-un-gioco/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 1 — Perché un gioco, e quando no
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 1 — Perché un gioco, e quando no
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-perche-un-gioco/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../02-condurre-una-partita/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 2 — Condurre una partita
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 2 — Condurre una partita
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-condurre-una-partita/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="index.html" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 3 — Leggere un gioco come un designer
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 3 — Leggere un gioco come un designer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../04-progettare-un-gioco/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 4 — Progettare o adattare un gioco
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 4 — Progettare o adattare un gioco
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-progettare-un-gioco/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../05-far-progettare/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 5 — Far progettare i giochi agli studenti
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 5 — Far progettare i giochi agli studenti
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-far-progettare/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../06-evidenze/index.html" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulo 6 — Evidenze e decisioni
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Modulo 6 — Evidenze e decisioni
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-evidenze/quiz.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz del modulo 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quiz-finale.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quiz finale
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bibliografia.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliografia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../portfolio.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Il mio portfolio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossario.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Informazioni
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Indice">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Indice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#obiettivi-del-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Obiettivi del modulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#guardare-slide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guardare · Slide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#leggere-dispensa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Leggere · Dispensa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Leggere · Dispensa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-dal-e-piaciuto-al-perche-ha-funzionato-lo-sguardo-del-designer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Dal «è piaciuto» al «perché ha funzionato»: lo sguardo del designer
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-il-game-design-lab-famiglie-di-meccaniche-codici-e-pittogrammi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Il Game Design Lab: famiglie di meccaniche, codici e pittogrammi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-profili-motivazionali-non-tutti-giocano-per-la-stessa-ragione" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Profili motivazionali: non tutti giocano per la stessa ragione
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-tavola-periodica-e-molecole-un-gioco-come-combinazione-di-meccaniche" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Tavola periodica e molecole: un gioco come combinazione di meccaniche
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-quale-meccanica-porta-la-mc-dal-comportamento-osservato-alla-regola-che-lo-produce" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Quale meccanica porta la MC: dal comportamento osservato alla regola che lo produce
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-cambiare-una-regola-alla-volta-la-variante-e-il-suo-controllo-etico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Cambiare una regola alla volta: la variante e il suo controllo etico
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#riflessione-finale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Riflessione finale
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#portare-in-classe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Portare in classe
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#provare-esercizi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provare · Esercizi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#costruire-scheda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Costruire · Scheda
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verificare-quiz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verificare · Quiz
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ripassare-flashcard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ripassare · Flashcard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scaricare-risorse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scaricare · Risorse
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div class="course-page-header" data-modulo="03-leggere-un-gioco" data-prompt="Queste sono le regole di un gioco didattico: [incolla le regole]. Elenca le meccaniche che riconosci, dalla mossa più ripetuta. Poi proponi tre varianti che cambiano una sola regola ciascuna e, per ognuna, l&#39;effetto che dovrei osservare in classe.">
+  <div class="cph-eyebrow">MODULO 3</div>
+  <h1 class="cph-title">Leggere un gioco come un designer</h1>
+  <p class="cph-summary">Smontare un gioco in meccaniche, trovare quella che porta il contenuto e cambiare una sola regola con un'intenzione precisa.</p>
+  <div class="cph-meta">
+    <span class="cph-meta-item">⏱ <strong>85 min</strong></span>
+    <span class="cph-meta-item">📖 <span data-read></span></span>
+    <span class="cph-meta-item"><strong>7</strong> elementi di apprendimento</span>
+  </div>
+</div>
+
+<div class="learn-card learn-card-objectives">
+<h2 class="learn-card-header" id="obiettivi-del-modulo">Obiettivi del modulo<a class="headerlink" href="#obiettivi-del-modulo" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<ul>
+<li>Scomporre un gioco nelle sue meccaniche con i codici del Game Design Lab</li>
+<li>Riconoscere i profili motivazionali a cui il gioco parla</li>
+<li>Indicare quale meccanica porta il contenuto della MC</li>
+<li>Proporre una variante che cambia una sola regola e controllarla con le regole etiche</li>
+</ul>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="guardare-slide">Guardare · Slide<a class="headerlink" href="#guardare-slide" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Le idee del modulo in 11 slide. Usa le frecce per scorrere, clicca sull'immagine per ingrandire.</p>
+<div class="slide-carousel" data-modulo="03-leggere-un-gioco">
+<div class="slide-stage"><img src="slide/01.webp" class="slide-img" data-index="0" width="1600" height="900" alt="Slide 1 di 11: Modulo 3 — Leggere un gioco come un designer" loading="eager" decoding="async" fetchpriority="high"><img src="slide/02.webp" class="slide-img hidden" data-index="1" width="1600" height="900" alt="Slide 2 di 11: Quando una partita va bene, o va male, quale regola l'ha prodotto?" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/03.webp" class="slide-img hidden" data-index="2" width="1600" height="900" alt="Slide 3 di 11: Game Design Lab: le famiglie di meccaniche" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/04.webp" class="slide-img hidden" data-index="3" width="1600" height="900" alt="Slide 4 di 11: Non tutti giocano per la stessa ragione" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/05.webp" class="slide-img hidden" data-index="4" width="1600" height="900" alt="Slide 5 di 11: Un gioco è una molecola: pochi elementi, legati in un certo modo." loading="lazy" decoding="async" fetchpriority="low"><img src="slide/06.webp" class="slide-img hidden" data-index="5" width="1600" height="900" alt="Slide 6 di 11: Dal comportamento alla regola" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/07.webp" class="slide-img hidden" data-index="6" width="1600" height="900" alt="Slide 7 di 11: Il quadro guasto, scomposto" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/08.webp" class="slide-img hidden" data-index="7" width="1600" height="900" alt="Slide 8 di 11: Tema e meccanica non sono la stessa cosa" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/09.webp" class="slide-img hidden" data-index="8" width="1600" height="900" alt="Slide 9 di 11: Si cambia una regola, e una sola." loading="lazy" decoding="async" fetchpriority="low"><img src="slide/10.webp" class="slide-img hidden" data-index="9" width="1600" height="900" alt="Slide 10 di 11: Il controllo etico della variante" loading="lazy" decoding="async" fetchpriority="low"><img src="slide/11.webp" class="slide-img hidden" data-index="10" width="1600" height="900" alt="Slide 11 di 11: Che cosa produce questa regola? E se la cambiassi?" loading="lazy" decoding="async" fetchpriority="low"></div>
+<div class="slide-controls"><button class="learn-btn slide-prev" aria-label="Slide precedente">← Precedente</button><span class="slide-counter"><span class="slide-current">1</span> / <span class="slide-total">11</span></span><button class="learn-btn slide-next" aria-label="Slide successiva">Successiva →</button></div>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="leggere-dispensa">Leggere · Dispensa<a class="headerlink" href="#leggere-dispensa" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body" data-reading-content="data-reading-content">
+<p><strong>Domanda di fondo.</strong> Quando una partita va bene, o va male, quale regola l'ha prodotto?</p>
+<h4 id="31-dal-e-piaciuto-al-perche-ha-funzionato-lo-sguardo-del-designer">3.1 Dal «è piaciuto» al «perché ha funzionato»: lo sguardo del designer<a class="headerlink" href="#31-dal-e-piaciuto-al-perche-ha-funzionato-lo-sguardo-del-designer" title="Permanent link">&para;</a></h4>
+<p>Dopo una partita in classe ognuno di noi ha un fatto osservato e, spesso, una sorpresa: una
+squadra che ha trovato una strategia imprevista, uno studente silenzioso che ha preso in mano il
+gruppo, una regola che nessuno ha usato. Il passo naturale è giudicare: «è piaciuto», «non ha
+funzionato». Il passo che proponiamo è un altro: chiedersi quale regola ha prodotto quel
+comportamento.</p>
+<p>È lo sguardo del modello MDA (modulo 1) usato all'indietro. Nel modulo 1 lo abbiamo usato
+per prevedere: da queste regole, quali comportamenti? Qui lo usiamo per spiegare: dato questo
+comportamento visto in classe, da quale <span class="g-term" data-def="Nel modello MDA, le regole scritte dal designer: che cosa si può fare, quanto costa, quando finisce. Sono l&#39;unico livello del gioco che il designer controlla direttamente." tabindex="0">meccanica</span> è nato? Per rispondere servono nomi precisi
+per le meccaniche. Senza nomi, si resta al «è piaciuto».</p>
+<h4 id="32-il-game-design-lab-famiglie-di-meccaniche-codici-e-pittogrammi">3.2 Il Game Design Lab: famiglie di meccaniche, codici e pittogrammi<a class="headerlink" href="#32-il-game-design-lab-famiglie-di-meccaniche-codici-e-pittogrammi" title="Permanent link">&para;</a></h4>
+<p>Il <strong><span class="g-term" data-def="Pagina www.proftecnologia.it/giochi/game-design: glossario delle meccaniche a carte con codici (famiglie Fondamenti, Motori di gioco, Premi, Persuasive; meccaniche da tavolo, librogame, gamification, pattern), profili motivazionali, tavola periodica, 100 giochi famosi scomposti in molecole." tabindex="0">Game Design Lab</span></strong> (www.proftecnologia.it/giochi/game-design) è la cassetta degli attrezzi
+per questo lavoro. Il cuore è un glossario delle meccaniche organizzato come un mazzo di carte:
+ogni carta è una meccanica, con un codice e un pittogramma che la rendono riconoscibile a colpo
+d'occhio.</p>
+<p>Le carte sono raggruppate in famiglie:</p>
+<table>
+<thead>
+<tr>
+<th>Famiglia</th>
+<th>Che cosa raccoglie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fondamenti</strong></td>
+<td>Gli elementi di base che ogni gioco ha</td>
+</tr>
+<tr>
+<td><strong>Motori di gioco</strong></td>
+<td>I meccanismi che fanno girare la partita</td>
+</tr>
+<tr>
+<td><strong>Premi</strong></td>
+<td>Come il gioco riconosce e restituisce i risultati</td>
+</tr>
+<tr>
+<td><strong>Persuasive</strong></td>
+<td>Le meccaniche che spingono il giocatore a un comportamento</td>
+</tr>
+</tbody>
+</table>
+<p>Accanto a queste il Lab ha altre tre famiglie: <strong>Da tavolo</strong> (le meccaniche dei giochi da
+tavolo, codici T), <strong>Librogame</strong> (leggere scegliendo la strada, codici L) e <strong>Gamification</strong>
+(dalla tavola di Andrzej Marczewski, codici G); in più, i pattern ricorrenti (codici S) e i
+rischi da evitare (codici K).</p>
+<p>La famiglia «Persuasive» merita uno sguardo in più. Sono le meccaniche pensate per orientare
+il comportamento del giocatore, e il Lab le presenta con un'avvertenza: «da usare con
+cautela». Sono cinque: X01 Serie di vittorie, X02 Notifiche, X03 Conto alla rovescia, X04 Paura
+di perdere, X05 Classifica tra singoli. Conoscerle serve a riconoscerle quando le incontriamo, e a decidere con consapevolezza se
+e come usarle in un gioco per la classe.</p>
+<p>Perché i codici? Perché un linguaggio comune permette di confrontare. Quando in un gruppo di
+colleghi si dice «qui c'è una meccanica di risorse limitate», ognuno ha in mente una cosa
+diversa. Quando si indica una carta con il suo codice, si parla tutti della stessa cosa.</p>
+<h4 id="33-profili-motivazionali-non-tutti-giocano-per-la-stessa-ragione">3.3 Profili motivazionali: non tutti giocano per la stessa ragione<a class="headerlink" href="#33-profili-motivazionali-non-tutti-giocano-per-la-stessa-ragione" title="Permanent link">&para;</a></h4>
+<p>La seconda lente del Lab sono i <strong><span class="g-term" data-def="Nel Game Design Lab, descrizioni delle diverse ragioni per cui le persone giocano. Aiutano a prevedere a chi parla un gioco e chi rischia di restare ai margini." tabindex="0">profili motivazionali</span></strong>: descrivono le diverse ragioni per cui
+le persone giocano. Il Lab ne usa sei, a coppie su tre assi: <strong>Pensatore</strong> e <strong>Pragmatico</strong>
+(capire come funziona / fare e vedere il risultato), <strong>Metodico</strong> ed <strong>Esteta</strong> (regole chiare
+/ libertà di esplorare), <strong>Individualista</strong> e <strong>Altruista</strong> (mettersi alla prova / il bene del
+gruppo).</p>
+<p>Che cosa significa per noi? Significa che in una classe di venticinque studenti convivono
+motivazioni diverse, e un gioco che parla a una sola di esse lascia fuori gli altri. Un gioco a
+ruoli asimmetrici, in cui ciascuno ha strumenti diversi, offre più porte d'ingresso di un gioco
+in cui tutti fanno la stessa cosa. Leggere un gioco con i profili motivazionali aiuta a prevedere
+chi si accenderà e chi resterà ai margini, e a decidere come formare le squadre.</p>
+<h4 id="34-tavola-periodica-e-molecole-un-gioco-come-combinazione-di-meccaniche">3.4 Tavola periodica e molecole: un gioco come combinazione di meccaniche<a class="headerlink" href="#34-tavola-periodica-e-molecole-un-gioco-come-combinazione-di-meccaniche" title="Permanent link">&para;</a></h4>
+<p>La terza lente è la più visiva. Il Lab dispone le meccaniche in una <strong><span class="g-term" data-def="Nel Game Design Lab, la disposizione delle meccaniche in una tavola, da cui si compongono le molecole dei giochi." tabindex="0">tavola periodica</span></strong>, e
+scompone 100 giochi famosi in <strong>molecole</strong>, cioè nelle combinazioni di meccaniche che li
+compongono.</p>
+<p>L'immagine della tavola periodica non è nuova per chi si occupa di narrazione: anche le storie
+si possono scomporre in elementi ricorrenti che si combinano. Con i giochi funziona allo stesso
+modo. Nessun gioco è fatto di una sola meccanica. Un gioco è una <span class="g-term" data-def="Nel Game Design Lab, la combinazione di meccaniche che compone un gioco. Il Lab scompone 100 giochi famosi in molecole." tabindex="0">molecola</span>: pochi elementi,
+legati in un certo modo. Cambiare un elemento cambia la molecola, e a volte cambia tutto il
+comportamento del composto.</p>
+<p>A che cosa serve confrontare un gioco didattico con la molecola di un gioco famoso? A due cose.
+Primo, a scoprire che i giochi del catalogo usano meccaniche che i nostri studenti conoscono già,
+magari da giochi da tavolo, da Minecraft o dalle escape room. Secondo, a vedere che cosa
+distingue un gioco didattico da uno commerciale: nel gioco didattico almeno un elemento della
+molecola porta il contenuto della MC.</p>
+<h4 id="35-quale-meccanica-porta-la-mc-dal-comportamento-osservato-alla-regola-che-lo-produce">3.5 Quale meccanica porta la MC: dal comportamento osservato alla regola che lo produce<a class="headerlink" href="#35-quale-meccanica-porta-la-mc-dal-comportamento-osservato-alla-regola-che-lo-produce" title="Permanent link">&para;</a></h4>
+<p>Ed eccoci alla domanda chiave del modulo. In ogni gioco del catalogo ci sono diverse
+meccaniche, ma una sola, di solito, porta il contenuto della MC. È quella che supera la prova
+dell'integrazione: se la togli, il gioco non regge più (modulo 1).</p>
+<p>Il metodo è questo: si parte da un comportamento osservato in classe, lo si collega alla regola
+che lo ha reso possibile o necessario, e ci si chiede se quel comportamento è un esercizio della
+MC.</p>
+<div class="admonition example">
+<p class="admonition-title">Esempio — «Il quadro guasto» scomposto</p>
+<p>MC-ENE-3-04, Elettricità e circuiti, classe terza. Meccanica dichiarata nella scheda:
+cooperativo asimmetrico.</p>
+<ul>
+<li><strong>Le regole.</strong> Lo schema elettrico e il circuito sul banco non si vedono mai insieme. In
+  classe le carte ruolo Schema, Circuito e Tester non si mostrano: ci si parla. Ogni misura
+  del tester costa un gettone; guardare le lampadine e azionare l'interruttore è gratis. Il
+  guasto si dichiara con la misura che lo dimostra.</li>
+<li><strong>Il comportamento.</strong> La scheda indica che cosa osservare: lo studente misura prima la pila,
+  poi divide il circuito in tratti invece di provare un componente alla volta; legge 4,5 V ai
+  capi di un tratto come «il punto aperto è qui dentro»; dichiara solo quando le misure
+  escludono gli altri guasti.</li>
+<li><strong>La meccanica che porta la MC.</strong> Due meccaniche lavorano insieme. L'informazione divisa tra
+  ruoli obbliga a usare il lessico della MC: senza i nomi giusti dei componenti e delle
+  grandezze, Circuito non riesce a chiedere la misura a Tester. Le misure a pagamento
+  obbligano a ragionare per esclusione: chi misura ogni componente trova il guasto, ma spreca
+  il tester. È questa seconda meccanica a trasformare la legge di Ohm da formula a strumento
+  di decisione.</li>
+</ul>
+</div>
+<h4 id="36-cambiare-una-regola-alla-volta-la-variante-e-il-suo-controllo-etico">3.6 Cambiare una regola alla volta: la variante e il suo controllo etico<a class="headerlink" href="#36-cambiare-una-regola-alla-volta-la-variante-e-il-suo-controllo-etico" title="Permanent link">&para;</a></h4>
+<p>Capire quale meccanica porta la MC permette di fare la cosa più utile di tutte: modificare un
+gioco con intenzione. Una <strong><span class="g-term" data-def="Un gioco con una sola regola cambiata, per ottenere un effetto dichiarato. Passa sempre il controllo etico." tabindex="0">variante</span></strong> è il gioco con una regola cambiata, e una sola, per
+ottenere un effetto preciso.</p>
+<p>Perché una sola? Perché se cambiamo tre cose e la partita va meglio, non sappiamo quale delle
+tre ha funzionato. È la stessa logica di un esperimento: si cambia una variabile e si tengono
+ferme le altre.</p>
+<p>Le schede dei giochi suggeriscono già alcune varianti. Nel «Campione misterioso», per le classi
+più esperte, si propone di coprire le colonne della plancia con strisce di carta e scoprirle
+solo dopo il test: così le proprietà dei materiali si devono ricordare a memoria. Una regola
+cambiata, un effetto dichiarato: alzare la richiesta sulla memoria delle proprietà.</p>
+<p>Nel «Quadro guasto» si potrebbe ridurre il numero di gettoni-misura disponibili, per spingere
+ancora di più a dividere il circuito in tratti. È una variante plausibile: va provata prima di
+dirla efficace.</p>
+<p>Ogni variante passa poi un controllo etico, con le stesse regole del modulo 2. Una variante
+che aggiunge «la squadra più veloce vince» introduce un conto alla rovescia usato da solo e
+una classifica; una variante che elimina chi sbaglia la misura lascia uno studente fermo. In
+entrambi i casi la variante cambia il comportamento, ma nella direzione sbagliata.</p>
+<div class="admonition question">
+<p class="admonition-title">Che idea di apprendimento c'è dietro?</p>
+<p>Lo stesso che chiediamo agli studenti con le prove di laboratorio: osservare, fare un'ipotesi,
+cambiare una variabile, osservare di nuovo. Il docente che legge un gioco come un designer non
+si chiede «funziona o non funziona?», ma «che cosa produce questa regola, e che cosa
+succederebbe se la cambiassi?». È lo sguardo di chi ricerca nella propria classe, e rende ogni
+partita un'occasione per capire qualcosa in più sul modo in cui i nostri studenti imparano.</p>
+</div>
+<details class="abstract">
+<summary>Approfondimento — Il tema e la meccanica</summary>
+<p>Un errore frequente è confondere il <span class="g-term" data-def="L&#39;ambientazione di un gioco (una valle, un laboratorio, un podere). Da non confondere con la meccanica: la prova dell&#39;integrazione si fa sempre sulla meccanica." tabindex="0">tema</span> di un gioco con la sua meccanica. Il tema è
+l'ambientazione: una valle con i router, un laboratorio di riparazioni, un podere. La
+meccanica è la regola che produce le scelte. Un gioco può avere un tema perfettamente
+tecnologico e una meccanica che non c'entra niente con la MC: è il caso del gioco dell'oca
+ambientato in una centrale elettrica. La prova dell'integrazione si fa sempre sulla
+meccanica, mai sul tema.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attenzione — le meccaniche persuasive e i dati delle osservazioni</p>
+<p>Serie di giorni, premi casuali e classifiche individuali sono meccaniche che spingono a
+restare nel gioco più che a imparare. Nel glossario del Lab serie e classifiche tra singoli
+stanno nella famiglia Persuasive (X01, X05); i premi casuali non sono nemmeno nel glossario. Quando le riconoscete in una scomposizione, segnatele: nei nostri giochi non
+entrano. Quando poi la scomposizione parte da un comportamento osservato in classe,
+lo si descrive senza nomi: «uno studente della squadra B», mai il nome. Le note di
+osservazione finiscono nel portfolio, e il portfolio si condivide con i colleghi.</p>
+</div>
+<h4 id="riflessione-finale">Riflessione finale<a class="headerlink" href="#riflessione-finale" title="Permanent link">&para;</a></h4>
+<p>Leggere un gioco come un designer cambia il modo in cui parliamo di quello che succede in
+classe. Prima: «la partita è andata bene». Oggi: «la meccanica delle misure a pagamento ha
+spinto le squadre a dividere il circuito in tratti». La seconda frase è più lunga, ma si può
+verificare e si può migliorare. Quindi il docente regista diventa anche progettista:
+non subisce il gioco, lo regola.</p>
+<h4 id="portare-in-classe">Portare in classe<a class="headerlink" href="#portare-in-classe" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Provate con la classe la variante costruita nella scheda di questo modulo: una regola cambiata, un effetto
+  dichiarato.</li>
+<li>Annotate che cosa cambia rispetto alla prima partita: un comportamento nuovo, uno che sparisce.</li>
+<li>Prima di giocarla, ripassate la variante con le cinque regole etiche.</li>
+</ul>
+<div class="admonition success">
+<p class="admonition-title">In sintesi</p>
+<ol>
+<li>Il Game Design Lab offre un linguaggio comune: carte con codici e pittogrammi, famiglie
+   (Fondamenti, Motori di gioco, Premi, Persuasive), profili motivazionali, tavola periodica e
+   molecole.</li>
+<li>Un gioco è una molecola di meccaniche; in un gioco didattico almeno una porta la MC.</li>
+<li>Si parte da un comportamento osservato e si risale alla regola che lo ha prodotto.</li>
+<li>Una variante cambia una sola regola, con un effetto dichiarato, e passa il controllo etico.</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="provare-esercizi">Provare · Esercizi<a class="headerlink" href="#provare-esercizi" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<div id="lab-prova">
+<p>Per gli esercizi serve JavaScript attivo nel browser.</p>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="costruire-scheda">Costruire · Scheda<a class="headerlink" href="#costruire-scheda" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<div id="lab-scheda">
+<p>Per compilare la scheda serve JavaScript attivo nel browser.</p>
+</div>
+</div>
+</div>
+<script type="application/json" id="lab-dati">{"intro": "Apri il Game Design Lab in un'altra scheda del browser: ti serve il glossario delle meccaniche con i codici.", "gioca": [{"nome": "Game Design Lab", "url": "https://www.proftecnologia.it/giochi/game-design", "minuti": "15 minuti", "nota": "Sfoglia le famiglie delle carte, poi cerca nella tavola periodica un gioco famoso che conosci."}], "esercizi": [{"id": "famiglie", "titolo": "In quale famiglia sta?", "consegna": "Assegna ogni meccanica alla sua famiglia. I nomi sono quelli delle carte del Lab.", "opzioni": ["Fondamenti", "Motori di gioco", "Premi", "Persuasive"], "voci": [{"testo": "Risorse limitate (B08): budget, energia o mosse non bastano per tutto.", "giusta": 0, "perche": "Un elemento di base: è la scarsità che obbliga a scegliere."}, {"testo": "Motore produttivo (P03): le risorse si trasformano in catena, con colli di bottiglia.", "giusta": 1, "perche": "Fa girare la partita: ogni turno alimenta il successivo."}, {"testo": "Stelle (R03) a fine partita.", "giusta": 2, "perche": "Restituiscono un risultato. Nei giochi del Book ogni stella nomina una capacità."}, {"testo": "Conto alla rovescia (X03).", "giusta": 3, "perche": "Spinge con la fretta. Il Lab lo segna tra le meccaniche da usare con cautela."}, {"testo": "Sconfitta che spiega (B04): si perde, si vede perché, si riparte subito.", "giusta": 0, "perche": "Sta nei Fondamenti: trasforma l'errore in informazione."}, {"testo": "Classifica tra singoli (X05).", "giusta": 3, "perche": "Mette in fila le persone. Nei giochi per la classe non entra."}]}, {"id": "porta", "titolo": "Quale regola porta la MC?", "consegna": "Un solo elemento, di solito, porta il contenuto. Cercalo con la prova dell'integrazione.", "voci": [{"testo": "«La gru» · MC-ENE-3-01, Macchine semplici", "opzioni": [{"t": "A ogni turno si sceglie tra due commesse", "ok": false, "perche": "È una buona scelta, ma funzionerebbe anche con consegne di pizze."}, {"t": "Si calcola il vantaggio meccanico che serve per sollevare il carico", "ok": true, "perche": "Senza il calcolo resta una scelta a caso tra macchine. È la mossa ripetuta a ogni commessa."}, {"t": "Alla fine si ricevono tre stelle", "ok": false, "perche": "Le stelle restituiscono il risultato, non esercitano la MC."}]}, {"testo": "«Il podere» · MC-ALI-2-01, Tecniche agronomiche", "opzioni": [{"t": "La fertilità del suolo cambia secondo le colture dell'anno prima", "ok": true, "perche": "È la regola che rende sensata la rotazione. Se la togli, le scelte perdono le conseguenze."}, {"t": "La partita dura otto anni", "ok": false, "perche": "Dà il tempo di vedere gli effetti, ma da sola non porta il contenuto."}, {"t": "Il gioco è ambientato in un'azienda agricola", "ok": false, "perche": "Quello è il tema. La prova si fa sulla meccanica."}]}]}], "scheda": {"titolo": "Scomposizione e variante", "intro": "Scomponi il gioco che hai usato in classe. Se non l'hai ancora usato, prendi quello del modulo 1 dopo averlo giocato.", "sezioni": [{"titolo": "Le meccaniche", "campi": [{"id": "gioco", "tipo": "gioco", "label": "Gioco", "obbligatorio": true, "eredita": "01:gioco"}, {"id": "meccaniche", "tipo": "tabella", "label": "Regole che il giocatore usa davvero, dalla mossa più ripetuta", "obbligatorio": true, "righe": 5, "colonne": [{"t": "Regola, a parole", "larga": true}, {"t": "Famiglia", "opzioni": ["Fondamenti", "Motori di gioco", "Premi", "Persuasive", "Da tavolo", "Librogame", "Gamification"]}, {"t": "Codice"}], "aiuto": "I codici si prendono dal glossario del Lab. Se una meccanica non c'è, lascia vuoto il codice."}, {"id": "profili", "tipo": "spunte", "label": "Profili motivazionali che trovano qualcosa da fare", "voci": ["Pensatore: capire come funziona", "Pragmatico: fare e vedere il risultato", "Metodico: regole chiare", "Esteta: libertà di esplorare", "Individualista: mettersi alla prova", "Altruista: il bene del gruppo"]}]}, {"titolo": "Quale meccanica porta la MC", "campi": [{"id": "porta", "tipo": "area", "label": "La meccanica che porta la MC, e che cosa succede se la tolgo", "obbligatorio": true}, {"id": "fatto", "tipo": "area", "label": "Il comportamento che ha prodotto: un fatto, non un'impressione", "aiuto": "Se non hai ancora giocato in classe, scrivi che cosa ti aspetti di vedere e controllalo dopo."}]}, {"titolo": "La variante", "campi": [{"id": "cambio", "tipo": "area", "label": "La sola regola che cambio", "righe": 2, "obbligatorio": true}, {"id": "effetto", "tipo": "area", "label": "Il comportamento che voglio ottenere, e da che cosa lo vedrò", "righe": 2, "obbligatorio": true}, {"id": "etica", "tipo": "spunte", "label": "La variante passa il controllo:", "voci": ["non aggiunge classifiche individuali, serie, premi casuali o fretta", "nessuno resta fermo o viene eliminato", "nessuna informazione è affidata solo al colore", "ogni studente ha un ruolo che può svolgere"]}]}], "criteri": ["Ho indicato almeno quattro meccaniche", "La meccanica che porta la MC è collegata a un comportamento", "La variante cambia una sola regola", "L'effetto atteso riguarda la MC, non solo il divertimento"]}}</script>
+
+<div class="learn-card">
+<h2 class="learn-card-header" id="verificare-quiz">Verificare · Quiz<a class="headerlink" href="#verificare-quiz" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Il quiz è in una <strong>pagina separata</strong>, per rispondere senza cercare nella dispensa. Dopo la verifica trovi la spiegazione di ogni risposta.</p>
+<p><a href="quiz.html" class="learn-btn learn-btn-primary" style="margin-top:0.6em">📝 Apri il quiz (5 domande) →</a></p>
+<p style="font-size:0.85em;color:var(--c-text-muted);margin-top:0.8em">Soglia di superamento: 60% di risposte corrette. Puoi riprovare se non passi al primo tentativo.</p>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="ripassare-flashcard">Ripassare · Flashcard<a class="headerlink" href="#ripassare-flashcard" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<p>Rispondi a mente, poi gira la carta.</p>
+<div class="flashcards-carousel" data-modulo="03-leggere-un-gioco">
+<div class="flashcards-display">
+<div aria-label="Flashcard 1 di 6" class="flashcard" data-index="0" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Tema o meccanica?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Il tema è l'ambientazione. La meccanica è la regola che produce le scelte.</span></div>
+</div>
+<div aria-label="Flashcard 2 di 6" class="flashcard hidden" data-index="1" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Quante regole cambia una variante?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Una sola, altrimenti non si sa che cosa ha prodotto l'effetto.</span></div>
+</div>
+<div aria-label="Flashcard 3 di 6" class="flashcard hidden" data-index="2" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Che cos'è una molecola nel Game Design Lab?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">La combinazione di meccaniche che compone un gioco.</span></div>
+</div>
+<div aria-label="Flashcard 4 di 6" class="flashcard hidden" data-index="3" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">A che cosa servono i profili motivazionali?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">A prevedere chi il gioco coinvolge e chi resta ai margini. Non a etichettare gli studenti.</span></div>
+</div>
+<div aria-label="Flashcard 5 di 6" class="flashcard hidden" data-index="4" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Come si trova la meccanica che porta la MC?</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Si parte dal comportamento osservato e si cerca la regola che lo produce.</span></div>
+</div>
+<div aria-label="Flashcard 6 di 6" class="flashcard hidden" data-index="5" role="button" tabindex="0">
+<div class="flashcard-face flashcard-front"><span class="flashcard-text">Il controllo finale di ogni variante</span></div>
+<div class="flashcard-face flashcard-back"><span class="flashcard-text">Regole etiche e accessibilità, prima di portarla in classe.</span></div>
+</div>
+</div>
+<div class="flashcards-controls"><button class="learn-btn fc-prev" aria-label="Carta precedente">← Precedente</button><span class="flashcards-counter"><span class="fc-current">1</span> / <span class="fc-total">6</span></span><button class="learn-btn fc-next" aria-label="Carta successiva">Successiva →</button></div>
+</div>
+</div>
+</div>
+<div class="learn-card">
+<h2 class="learn-card-header" id="scaricare-risorse">Scaricare · Risorse<a class="headerlink" href="#scaricare-risorse" title="Permanent link">&para;</a></h2>
+<div class="learn-card-body">
+<ul>
+<li><a download href="risorse/dispensa-modulo-3.pdf">Dispensa modulo 3 (PDF, 208 KB)</a></li>
+<li><a download href="risorse/scheda-modulo-3.pdf">Scheda modulo 3 (PDF, 129 KB)</a></li>
+<li><a download href="risorse/slide-modulo-3.pdf">Slide modulo 3 (PDF, 747 KB)</a></li>
+</ul>
+<p><strong>In classe (facoltativo).</strong> Prova la variante con la classe e annota che cosa cambia rispetto alla prima partita: un comportamento nuovo, uno che sparisce.</p>
+<ul>
+<li><a href="https://www.proftecnologia.it/giochi/game-design" rel="noopener" target="_blank">Game Design Lab: glossario delle meccaniche, profili, tavola periodica</a></li>
+</ul>
+</div>
+</div>
+<div class="learn-footer">
+  <div class="module-completion" id="mod-completion-03-leggere-un-gioco">
+    <input type="checkbox" id="cb-03-leggere-un-gioco" data-modulo="03-leggere-un-gioco">
+    <label for="cb-03-leggere-un-gioco">Segna questo modulo come <strong>completato</strong></label>
+  </div>
+  <nav class="module-nav" data-modulo-nav>
+    <a class="learn-btn nav-prev" data-prev href="#" style="display:none">← Modulo precedente</a>
+    <a class="learn-btn learn-btn-primary nav-next" data-next href="#" style="display:none">Vai alla voce successiva →</a>
+  </nav>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Torna su
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Piede" >
+        
+          
+          <a href="../02-condurre-una-partita/quiz.html" class="md-footer__link md-footer__link--prev" aria-label="Precedente: Quiz del modulo 2">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Precedente
+              </span>
+              <div class="md-ellipsis">
+                Quiz del modulo 2
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="quiz.html" class="md-footer__link md-footer__link--next" aria-label="Successivo: Quiz del modulo 3">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Successivo
+              </span>
+              <div class="md-ellipsis">
+                Quiz del modulo 3
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Antonio Scaramuzzino. Tutti i diritti riservati.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.indexes", "navigation.top", "navigation.tracking", "navigation.footer", "content.code.copy", "content.tabs.link", "toc.follow", "search.suggest", "search.highlight"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiato", "clipboard.copy": "Copia", "search.result.more.one": "1 altro in questa pagina", "search.result.more.other": "# altri in questa pagina", "search.result.none": "Nessun documento trovato", "search.result.one": "1 documento trovato", "search.result.other": "# documenti trovati", "search.result.placeholder": "Scrivi per iniziare a cercare", "search.result.term.missing": "Non presente", "select.version": "Seleziona la versione"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/manifest.d20d658e.js"></script>
+      
+        <script src="../assets/extra.97d7e92b.js"></script>
+      
+        <script src="../assets/laboratorio.312cc867.js"></script>
+      
+    
+  </body>
+</html>
