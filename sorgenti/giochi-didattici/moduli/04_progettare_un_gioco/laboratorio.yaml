@@ -1,0 +1,89 @@
+intro: "Un brief debole si riconosce prima di tagliare le carte. Allenati su esempi di altri, poi scrivi il tuo."
+esercizi:
+  - id: brief
+    titolo: "Questo campo del brief regge?"
+    consegna: "Gli esempi sono scritti per l'esercizio. Decidi se il campo è pronto o va riscritto."
+    opzioni: ["Regge", "Da riscrivere"]
+    voci:
+      - testo: "Frase obiettivo: «Voglio che lo studente cominci a controllare l'etichetta prima di scegliere un prodotto»."
+        giusta: 0
+        perche: "Dice un comportamento che si può vedere mentre gioca."
+      - testo: "Errore tipico: «Gli studenti si distraggono»."
+        giusta: 1
+        perche: "Non è un errore sulla MC. Cerca quello che ritrovi ogni anno nelle verifiche, per esempio confondere «da consumarsi entro» con «preferibilmente entro»."
+      - testo: "Ipotesi: «Se lo studente vede i pacchetti fermi in coda, ci aspettiamo che cerchi un secondo percorso; lo vediamo quando aggiunge una strada prima di inviare»."
+        giusta: 0
+        perche: "C'è un'azione, una comprensione attesa e un segnale che si può osservare."
+      - testo: "Ipotesi: «Se lo studente gioca, imparerà la rotazione delle colture»."
+        giusta: 1
+        perche: "Mancano l'azione precisa e il segnale. Che cosa fa nel gioco, e da che cosa ti accorgi che ha capito?"
+      - testo: "Prova dell'integrazione: «Se tolgo le domande sui materiali, restano il percorso e i dadi»."
+        giusta: 1
+        perche: "Il gioco funziona ancora: è un quiz travestito. Prima di costruire si cambia la mossa."
+  - id: feedback
+    titolo: "Quale feedback aiuta il collega?"
+    consegna: "Cosa ho notato, perché è un problema, cosa proverei."
+    voci:
+      - testo: "Nel prototipo i giocatori leggono dodici carte prima di fare la prima mossa."
+        opzioni:
+          - {t: "«È troppo complicato per una prima.»", ok: false, perche: "È un giudizio. Il collega non sa che cosa cambiare."}
+          - {t: "«Per quattro minuti nessuno ha mosso, perché le carte arrivano tutte insieme. Proverei a darne tre e ad aggiungere le altre dal secondo turno.»", ok: true, perche: "Un fatto, una causa, una prova da fare."}
+          - {t: "«Io avrei usato meno carte.»", ok: false, perche: "Racconta il tuo gusto, non che cosa è successo ai giocatori."}
+      - testo: "Dopo il terzo turno una strategia vince sempre."
+        opzioni:
+          - {t: "«Il gioco è sbilanciato, va rifatto.»", ok: false, perche: "Non dice dove, né da che cosa cominciare."}
+          - {t: "«Bello, ma alla fine ci si annoia.»", ok: false, perche: "La noia è l'effetto. Manca la regola che la produce."}
+          - {t: "«Dal terzo turno tutti hanno comprato solo pannelli: rendono uguale in ogni stagione. Proverei a farli rendere meno d'inverno.»", ok: true, perche: "Collega il comportamento alla regola e propone una sola modifica, che per di più avvicina il gioco alla MC."}
+scheda:
+  titolo: "Brief, prototipo e prova"
+  intro: "Scegli una MC del tuo programma che non ha un gioco, oppure un gioco da adattare. Se uno dei primi cinque campi non regge, fermati lì."
+  sezioni:
+    - titolo: "Primo tempo: i cinque campi essenziali"
+      campi:
+        - {id: mc, tipo: text, label: "1. Competenza: codice e titolo della MC, classe", obbligatorio: true}
+        - {id: obiettivo, tipo: area, label: "2. Frase obiettivo: voglio che lo studente cominci a…", righe: 2, obbligatorio: true}
+        - {id: errore, tipo: area, label: "3. Errore tipico da far sbagliare in gioco", righe: 2, obbligatorio: true}
+        - {id: ipotesi, tipo: area, label: "4. Ipotesi: se lo studente fa… ci aspettiamo che capisca… lo vediamo da…", obbligatorio: true}
+        - id: integrazione
+          tipo: radio
+          label: "5. Prova dell'integrazione: se tolgo il contenuto della MC, il gioco funziona ancora?"
+          obbligatorio: true
+          opzioni:
+            - {t: "No, non funziona più", ok: true, msg: "Puoi passare al secondo tempo."}
+            - {t: "Sì, funziona lo stesso", ok: false, msg: "Torna al campo 4: quale azione, ripetuta a ogni turno, costringe a usare la MC?"}
+    - titolo: "Secondo tempo: come funziona"
+      campi:
+        - {id: mossa, tipo: area, label: "Mossa: l'azione ripetuta ogni pochi secondi", righe: 2, obbligatorio: true}
+        - {id: turno, tipo: area, label: "Turno: un obiettivo breve", righe: 2, obbligatorio: true}
+        - {id: partita, tipo: area, label: "Partita: l'obiettivo finale e come si chiude", righe: 2, obbligatorio: true}
+        - {id: feedback, tipo: area, label: "Dopo un errore il gioco dice: cosa è successo, perché, cosa provare", righe: 2}
+        - {id: altri, tipo: area, label: "Curva, aiuto che si ritira, premi, accessibilità (anche in bozza)"}
+    - titolo: "Il prototipo di carta"
+      campi:
+        - {id: regole, tipo: area, label: "Le regole, al massimo una facciata", righe: 8, aiuto: "Bastano cartoncini, tappi, dadi e un foglio A3. Niente decorazioni finché la prova non è superata."}
+    - titolo: "La prova delle 3 estranee"
+      campi:
+        - {id: dubbi, tipo: tabella, label: "Dubbi annotati, senza rispondere", righe: 4, colonne: [{t: "Che cosa ho visto", larga: true}, {t: "Riga delle regole che lo causa", larga: true}, {t: "Come la riscrivo", larga: true}]}
+        - {id: prima, tipo: area, label: "La regola che cambio per prima", righe: 2}
+    - titolo: "Controllo di qualità in dieci domande"
+      campi:
+        - id: qualita
+          tipo: scala
+          label: "Valuta la versione che hai adesso"
+          livelli: ["sì", "in parte", "no"]
+          voci:
+            - "Chiarezza: nel primo minuto si capisce che cosa fare"
+            - "Integrazione: la mossa più ripetuta esercita la MC"
+            - "Feedback: dopo un errore dice cosa, perché, cosa provare"
+            - "Profondità: ci sono almeno due strategie valide"
+            - "Curva: entra un'idea nuova alla volta"
+            - "Aiuto che si ritira: compare quando serve, poi sparisce"
+            - "Premi: nominano una capacità dimostrata"
+            - "Carico: si vede solo ciò che serve alla decisione"
+            - "Accessibilità: niente solo a colori, nessun tempo obbligatorio"
+            - "Riflessione finale: la chiusura è collegata alla MC"
+  criteri:
+    - "La frase obiettivo contiene un comportamento"
+    - "L'ipotesi ha un segnale che posso osservare"
+    - "Le regole stanno in una facciata"
+    - "So quale regola cambiare per prima"

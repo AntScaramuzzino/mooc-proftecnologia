@@ -72,3 +72,15 @@ come "in arrivo" senza link attivo — utile per annunciare corsi futuri.
 
 Per superare questi limiti servirebbe un vero LMS con backend — fuori dallo scope attuale.
 ```
+
+## Corsi ospitati in questo repository
+
+`giochi-didattici/` («Giocare per imparare la Tecnologia») è generato: non va modificato a mano.
+I contenuti stanno in `sorgenti/giochi-didattici/`, il motore in `sorgenti/strumenti/mooc_builder/`.
+
+```bash
+pip install mkdocs-material pymdown-extensions pyyaml jinja2
+sorgenti/pubblica.sh giochi-didattici
+```
+
+`sorgenti/` è escluso dal sito (`.vercelignore`).

@@ -1,0 +1,41 @@
+domande:
+  - testo: "Durante la partita una squadra sceglie una strategia chiaramente perdente. Che cosa fai?"
+    opzioni:
+      - "Annoto quello che succede e lascio proseguire"
+      - "Fermo la classe e spiego perché la strategia non funziona"
+      - "Suggerisco alla squadra la mossa giusta, a bassa voce"
+      - "Assegno alla squadra dei punti in più per riequilibrare"
+    corretta: 0
+    spiegazione: "Si interviene solo su regole e clima. L'errore visto in partita è il materiale migliore per il debriefing."
+  - testo: "Qual è l'ordine delle tre domande del debriefing?"
+    opzioni:
+      - "Perché? · Cosa è successo? · Cosa c'entra con la MC?"
+      - "Cosa c'entra con la MC? · Perché? · Cosa è successo?"
+      - "Cosa è successo? · Cosa c'entra con la MC? · Perché?"
+      - "Cosa è successo? · Perché? · Cosa c'entra con la MC?"
+    corretta: 3
+    spiegazione: "Prima i fatti, poi le cause, infine il trasferimento. Se si parte dal «perché», ognuno discute su fatti che ricorda in modo diverso."
+  - testo: "Come si leggono i risultati della prova prima/dopo?"
+    opzioni:
+      - "Studente per studente, per capire chi è migliorato"
+      - "Come voto medio, da riportare nel registro"
+      - "Domanda per domanda, sommando le risposte di tutta la classe"
+      - "Solo sul totale, perché le singole domande contano poco"
+    corretta: 2
+    spiegazione: "I dati sono aggregati e si leggono per domanda. Il kit non è un voto e non riguarda i singoli studenti."
+  - testo: "Quale di queste regole va tolta prima di giocare in classe?"
+    opzioni:
+      - "I ruoli della squadra cambiano a ogni turno"
+      - "Chi sbaglia due volte esce e aspetta la fine della partita"
+      - "Ogni misura con il tester costa un gettone"
+      - "Le squadre confrontano le strategie alla lavagna"
+    corretta: 1
+    spiegazione: "L'eliminazione lascia fermo proprio chi avrebbe più bisogno di giocare. Il costo di una misura, invece, è una regola che fa ragionare."
+  - testo: "Nel debriefing nessuno arriva alla parola «congestione». Qual è la mossa più utile?"
+    opzioni:
+      - "Dare la definizione, così la lezione si chiude in tempo"
+      - "Passare alla prova «dopo» e vedere quanti la conoscono"
+      - "Tornare a un fatto scritto alla lavagna e chiedere che cosa l'ha provocato"
+      - "Chiedere allo studente più bravo di spiegarla agli altri"
+    corretta: 2
+    spiegazione: "Il docente rilancia partendo da un fatto. La parola arriva alla fine, come nome di qualcosa che la classe ha già visto."

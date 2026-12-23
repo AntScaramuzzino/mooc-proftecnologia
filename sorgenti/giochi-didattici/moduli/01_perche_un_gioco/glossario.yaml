@@ -1,0 +1,39 @@
+termini:
+- termine: Dinamiche
+  definizione: 'Nel modello MDA, i comportamenti che le regole producono in partita, quando i giocatori le usano. Non si scrivono: emergono giocando.'
+  forme:
+  - Dinamiche
+- termine: Estetiche
+  definizione: 'Nel modello MDA, le esperienze che il giocatore vive: sfida, scoperta, collaborazione, tensione.'
+  forme:
+  - Estetiche
+  - estetica
+- termine: Gamification
+  definizione: Aggiunta di elementi di gioco (punti, badge, classifiche, storie) ad attività che gioco non sono. Diversa dal gioco didattico, in cui il contenuto sta nelle regole.
+- termine: Integrazione intrinseca
+  definizione: 'Il contenuto della MC sta nella mossa più ripetuta del gioco, non in domande aggiunte. Prova: se tolgo il contenuto della MC, il gioco funziona ancora? Deve essere no (Habgood e Ainsworth 2011).'
+- termine: MDA
+  definizione: 'Modello Meccaniche-Dinamiche-Estetiche (Hunicke, LeBlanc, Zubek 2004): il designer scrive regole (meccaniche), che in partita producono comportamenti (dinamiche), che il giocatore vive come esperienze (estetiche).'
+- termine: Meccaniche
+  definizione: 'Nel modello MDA, le regole scritte dal designer: che cosa si può fare, quanto costa, quando finisce. Sono l''unico livello del gioco che il designer controlla direttamente.'
+  forme:
+  - Meccaniche
+  - meccanica
+- termine: Meta-analisi
+  definizione: Studio che mette insieme i risultati di molte ricerche sullo stesso tema per ricavarne un quadro complessivo.
+  forme:
+  - Meta-analisi
+- termine: MicroCompetenza (MC)
+  definizione: Unità del Book ProfTecnologIA con codice (es. MC-COM-3-01). Ogni gioco del catalogo è legato a una MC.
+  forme:
+  - MicroCompetenza
+- termine: Modalità «Da soli» e «In classe»
+  definizione: 'Le due versioni di ogni gioco del catalogo: al computer o al tablet per un singolo studente; in classe, a squadre, con materiali stampabili dal PDF.'
+  forme:
+  - «In classe»
+- termine: Prova dell'integrazione
+  definizione: La domanda «se tolgo il contenuto della MC, il gioco funziona ancora?». Se la risposta è sì, è un quiz travestito da gioco; se è no, c'è integrazione intrinseca.
+- termine: Quiz travestito da gioco
+  definizione: Gioco in cui il contenuto è solo una domanda per avanzare (gioco dell'oca con domande). Si riconosce perché la prova dell'integrazione dà «sì».
+- termine: Scheda del gioco
+  definizione: 'La pagina che accompagna ogni gioco del catalogo: MC, meccanica, che cosa si impara, come si gioca, modalità e durate, materiali, indicazioni per prima, durante e dopo, che cosa osservare, consigli.'

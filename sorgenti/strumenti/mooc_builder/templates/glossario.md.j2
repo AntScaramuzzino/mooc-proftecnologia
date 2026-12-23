@@ -1,0 +1,12 @@
+---
+hide:
+  - toc
+---
+
+# Glossario
+
+<p class="gloss-intro">I {{ termini|length }} termini del corso. Nelle dispense, le parole sottolineate mostrano la stessa definizione.</p>
+
+<div class="gloss-toolbar" markdown="0"><input type="search" id="gloss-search" class="gloss-search" placeholder="Cerca un termine" aria-label="Cerca un termine"><span id="gloss-count" class="gloss-count" aria-live="polite">{{ termini|length }} termini</span></div>
+
+<div id="gloss-list" class="gloss-list" markdown="0">{% set ns = namespace(l='') %}{% for t in termini %}{% set l = t.termine[0]|upper %}{% if l != ns.l %}{% set ns.l = l %}<h2 class="gloss-letter" id="lettera-{{ l }}">{{ l }}</h2>{% endif %}<div class="gloss-entry" data-term="{{ t.termine }}"><div class="gloss-term">{{ t.termine }}</div><div class="gloss-desc">{{ t.definizione }}</div><span class="gloss-fonte">{% for m in t.moduli %}<a href="{{ m.slug }}/index.html">Modulo {{ m.n }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></div>{% endfor %}</div>

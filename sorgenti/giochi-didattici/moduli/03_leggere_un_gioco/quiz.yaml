@@ -1,0 +1,41 @@
+domande:
+  - testo: "Un gioco è ambientato in una centrale elettrica, ma si tira il dado e si avanza. Che cosa c'è di tecnologico?"
+    opzioni:
+      - "La meccanica, perché la centrale produce energia"
+      - "Solo il tema: la mossa non ha a che fare con l'energia"
+      - "Sia il tema sia la meccanica"
+      - "Niente: un tema senza domande non conta"
+    corretta: 1
+    spiegazione: "Il tema è l'ambientazione, la meccanica è la regola che produce le scelte. La prova dell'integrazione si fa sulla meccanica."
+  - testo: "Perché una variante cambia una sola regola?"
+    opzioni:
+      - "Perché gli studenti si confondono con troppe novità"
+      - "Perché così il gioco resta uguale all'originale"
+      - "Perché le regole etiche lo richiedono"
+      - "Perché altrimenti non si sa quale modifica ha prodotto l'effetto"
+    corretta: 3
+    spiegazione: "È la logica di un esperimento: si cambia una variabile e si tengono ferme le altre."
+  - testo: "In classe le squadre dividono il circuito in tratti invece di provare ogni componente. Quale regola ha prodotto questo comportamento?"
+    opzioni:
+      - "Ogni misura con il tester costa un gettone"
+      - "Il gioco è ambientato in un laboratorio di riparazioni"
+      - "Alla fine della partita si ricevono delle stelle"
+      - "Le lampadine si possono guardare gratis"
+    corretta: 0
+    spiegazione: "Il costo della misura rende conveniente ragionare per esclusione. È la meccanica che porta la MC."
+  - testo: "Una variante aggiunge «vince la squadra più veloce». Che cosa segnala il controllo etico?"
+    opzioni:
+      - "Nessun problema, perché la gara è tra squadre"
+      - "Un problema solo se il gioco è digitale"
+      - "Introduce fretta e classifica senza aggiungere nulla alla MC"
+      - "Va bene, purché tutte le squadre finiscano"
+    corretta: 2
+    spiegazione: "La regola cambia il comportamento, ma nella direzione sbagliata: premia la velocità al posto del ragionamento."
+  - testo: "A che cosa servono i profili motivazionali quando prepari una partita?"
+    opzioni:
+      - "Ad assegnare a ogni studente un'etichetta stabile"
+      - "A prevedere chi il gioco coinvolge e chi rischia di restare ai margini"
+      - "A formare squadre con studenti dello stesso profilo"
+      - "A decidere il voto di partecipazione"
+    corretta: 1
+    spiegazione: "Sono una lente per leggere il gioco e preparare ruoli e squadre, non un modo per classificare le persone."

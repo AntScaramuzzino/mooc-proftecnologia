@@ -1,0 +1,75 @@
+intro: "In presenza ci si allena a condurre con due colleghi. Qui ti alleni sulle decisioni: che cosa dici, e che cosa non dici."
+esercizi:
+  - id: regia
+    titolo: "Durante la partita: intervieni o no?"
+    consegna: "Si interviene solo su regole e clima. Decidi caso per caso."
+    opzioni: ["Intervengo", "Osservo e annoto"]
+    voci:
+      - testo: "Una squadra paga due gettoni per ogni misura: ha letto male la scheda."
+        giusta: 0
+        perche: "È una regola fraintesa: se non la correggi, la partita non esercita più la stessa cosa."
+      - testo: "Una squadra misura i componenti uno per uno e sta finendo i gettoni."
+        giusta: 1
+        perche: "È l'errore tipico che il gioco deve far emergere. Lo ritroverai nel debriefing."
+      - testo: "Due studenti si danno la colpa a voce alta e il gruppo si è fermato."
+        giusta: 0
+        perche: "Si è guastato il clima. Un intervento breve, poi la partita riprende."
+      - testo: "Uno studente ti chiede: «Prof, è giusto così?»."
+        giusta: 1
+        perche: "Rimanda la domanda alla squadra e annota il dubbio: è una scelta, non una regola."
+  - id: debriefing
+    titolo: "Dopo la partita: che cosa dici?"
+    consegna: "La classe ha appena giocato a «Router umani»: sui cavi si sono formate code e alcune buste si sono perse. Scegli la tua battuta."
+    voci:
+      - testo: "Apri il debriefing."
+        opzioni:
+          - {t: "«Avete visto? È la congestione, succede anche in Internet.»", ok: false, perche: "Hai dato subito la risposta alla terza domanda. La classe ascolta una spiegazione che poteva sentire senza giocare."}
+          - {t: "«A che passo è arrivata ogni frase? Dove si è formata la coda più lunga?»", ok: true, perche: "Parti dai fatti, uguali per tutti, e li scrivi alla lavagna."}
+          - {t: "«Vi è piaciuto?»", ok: false, perche: "Raccogli un giudizio, non un fatto. Da qui è difficile arrivare alla MC."}
+      - testo: "Uno studente dice: «La coda era lì perché passavano tutti da quel cavo»."
+        opzioni:
+          - {t: "«Bravo, esatto. Andiamo avanti.»", ok: false, perche: "Chiudi la discussione su una sola voce, proprio quando sta arrivando la causa."}
+          - {t: "«Non proprio: la coda dipende dalla capacità del collegamento.»", ok: false, perche: "Sostituisci la sua spiegazione con la tua. È la classe che deve formularla."}
+          - {t: "«Quale riga della tabella li mandava tutti lì? E se l'aveste cambiata?»", ok: true, perche: "Colleghi il fatto a una scelta, e la scelta alla sua conseguenza."}
+      - testo: "Silenzio sulla terza domanda, «che cosa c'entra con la rete vera?»."
+        opzioni:
+          - {t: "Torni a un fatto alla lavagna: «Queste buste perse, nella rete vera, che fine fanno?»", ok: true, perche: "Il rilancio parte da qualcosa che la classe ha visto. Il silenzio, per qualche secondo, serve a pensare."}
+          - {t: "Spieghi tu il protocollo TCP e chiudi in tempo.", ok: false, perche: "Se poi quella domanda migliora nella prova «dopo», non saprai se è merito della partita o della tua spiegazione."}
+          - {t: "Passi alla prova «dopo».", ok: false, perche: "Salti proprio il passaggio che collega il gioco alla MC."}
+scheda:
+  titolo: "Il mio piano di regia"
+  intro: "Una pagina da tenere sulla cattedra durante la partita. Parti dal gioco scelto nel modulo 1."
+  sezioni:
+    - titolo: "Prima"
+      campi:
+        - {id: gioco, tipo: gioco, label: "Gioco", obbligatorio: true, eredita: "01:gioco"}
+        - {id: obiettivo, tipo: area, label: "Obiettivo da scrivere alla lavagna", righe: 2, esempio: "Oggi scopriamo perché un messaggio viaggia diviso in pacchetti.", obbligatorio: true}
+        - {id: ruoli, tipo: area, label: "Squadre, ruoli e materiali", righe: 3}
+        - id: tempo
+          tipo: minuti
+          label: "I minuti della lezione"
+          voci: ["Prova «prima»", "Obiettivo, regole e ruoli", "Partita", "Debriefing", "Prova «dopo»"]
+          valori: [5, 5, 30, 15, 5]
+    - titolo: "Durante"
+      campi:
+        - {id: osservo, tipo: area, label: "Due o tre comportamenti da osservare", aiuto: "Li trovi nella scheda del gioco, alla voce «Che cosa osservare».", obbligatorio: true}
+    - titolo: "Dopo: la scaletta del debriefing"
+      campi:
+        - {id: d1, tipo: area, label: "1. Cosa è successo? La mia domanda e che cosa scrivo alla lavagna", righe: 2, obbligatorio: true}
+        - {id: d2, tipo: area, label: "2. Perché? La mia domanda e un rilancio se tacciono", righe: 2, obbligatorio: true}
+        - {id: d3, tipo: area, label: "3. Cosa c'entra con la MC? La mia domanda e un rilancio", righe: 2, obbligatorio: true}
+    - titolo: "Controllo etico e accessibilità"
+      campi:
+        - id: etica
+          tipo: spunte
+          label: "Nel gioco, come lo condurrò:"
+          voci: ["nessuna classifica individuale", "nessuna serie di giorni, nessun premio casuale", "nessun conto alla rovescia usato da solo", "nessuno viene eliminato e resta fermo", "squadre bilanciate, decise da me", "regole a voce e in versione stampata", "nessuna informazione affidata solo al colore"]
+        - {id: adatto, tipo: area, label: "Che cosa adatto per le voci che non ho spuntato", righe: 2}
+    - titolo: "Diario di bordo, dopo la lezione"
+      campi:
+        - {id: diario, tipo: area, label: "Un fatto osservato, una sorpresa, una cosa da cambiare", aiuto: "Descrivi comportamenti, non persone: «uno studente della squadra B», mai il nome."}
+  criteri:
+    - "I minuti tornano con le ore che ho davvero"
+    - "Il debriefing dura 10-15 minuti e segue le tre domande in ordine"
+    - "Le mie domande non contengono già la risposta"
+    - "Ogni rischio etico o di accessibilità ha un adattamento"

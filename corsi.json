@@ -41,6 +41,23 @@
       "url": "https://mooc.proftecnologia.it/ailit/"
     },
     {
+      "id": "giochi-didattici",
+      "titolo": "Giocare per imparare la Tecnologia",
+      "sottotitolo": "Scegliere, condurre e progettare giochi didattici",
+      "descrizione": "Sei moduli per docenti di Tecnologia della secondaria di primo grado: scegliere un gioco per un argomento del programma, condurlo in classe, leggerne l'effetto e progettarne uno. Con dispense, esercizi interattivi, schede da compilare, quiz e flashcard.",
+      "autore": "Antonio Scaramuzzino",
+      "durata_ore": 9,
+      "moduli": 6,
+      "livello": "Base",
+      "lingua": "it",
+      "area": "Didattica con il gioco",
+      "tag": ["Game design", "Tecnologia", "Debriefing", "Scuola media"],
+      "colore": "#B45309",
+      "icona": "🎲",
+      "stato": "pubblicato",
+      "url": "https://mooc.proftecnologia.it/giochi-didattici/"
+    },
+    {
       "id": "valutazione-formativa",
       "titolo": "Valutazione formativa e feedback efficace",
       "sottotitolo": "Strumenti e pratiche per una valutazione che fa crescere",

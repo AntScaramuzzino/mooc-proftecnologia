@@ -1,0 +1,78 @@
+intro: "Prima si gioca, poi si ragiona. Dedica una quindicina di minuti a un gioco vero, da studente."
+gioca:
+  - {nome: "Il campione misterioso", url: "https://book.proftecnologia.it/giochi/campione-misterioso", minuti: "10-15 minuti", nota: "Annota quale test hai scelto per primo e in quale momento hai smesso di tirare a indovinare."}
+esercizi:
+  - id: integrazione
+    titolo: "La prova dell'integrazione"
+    consegna: "Per ogni gioco chiediti: se tolgo il contenuto della MC, il gioco funziona ancora?"
+    opzioni: ["Integrato", "Quiz travestito"]
+    voci:
+      - testo: "Per riconoscere un materiale scegli quali test pagare e, a ogni referto, escludi quelli che non tornano."
+        giusta: 0
+        perche: "Senza le proprietà dei materiali non c'è più niente da scegliere né da escludere."
+      - testo: "Memory con coppie formate da nome del metallo e simbolo chimico. Chi trova una coppia la tiene."
+        giusta: 1
+        perche: "Il gioco è lo stesso con frutta o bandiere: la mossa è ricordare dove sta una carta, non usare le proprietà dei metalli."
+      - testo: "Ogni anno scegli che cosa coltivare in tre campi. Il suolo si impoverisce o si arricchisce secondo le colture dell'anno prima."
+        giusta: 0
+        perche: "La rotazione delle colture è la regola che dà conseguenze alle scelte. Senza, i campi sarebbero tutti uguali."
+      - testo: "Escape room sulla sicurezza: ogni lucchetto si apre con la risposta a una domanda del libro."
+        giusta: 1
+        perche: "La scenografia è ricca, ma la mossa è rispondere per andare avanti. È un quiz con i lucchetti."
+      - testo: "Con pochi gettoni per il tester devi trovare un guasto: le tensioni misurate dicono in quale tratto cercare."
+        giusta: 0
+        perche: "Senza le regole dei circuiti le misure non dicono nulla e il guasto non si trova."
+      - testo: "Gara a squadre: chi risponde per primo conquista una regione d'Italia sulla mappa delle fonti rinnovabili."
+        giusta: 1
+        perche: "La regione si conquista rispondendo, non scegliendo quale fonte conviene lì. Il contenuto è un pedaggio."
+  - id: mda
+    titolo: "Regola, comportamento o esperienza?"
+    consegna: "Leggi con il modello MDA alcune frasi su «Il campione misterioso»."
+    opzioni: ["Meccanica", "Dinamica", "Estetica"]
+    voci:
+      - testo: "Ogni test costa un gettone."
+        giusta: 0
+        perche: "È una regola scritta da chi ha progettato il gioco."
+      - testo: "Le squadre cominciano a chiedersi quale test separa più materiali in un colpo solo."
+        giusta: 1
+        perche: "Nessuna regola lo impone: è un comportamento che nasce perché i gettoni sono pochi."
+      - testo: "La soddisfazione di restare con un solo materiale possibile."
+        giusta: 2
+        perche: "È ciò che il giocatore vive."
+      - testo: "Ogni ruolo vede solo i propri referti."
+        giusta: 0
+        perche: "È una regola. Il comportamento che ne segue è doverli raccontare con le parole giuste."
+scheda:
+  titolo: "Il gioco giusto per la mia MC"
+  intro: "Scegli un argomento che affronterai nei prossimi due mesi. Scrivi per te, in modo sintetico: la scheda finisce nel tuo portfolio."
+  sezioni:
+    - titolo: "Il gioco"
+      campi:
+        - {id: gioco, tipo: gioco, label: "Gioco che scelgo dal catalogo", obbligatorio: true}
+        - {id: quando, tipo: text, label: "Classe e periodo", esempio: "Seconda B, unità sull'alimentazione, febbraio"}
+        - {id: classe, tipo: area, label: "La mia classe in tre righe", aiuto: "Come lavora in gruppo, quali bisogni considerare. Nessun nome di studente.", obbligatorio: true}
+        - {id: scartato, tipo: area, label: "Il gioco che ho scartato, e perché", righe: 2}
+    - titolo: "I tre criteri"
+      campi:
+        - {id: legame, tipo: area, label: "Legame con la MC: qual è la mossa più ripetuta, e come esercita la MC?", obbligatorio: true}
+        - id: integrazione
+          tipo: radio
+          label: "Se tolgo il contenuto della MC, il gioco funziona ancora?"
+          obbligatorio: true
+          opzioni:
+            - {t: "No, non funziona più", ok: true, msg: "Prova superata: il contenuto sta nella mossa."}
+            - {t: "Sì, funziona lo stesso", ok: false, msg: "È un quiz travestito da gioco. Cerca un altro gioco nel catalogo, oppure nel modulo 4 vedrai come spostare il contenuto nella mossa."}
+        - id: tempo
+          tipo: minuti
+          label: "Tempo: i conti della lezione"
+          voci: ["Prova «prima»", "Regole e ruoli", "Partita", "Debriefing", "Prova «dopo»"]
+          valori: [5, 5, 30, 12, 5]
+        - {id: gruppo, tipo: area, label: "Gruppo classe: squadre e ruoli funzionano per tutti? Qualcuno resta fermo?", obbligatorio: true}
+    - titolo: "Quando non lo userei"
+      campi:
+        - {id: quandono, tipo: area, label: "Una situazione concreta in cui non userei questo gioco, e che cosa farei al suo posto", obbligatorio: true}
+  criteri:
+    - "Ogni criterio si appoggia a un dato della scheda del gioco o della mia classe"
+    - "Ho confrontato almeno un'alternativa"
+    - "I minuti comprendono il debriefing"
+    - "Il caso «quando no» è concreto, non generico"

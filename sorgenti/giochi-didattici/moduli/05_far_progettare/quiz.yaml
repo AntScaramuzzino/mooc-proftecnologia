@@ -1,0 +1,41 @@
+domande:
+  - testo: "Quando si consegna agli studenti la griglia di valutazione del loro gioco?"
+    opzioni:
+      - "Prima di progettare, così diventa uno strumento di progetto"
+      - "Dopo la versione 2, per non condizionarli"
+      - "Insieme al voto finale"
+      - "Solo se la chiedono"
+    corretta: 0
+    spiegazione: "Sapere da subito su che cosa si sarà valutati aiuta a progettare, non solo a essere giudicati."
+  - testo: "Un gioco di studenti ha una grafica curata, ma togliendo la MC funziona ancora. Quale riga della griglia è debole?"
+    opzioni:
+      - "Regole comprensibili"
+      - "Ciclo che funziona"
+      - "Modifica motivata"
+      - "Collegamento con la MC"
+    corretta: 3
+    spiegazione: "È la prova dell'integrazione applicata al gioco degli studenti. La grafica non entra nelle quattro righe."
+  - testo: "Che cosa distingue un «recinto» da un «parco giochi» nella metafora di Marina Bers ripresa da Resnick?"
+    opzioni:
+      - "Il recinto è analogico, il parco giochi è digitale"
+      - "Nel recinto obiettivi e spazi sono già decisi, nel parco giochi si esplora e si inventa"
+      - "Il recinto è per i piccoli, il parco giochi per i grandi"
+      - "Il recinto è sbagliato, il parco giochi è giusto"
+    corretta: 1
+    spiegazione: "Servono entrambi. Il recinto esercita una competenza precisa in poco tempo; per far inventare bisogna aprire il cancello, per gradi."
+  - testo: "Vuoi aprire «un po'» il recinto di un gioco che la classe conosce già. Quale attività scegli?"
+    opzioni:
+      - "Un'altra partita con le stesse regole"
+      - "Un progetto libero, senza tema e senza esempi"
+      - "Cambiare una sola regola, prevedere l'effetto e rigiocare"
+      - "Una verifica scritta sulle regole del gioco"
+    corretta: 2
+    spiegazione: "Una regola cambiata con una previsione è un passo piccolo e guidato. L'apertura non è mancanza di guida."
+  - testo: "Che cosa resta fisso quando adatti la griglia alla tua classe?"
+    opzioni:
+      - "Le parole usate nei descrittori"
+      - "Gli esempi presi dai giochi"
+      - "Il modo in cui gli studenti consegnano le regole"
+      - "Le quattro righe, a partire dal collegamento con la MC"
+    corretta: 3
+    spiegazione: "Linguaggio, esempi e modalità si adattano. I quattro criteri no, altrimenti la griglia non misura più la stessa cosa."

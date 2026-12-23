@@ -1,0 +1,41 @@
+domande:
+  - testo: "Una domanda passa da 19 a 20 risposte corrette su 20 studenti. Che cosa puoi dire?"
+    opzioni:
+      - "Il gioco ha lavorato molto bene su quella domanda"
+      - "La domanda partiva già alta e aveva poco spazio per salire"
+      - "Il debriefing ha saltato quel contenuto"
+      - "Uno studente ha studiato a casa"
+    corretta: 1
+    spiegazione: "È l'effetto soffitto: la classe sapeva già quel contenuto. Una domanda così dice poco sul gioco."
+  - testo: "Quale conclusione è sostenuta dai dati di una sola classe?"
+    opzioni:
+      - "«Il gioco funziona»"
+      - "«Il gioco è meglio della lezione frontale»"
+      - "«Dopo la lezione, più studenti di questa classe hanno risposto bene alla domanda 2»"
+      - "«Con questo gioco si impara la MC»"
+    corretta: 2
+    spiegazione: "Descrive quella classe e quella domanda. Le altre generalizzano o confrontano senza un gruppo di confronto."
+  - testo: "Una domanda resta ferma. Il gioco esercita quel contenuto, ma nel debriefing non se n'è parlato. Da dove cominci a correggere?"
+    opzioni:
+      - "Dalla regia: inserisco quel punto nella scaletta del debriefing"
+      - "Dal gioco: lo ritiro"
+      - "Dalla domanda: la elimino dal kit"
+      - "Dalla classe: ripeto la prova finché migliora"
+    corretta: 0
+    spiegazione: "Il gioco lo esercita, la regia non l'ha raccolto. È la correzione più piccola, e la prima da provare."
+  - testo: "Quando ha senso ritirare un gioco?"
+    opzioni:
+      - "Quando la classe ha fatto confusione durante la partita"
+      - "Quando una delle cinque domande non è migliorata"
+      - "Quando a qualche studente non è piaciuto"
+      - "Quando non passa la prova dell'integrazione, o non lavora sulla MC nemmeno dopo una revisione"
+    corretta: 3
+    spiegazione: "Il ritiro si appoggia a un'evidenza. Una domanda ferma o un po' di confusione portano di solito a rivedere."
+  - testo: "A che cosa serve ripetere le stesse domande dopo tre o quattro settimane?"
+    opzioni:
+      - "A dare un voto più affidabile ai singoli studenti"
+      - "A vedere che cosa è rimasto, sapendo che nel frattempo ci sono state altre lezioni"
+      - "A dimostrare che il miglioramento dipende dal gioco"
+      - "A sostituire la prova «dopo»"
+    corretta: 1
+    spiegazione: "La terza prova guarda alla memoria a distanza. Resta un indizio: altre lezioni e la ripetizione delle domande influiscono sul risultato."

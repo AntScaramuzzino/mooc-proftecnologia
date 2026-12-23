@@ -1,0 +1,43 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="gs-hero" markdown="0">
+<div class="gs-hero-inner">
+<div class="gs-hero-eyebrow">Corso online per docenti di Tecnologia · Edizione {{ corso.anno }}</div>
+<h1 class="gs-hero-title">{{ corso.titolo }}</h1>
+<p class="gs-hero-sub">{{ corso.sottotitolo }}</p>
+<p class="gs-hero-desc">{{ corso.descrizione }}</p>
+<div class="gs-hero-cta">
+<a href="{{ modules[0].slug }}/index.html" class="gs-btn gs-btn-primary" id="inizia">Inizia dal modulo 1</a>
+<a href="#programma" class="gs-btn gs-btn-ghost">Vedi il programma</a>
+</div>
+<div class="gs-hero-chips">
+<span class="gs-chip">Gratuito</span>
+<span class="gs-chip">Senza iscrizione</span>
+<span class="gs-chip">Al tuo ritmo</span>
+</div>
+</div>
+</div>
+
+<section class="gs-stats" markdown="0">
+<div class="gs-stat"><div class="gs-stat-num">{{ modules|length }}</div><div class="gs-stat-label">moduli</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ corso.durata_ore }}</div><div class="gs-stat-label">ore circa<br>di studio online</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ n_schede }}</div><div class="gs-stat-label">schede da compilare<br>per la tua classe</div></div>
+<div class="gs-stat"><div class="gs-stat-num">{{ n_domande }}</div><div class="gs-stat-label">domande di verifica<br>con spiegazione</div></div>
+<div class="gs-stat"><div class="gs-stat-num">60</div><div class="gs-stat-label">giochi del Book<br>tra cui scegliere</div></div>
+</section>
+
+<div class="overall-progress" id="mooc-progress" markdown="0">
+<h3 style="margin:0">Il tuo avanzamento</h3>
+<div id="overall-progress-bar"><div id="overall-progress-fill" style="width:0%"></div></div>
+<div id="overall-progress-stats">0 di {{ modules|length }} moduli completati</div>
+</div>
+
+{{ homepage_extra }}
+
+<h2 id="programma">Programma</h2>
+
+<div class="mooc-modules-grid" markdown="0">{% for m in modules %}<a class="mooc-module-card" href="{{ m.slug }}/index.html" data-modulo="{{ m.slug }}">{% if m.meta.figura %}<img class="mmc-img" src="assets/img/{{ m.meta.figura.file }}" alt="" width="960" height="540" loading="lazy">{% endif %}<div class="mmc-header"><div class="mmc-eyebrow">MODULO {{ loop.index }}</div><div class="mmc-duration">{{ m.meta.durata_minuti // 60 }}h{% if m.meta.durata_minuti % 60 %} {{ m.meta.durata_minuti % 60 }}m{% endif %}</div></div><div class="mmc-title">{{ m.meta.titolo.split(' — ')[-1] }}</div><div class="mmc-summary">{{ m.meta.sommario }}</div><div class="card-progress"><div class="card-progress-fill" style="width:0%"></div></div></a>{% endfor %}</div>

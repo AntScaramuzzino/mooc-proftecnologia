@@ -1,0 +1,185 @@
+**Domanda di fondo.** Se il gioco è ben progettato, che cosa resta da fare al docente? E perché
+è proprio quella parte a decidere se la classe impara?
+
+## 2.1 Il docente regista: perché la partita da sola non basta
+
+Nel modulo 1 abbiamo visto come si sceglie un gioco integrato, in cui il contenuto della MC
+sta nella mossa più ripetuta. Ora la domanda critica: se il gioco è buono, basta farlo giocare?
+
+No. La partita produce esperienze, e le esperienze da sole sono confuse. Uno studente che ha
+visto i suoi pacchetti fermi in coda per tre passi ha vissuto qualcosa di importante, ma non sa
+ancora come si chiama, né perché è successo, né che cosa c'entra con la rete di casa. Il
+passaggio dall'esperienza al concetto non avviene da solo: lo guida il docente.
+
+Un'immagine dal nostro programma: il ciclo dell'acqua. La partita è l'evaporazione: tanta
+energia, tanto movimento, tutto in aria. Il debriefing è la condensazione: quello che era
+vapore diventa gocce, e le gocce si possono raccogliere. Senza condensazione, l'esperienza resta
+nell'aria e la volta dopo non c'è più.
+
+Per questo il corso parla di **regia in tre tempi**: prima, durante, dopo. Il docente regista
+non gioca al posto degli studenti e non commenta ogni mossa. Prepara la scena, la osserva, la
+chiude.
+
+## 2.2 Prima della partita: obiettivo alla lavagna, regole in tre minuti, ruoli, prova «prima»
+
+Il «prima» ha quattro componenti:
+
+1. **L'obiettivo alla lavagna.** Una frase che dice che cosa alleniamo oggi, con le parole della
+   MC. Resta scritta per tutta la partita: servirà alla terza domanda del debriefing.
+2. **Le regole in tre minuti.** Se servono dieci minuti per spiegare le regole, o il gioco è
+   troppo complicato per quella classe o la spiegazione va riscritta. Si spiega il minimo per
+   iniziare; il resto si scopre giocando.
+3. **I ruoli.** Chi fa che cosa, deciso prima, con squadre bilanciate. Molti giochi del catalogo
+   hanno ruoli già previsti: in «Il quadro guasto» ci sono Schema, Circuito e Tester; in «Solo
+   riga e compasso» lo stratega, il disegnatore e il controllore, e i ruoli girano.
+4. **La prova «prima».** Le cinque domande del kit di valutazione, prima di giocare (2.5).
+
+## 2.3 Durante: osservare e annotare, intervenire solo su regole e clima
+
+Durante la partita il docente fa due cose: osserva e annota. Interviene solo in due casi: quando
+una regola viene fraintesa o violata, e quando il clima del gruppo si guasta.
+
+Non interviene, invece, sulle scelte. Se una squadra sbaglia strategia, la lasciamo sbagliare.
+L'errore che si vede in partita è il materiale migliore per il debriefing. Le schede dei giochi
+lo dicono in modo esplicito: in «Router umani» si consiglia di non spiegare la coda prima che
+gli studenti la scoprano guardando i pacchetti fermi, e di vietare di cambiare la tabella
+durante l'invio.
+
+Che cosa annotare? Ogni scheda ha una sezione «Che cosa osservare» con comportamenti precisi.
+Per «Router umani», per esempio: lo studente conta quanti pacchetti dovranno passare sullo
+stesso cavo prima di inviare; mette una seconda strada prima del cavo a rischio; usa le parole
+della MC (pacchetto, indirizzo, router, instradamento, congestione, ridondanza) per spiegare una
+correzione. Sono questi gli appunti che porteremo alla lavagna.
+
+## 2.4 Dopo: il debriefing con tre domande, in quest'ordine
+
+Il **debriefing**, cioè la discussione guidata dopo la partita, dura 10-15 minuti e segue tre
+domande, sempre in quest'ordine:
+
+| Domanda | Che cosa cerca | Che cosa scrive il docente alla lavagna |
+|---|---|---|
+| **Cosa è successo?** | I fatti, senza giudizi | Gli eventi della partita, come li raccontano gli studenti |
+| **Perché?** | Le cause e le scelte | I collegamenti tra una scelta e la sua conseguenza |
+| **Cosa c'entra con la MC?** | Il trasferimento | Il ponte tra la partita e il concetto, con le parole della MC |
+
+L'ordine conta. Se si parte dal «perché», gli studenti discutono su fatti che ognuno ricorda in
+modo diverso. Se si salta al trasferimento, il docente finisce per dare la risposta.
+
+E qui c'è la regola che fa la differenza: **il docente fa domande e scrive alla lavagna; non dà
+le risposte.**
+
+!!! example "Esempio — Il debriefing di «Router umani»"
+
+    MC-COM-3-01, Telecomunicazioni e reti, classe terza.
+
+    - **Cosa è successo?** La scheda del gioco indica che cosa raccogliere alla lavagna: il passo
+      a cui è arrivata ogni frase, le buste finite nel cestino, la coda più lunga.
+    - **Perché?** Perché su quel cavo si è formata la coda? Perché quelle buste si sono perse
+      quando il filo è stato tagliato? Quale riga della tabella mancava?
+    - **Cosa c'entra con la MC?** La scheda suggerisce il collegamento con la rete vera: chi
+      aggiorna le tabelle di instradamento, e che cosa fa il protocollo TCP con i pacchetti persi.
+
+    **Il controesempio.** Il docente apre così: «Avete visto? La coda si è formata perché tutti
+    i pacchetti passavano sullo stesso cavo. È quello che succede in Internet, si chiama
+    congestione». Tutto vero, e tutto inutile: la classe ascolta una spiegazione che poteva
+    sentire senza giocare. Nell'esempio buono parlano gli studenti, e la parola «congestione»
+    arriva alla fine, come nome di qualcosa che hanno già visto.
+
+## 2.5 Il kit prima/dopo: cinque domande e solo dati aggregati
+
+Per ogni gioco il **kit di valutazione** contiene cinque domande a scelta multipla sulla MC. Si
+somministrano due volte: prima della partita e dopo il debriefing. Sono le stesse domande nelle
+due occasioni.
+
+Come si leggono? Per domanda, non per studente. Per ognuna delle cinque domande si guarda quanti
+studenti della classe hanno risposto in modo corretto prima e quanti dopo. I risultati si
+leggono sempre in forma **aggregata**, cioè sommati per tutta la classe, mai individuali. Non
+servono nomi: il kit non è un voto e non va usato come tale.
+
+Che cosa si cerca? Le domande che migliorano e quelle che restano ferme. Le prime dicono dove la
+partita e il debriefing hanno lavorato; le seconde indicano un pezzo di MC che il gioco, o il
+modo in cui lo abbiamo condotto, non ha toccato. Come si interpretano questi dati, e quali
+conclusioni permettono, è il tema del modulo 6.
+
+!!! question "Che idea di apprendimento c'è dietro?"
+
+    L'esperienza è necessaria ma non sufficiente. Lo studente impara quando può nominare quello
+    che ha vissuto, riconoscerne le cause e collegarlo a un concetto che userà anche fuori dal
+    gioco. Il debriefing è il momento in cui questo lavoro diventa esplicito, e funziona solo se lo
+    fanno gli studenti. Chi formula la spiegazione è chi la impara. Il docente regista costruisce
+    le condizioni perché questo avvenga: domande nell'ordine giusto, lavagna come memoria
+    condivisa, silenzio quando serve.
+
+## 2.6 Regole etiche e accessibilità: che cosa togliere, come adattare
+
+Un gioco può essere ben integrato e ben condotto, ed escludere comunque qualcuno. Due liste di
+controllo prima di ogni partita.
+
+**Le regole etiche.** Sono cinque, e valgono per i giochi del catalogo come per quelli che
+progetteremo:
+
+| Da evitare | Perché |
+|---|---|
+| Classifiche individuali | Espongono chi fa più fatica davanti a tutta la classe |
+| Serie di giorni consecutivi | Spingono a giocare per non perdere la serie, non per imparare |
+| Premi casuali | Premiano la fortuna invece della capacità |
+| Conti alla rovescia usati da soli | Mettono fretta senza aggiungere niente alla MC |
+| Eliminazioni che lasciano uno studente fermo | Chi esce per primo è spesso chi ne avrebbe più bisogno |
+
+Che cosa mettere al loro posto? Premi che nominano una capacità dimostrata, come le stelle del
+«Campione misterioso» (una per i campioni riconosciuti, una per i test usati con parsimonia, una
+per gli usi motivati); confronti tra squadre sulle strategie, non sui punteggi; ruoli che
+tengono tutti dentro la partita fino alla fine.
+
+**L'accessibilità.** Gli adattamenti più semplici sono anche i più efficaci:
+
+- **squadre bilanciate**, decise dal docente;
+- **ruoli** diversi per diversi punti di forza, che ruotano;
+- **versione cartacea**: tutti i giochi del catalogo hanno materiali stampabili dal PDF;
+- **nessuna informazione affidata solo al colore**: ogni distinzione deve passare anche da una
+  forma, una scritta o un simbolo;
+- nella versione digitale, comandi anche da tastiera e nessun tempo obbligatorio.
+
+??? abstract "Approfondimento — La cornice europea"
+
+    Il quadro europeo delle competenze digitali dei docenti, DigCompEdu (Redecker 2017), dedica
+    un'area alla valutazione (area 4) e una alla valorizzazione delle potenzialità degli studenti
+    (area 5), che comprende accessibilità e inclusione, differenziazione e coinvolgimento attivo. Condurre un gioco con il kit prima/dopo e con gli adattamenti di questo paragrafo
+    lavora proprio su quelle due aree: raccogliere evidenze sull'apprendimento e fare in modo che
+    tutti possano partecipare.
+
+!!! warning "Attenzione — privacy e minori nella sperimentazione"
+
+    La sperimentazione avviene nelle nostre classi, con studenti minorenni. Prima di iniziare:
+    autorizzazione del dirigente; informativa alle famiglie, se l'istituto la prevede. Durante e
+    dopo: solo dati aggregati e anonimi; nessun nome; nessuna foto di volti, per cui la foto della
+    lavagna si scatta inquadrando solo la lavagna; nessun dato che renda riconoscibile uno
+    studente, né nelle schede di questo corso, né nel portfolio, né in qualunque strumento di
+    intelligenza artificiale.
+
+## Riflessione finale
+
+La qualità di un gioco si vede sulla carta; la qualità di una partita si vede in classe, e
+dipende in gran parte da noi. Le tre domande del debriefing sembrano semplici. La parte
+difficile è resistere alla tentazione di rispondere al posto degli studenti. Quindi il docente
+regista si misura soprattutto in quei dieci minuti finali: in quante parole dice e in quante
+ne fa dire.
+
+## Portare in classe
+
+La **sperimentazione 1** si fa dopo questo modulo, quando il programma lo permette. In una lezione: prova «prima», partita, debriefing, prova «dopo».
+
+Raccogliete quattro evidenze: il piano di regia, la foto della lavagna senza volti, i risultati
+aggregati del kit, il diario di bordo. Se non è possibile farla in classe, giocate con due o tre
+colleghi nel ruolo di studenti: in quel caso non ci sono dati del kit. Potete anche proseguire con i moduli e tornare qui dopo: il corso non scade.
+
+!!! success "In sintesi"
+
+    1. La regia ha tre tempi: prima (obiettivo, regole in tre minuti, ruoli, prova «prima»),
+       durante (osservare, annotare, intervenire solo su regole e clima), dopo (debriefing e prova
+       «dopo»).
+    2. Il debriefing segue tre domande in ordine: cosa è successo, perché, cosa c'entra con la MC.
+    3. Il docente fa domande e scrive alla lavagna; non dà le risposte.
+    4. Il kit prima/dopo si legge per domanda e solo in forma aggregata.
+    5. Niente classifiche individuali, serie di giorni, premi casuali, conti alla rovescia da
+       soli, eliminazioni; sempre una versione cartacea e nessuna informazione solo a colori.

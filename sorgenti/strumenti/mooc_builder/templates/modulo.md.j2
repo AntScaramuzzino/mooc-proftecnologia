@@ -1,0 +1,160 @@
+---
+description: "{{ m.sommario }}"
+title: "{{ m.titolo }}"
+---
+
+<div class="course-page-header" data-modulo="{{ slug }}">
+  <div class="cph-eyebrow">MODULO {{ idx if idx else "" }}</div>
+  <h1 class="cph-title">{{ m.titolo.split(' — ')[-1] }}</h1>
+{% if m.sommario %}
+  <p class="cph-summary">{{ m.sommario }}</p>
+{% endif %}
+  <div class="cph-meta">
+{% if m.durata_minuti %}    <span class="cph-meta-item"><strong>{{ m.durata_minuti }} min</strong></span>
+{% endif %}    <span class="cph-meta-item"><span data-read></span></span>
+  </div>
+</div>
+
+{% if m.obiettivi %}
+<div class="learn-card learn-card-objectives" markdown="1">
+
+## Obiettivi del modulo { .learn-card-header }
+
+<div class="learn-card-body" markdown="1">
+
+{% for o in m.obiettivi %}- {{ o }}
+{% endfor %}
+
+</div>
+
+</div>
+{% endif %}
+
+<div class="learn-card" markdown="1">
+
+## Guarda · Dispensa { .learn-card-header #leggere-dispensa }
+
+<div class="learn-card-body" markdown="1" data-reading-content>
+
+{% if m.figura %}
+<figure class="fig-gioco" markdown="0"><img src="../assets/img/{{ m.figura.file }}" alt="{{ m.figura.alt }}" width="960" height="540"><figcaption>{{ m.figura.alt.replace('Schermata del gioco ', '') }}, dal catalogo dei giochi del Book ProfTecnologIA.</figcaption></figure>
+{% endif %}
+
+{{ dispensa }}
+
+</div>
+
+</div>
+
+{% if lab.esercizi %}
+<div class="learn-card" markdown="1">
+
+## Prova · Esercizi { .learn-card-header #provare-esercizi }
+
+<div class="learn-card-body" markdown="1">
+
+<div id="lab-prova" markdown="0"><p>Per gli esercizi serve JavaScript attivo nel browser.</p></div>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if lab.scheda %}
+<div class="learn-card" markdown="1">
+
+## Costruisci · Scheda { .learn-card-header #costruire-scheda }
+
+<div class="learn-card-body" markdown="1">
+
+<div id="lab-scheda" markdown="0"><p>Per compilare la scheda serve JavaScript attivo nel browser.</p></div>
+
+</div>
+
+</div>
+{% endif %}
+
+<script type="application/json" id="lab-dati">{{ lab_json }}</script>
+
+{% if quiz and quiz.domande %}
+<div class="learn-card" markdown="1">
+
+## Verifica · Quiz { .learn-card-header #verificare-quiz }
+
+<div class="learn-card-body" markdown="1">
+
+Cinque situazioni da decidere, su una pagina a parte. Dopo la verifica trovi la spiegazione di ogni risposta.
+
+<a href="quiz.html" class="learn-btn learn-btn-primary" style="margin-top:0.6em">Apri il quiz ({{ quiz.domande|length }} domande) →</a>
+
+<p style="font-size:0.85em;color:var(--c-text-muted);margin-top:0.8em">Soglia di superamento: 60% di risposte corrette. Puoi riprovare se non passi al primo tentativo.</p>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if flashcards and flashcards.carte %}
+<div class="learn-card" markdown="1">
+
+## Ripassa · Flashcard { .learn-card-header #ripassare-flashcard }
+
+<div class="learn-card-body" markdown="1">
+
+Rispondi a mente, poi gira la carta.
+
+<div class="flashcards-carousel" data-modulo="{{ slug }}" markdown="0"><div class="flashcards-display">{% for c in flashcards.carte %}<div class="flashcard{% if not loop.first %} hidden{% endif %}" data-index="{{ loop.index0 }}" tabindex="0" role="button" aria-label="Flashcard {{ loop.index }} di {{ flashcards.carte|length }}"><div class="flashcard-face flashcard-front"><span class="flashcard-text">{{ c.fronte }}</span></div><div class="flashcard-face flashcard-back"><span class="flashcard-text">{{ c.retro }}</span></div></div>{% endfor %}</div><div class="flashcards-controls"><button class="learn-btn fc-prev" aria-label="Carta precedente">← Precedente</button><span class="flashcards-counter"><span class="fc-current">1</span> / <span class="fc-total">{{ flashcards.carte|length }}</span></span><button class="learn-btn fc-next" aria-label="Carta successiva">Successiva →</button></div></div>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if glossario and glossario.termini %}
+<div class="learn-card" markdown="1">
+
+## Consulta · Glossario { .learn-card-header #consultare-glossario }
+
+<div class="learn-card-body" markdown="1">
+
+<dl class="glossario">
+{% for t in glossario.termini %}
+<div class="glossario-item">
+  <dt>{{ t.termine }}</dt>
+  <dd>{{ t.definizione }}</dd>
+</div>
+{% endfor %}
+</dl>
+
+</div>
+
+</div>
+{% endif %}
+
+{% if m.in_classe or m.risorse %}
+<div class="learn-card" markdown="1">
+
+## In classe { .learn-card-header #in-classe }
+
+<div class="learn-card-body" markdown="1">
+
+{{ m.in_classe }}
+
+{% for r in m.risorse %}- [{{ r.nome }}]({{ r.url }}){ target="_blank" rel="noopener" }
+{% endfor %}
+
+</div>
+
+</div>
+{% endif %}
+
+<div class="learn-footer">
+  <div class="module-completion" id="mod-completion-{{ slug }}">
+    <input type="checkbox" id="cb-{{ slug }}" data-modulo="{{ slug }}">
+    <label for="cb-{{ slug }}">Segna questo modulo come <strong>completato</strong></label>
+  </div>
+  <nav class="module-nav" data-modulo-nav>
+    <a class="learn-btn nav-prev" data-prev href="#" style="display:none">← Modulo precedente</a>
+    <a class="learn-btn learn-btn-primary nav-next" data-next href="#" style="display:none">Vai alla voce successiva →</a>
+  </nav>
+</div>

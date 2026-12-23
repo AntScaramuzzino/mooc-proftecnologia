@@ -1,0 +1,12 @@
+titolo: "Modulo 6 — Evidenze e decisioni"
+sommario: "Leggere i dati di una classe senza far dire loro troppo, e decidere se tenere, rivedere o ritirare un gioco."
+durata_minuti: 80
+figura: {file: quadro-guasto.webp, alt: "Schermata del gioco Il quadro guasto"}
+obiettivi:
+  - "Leggere i dati aggregati prima/dopo distinguendo le domande migliorate da quelle ferme"
+  - "Riconoscere una conclusione che i dati sostengono e una che non permettono"
+  - "Decidere se tenere, rivedere o ritirare un gioco, motivando la decisione con le evidenze"
+in_classe: "Condividi con la classe, in forma aggregata, che cosa è cambiato tra la prova «prima» e la prova «dopo», e applica la decisione che hai preso."
+risorse:
+  - {nome: "Kit di valutazione: cinque domande per ogni gioco (PDF)", url: "https://www.proftecnologia.it/giochi/kit-valutazione-giochi.pdf"}
+  - {nome: "Rubriche e portfolio del corso in presenza (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/valutazione-e-portfolio.pdf"}

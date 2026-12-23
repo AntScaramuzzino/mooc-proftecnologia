@@ -1,0 +1,12 @@
+titolo: "Modulo 5 — Far progettare i giochi agli studenti"
+sommario: "Quando il gioco lo costruiscono loro: il corso «Diventa game designer», la griglia per valutare e quanto aprire il recinto."
+durata_minuti: 85
+figura: {file: comunita-energetica.webp, alt: "Schermata del gioco Comunità energetica"}
+obiettivi:
+  - "Descrivere la struttura del corso ragazzi «Diventa game designer»"
+  - "Valutare un gioco costruito da studenti con la griglia in quattro righe"
+  - "Adattare la griglia alla tua classe senza perdere il legame con la MC"
+in_classe: "Facoltativa. Conduci con la tua classe una lezione del corso «Diventa game designer», dopo averla percorsa tu."
+risorse:
+  - {nome: "Corso ragazzi «Diventa game designer»", url: "https://www.proftecnologia.it/giochi/corso/ragazzi"}
+  - {nome: "Griglia per valutare il prototipo degli studenti (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-ragazzi/griglia-prototipo.pdf"}

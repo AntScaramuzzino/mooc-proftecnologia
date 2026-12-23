@@ -32,6 +32,11 @@
   ],
   "redirects": [
     {
+      "source": "/giochi-didattici",
+      "destination": "/giochi-didattici/",
+      "permanent": true
+    },
+    {
       "source": "/ailit",
       "destination": "/ailit/",
       "permanent": true
