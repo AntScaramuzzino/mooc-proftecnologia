@@ -179,6 +179,63 @@ l'ha progettato.
     niente classifiche individuali, serie di giorni, premi casuali, conti alla rovescia da soli,
     eliminazioni.
 
+## Un caso dall'inizio alla fine: «Scout in tribuna»
+
+Seguiamo un gioco vero in tutti i passaggi. Viene dai licei, Discipline sportive, quindi non ha una
+MC di Tecnologia. Il metodo però è lo stesso, e i suoi difetti insegnano più di un esempio perfetto.
+
+**1. L'idea.** «Scout in tribuna» era una scheda del catalogo
+[Idee per disciplina](https://play.proftecnologia.it/idee). Un analista guarda una partita con tre
+soli indicatori, scelti prima. Dai dati ricava una modifica tattica, e la partita seguente la
+conferma o la smentisce. L'errore tipico è: contare tutto e non capire niente.
+
+**2. Il progetto.** La scheda si apre nel Game Design Canvas con obiettivo, ruolo, missione, quattro
+carte delle meccaniche, regola e debriefing già scritti. Antonio Scaramuzzino ha aggiunto
+l'ambientazione, una partita di calcio, e la vista dall'alto. Durata, giocatori, livelli e piano di
+verifica sono rimasti vuoti.
+
+**3. La costruzione.** Il gioco è stato costruito con Google AI Studio, riservato ai maggiorenni:
+lo usa il docente, non la classe. Qui si vede quanto pesa un campo vuoto. Il progetto diceva «tre
+indicatori» senza dire quali, e «migliora» senza dire di quanto. Nel gioco sono diventati sei
+indicatori tra cui scegliere, quattro partite, sequenze di 16 secondi, una soglia di 1 o 2.
+Decisioni di progettazione, prese mentre si costruiva.
+
+**4. Il gioco.** [Scout in tribuna](https://scout-in-tribuna.ai.studio) si apre nel browser, senza
+account. Si osserva, si sceglie l'indicatore da migliorare, si sposta la linea di pressione o si
+punta su una zona del campo, si verifica.
+
+![Il campo visto dall'alto, con Azzurri e Granata, la linea di pressione al centro e la zona dei recuperi alti.](../assets/img/scout-partita.webp)
+
+**5. La verifica.** La prima versione si legge bene e spiega gli errori. Provandola il 26 dicembre
+2026, però, sono venuti fuori quattro difetti:
+
+| Che cosa si è visto | Perché è un problema | Che cosa provare |
+|---|---|---|
+| Nella prima partita si vince senza toccare la tattica: passaggi da 3 a 5, tre stelle. Il gioco loda una mossa mai fatta | Premia chi non ha fatto niente e spiega una causa che non c'è | La verifica parte solo se la tattica è cambiata |
+| Il giocatore ha visto 1 passaggio; nel confronto finale il «prima» è 3 | Il dato raccolto dal giocatore non conta | Usare come «prima» il conteggio visto sullo schermo |
+| In 16 secondi gli eventi sono pochissimi. In una simulazione, giocando a caso si vince nel 75% delle prime partite | Un numero che sale può essere solo fortuna | Provare ogni proposta su più sequenze, con e senza la modifica |
+| Il gioco ferma la griglia a tre indicatori, e nella prima partita li ha già scelti | L'errore tipico, contare tutto, non può accadere | Lasciare che all'inizio si seguano tutti e sei |
+
+![Risultato «Analisi brillante», tre stelle, passaggi da 3 a 5, con la tattica ancora uguale a quella iniziale.](../assets/img/scout-tre-stelle.webp)
+
+L'ultimo difetto si trova anche senza computer: basta rileggere il brief e chiedersi in quale
+momento della partita il giocatore può sbagliare. Anche il terzo si poteva scoprire prima, con carta,
+penna e il video di una partita: due persone che contano i passaggi per 16 secondi, in due momenti
+diversi, trovano numeri diversi anche se nessuno ha cambiato tattica.
+
+**6. La versione 2.** Si chiede una correzione alla volta e si riprova il gioco dopo ognuna. La
+prima è quella sulla vittoria senza mosse. Poi serve il passaggio che ancora manca, il playtest con
+gli studenti.
+
+!!! question "Fermati e prova"
+
+    Apri il gioco e rigioca la prima partita scegliendo i passaggi, senza toccare la tattica. Se
+    vinci, hai in mano una buona domanda per la classe: come facciamo a sapere se il miglioramento
+    è merito della nostra mossa?
+
+Il racconto completo, con il progetto e il documento da scaricare, è nella pagina
+[Idee per disciplina](https://play.proftecnologia.it/idee#caso-scout-in-tribuna).
+
 ## Riflessione finale
 
 Progettare un gioco insegna più di qualunque scheda a riconoscere un buon gioco. Chi ha provato a

@@ -111,11 +111,13 @@ CSS_DOC = """
 .sopra{color:#0056D2;font-weight:600;margin:0}h1{font-size:25pt;line-height:1.1;margin:2pt 0 8pt}h2{font-size:15pt;margin:20pt 0 6pt;color:#003E9C;break-after:avoid}h3{font-size:12.5pt;break-after:avoid;margin:14pt 0 4pt}
 a{color:#0056D2}table{border-collapse:collapse;width:100%;margin:8pt 0;font-size:10pt}tr{break-inside:avoid}th,td{border:1px solid #C9D3E0;padding:5pt 7pt;text-align:left;vertical-align:top}th{background:#E7F1FE}
 .admonition,details{background:#F2F6FC;border-radius:6pt;padding:8pt 12pt;margin:10pt 0}.admonition-title,summary{font-weight:700;margin:0 0 4pt;list-style:none;break-after:avoid}summary::-webkit-details-marker{display:none}
+p>img{display:block;width:100%;max-width:150mm;margin:6pt auto;break-inside:avoid}
 .campo{margin:9pt 0;break-inside:avoid}.et{font-weight:600}.aiuto{color:#5A5A5A;font-size:9.5pt}.righe div{border-bottom:1px solid #8A8F98;height:20pt}.q{display:inline-block;width:10pt;height:10pt;border:1.2px solid #1F1F1F;margin-right:6pt;vertical-align:-1pt}.op{margin:3pt 0}.vuota td{height:22pt}
 """
 
 
-def dispensa_html(testo):
+def dispensa_html(testo, img):
+    testo = testo.replace("../assets/img/", img.as_uri() + "/")
     testo = testo.replace("../portfolio.md", "https://mooc.proftecnologia.it/giochi-didattici/portfolio.html")
     r = markdown.markdown(testo, extensions=["admonition", "tables", "attr_list", "md_in_html", "pymdownx.details", "pymdownx.superfences"])
     return r.replace("<details", "<details open")
@@ -176,7 +178,7 @@ def main(corso):
             scheda = y("laboratorio.yaml")["scheda"]
             for nome, contenuto in (
                 ("slide", pagina(CSS_SLIDE, "".join(slide_html(s, m, n, img) for s in y("slide.yaml")))),
-                ("dispensa", pagina(CSS_DOC, testa("Dispensa", titolo) + dispensa_html((d / "dispensa.md").read_text(encoding="utf-8")))),
+                ("dispensa", pagina(CSS_DOC, testa("Dispensa", titolo) + dispensa_html((d / "dispensa.md").read_text(encoding="utf-8"), img))),
                 ("scheda", pagina(CSS_DOC, testa("Scheda", scheda["titolo"]) + scheda_html(scheda))),
             ):
                 f = t / f"{n}-{nome}.html"
