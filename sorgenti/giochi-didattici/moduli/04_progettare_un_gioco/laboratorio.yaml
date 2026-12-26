@@ -57,7 +57,8 @@ scheda:
         - {id: turno, tipo: area, label: "Turno: un obiettivo breve", righe: 2, obbligatorio: true}
         - {id: partita, tipo: area, label: "Partita: l'obiettivo finale e come si chiude", righe: 2, obbligatorio: true}
         - {id: feedback, tipo: area, label: "Dopo un errore il gioco dice: cosa è successo, perché, cosa provare", righe: 2}
-        - {id: altri, tipo: area, label: "Curva, aiuto che si ritira, premi, accessibilità (anche in bozza)"}
+        - {id: barriere, tipo: tabella, label: "Barriere (UDL): che cosa pretende il gioco senza che c'entri con la MC", righe: 3, colonne: [{t: "Barriera", larga: true}, {t: "Alternativa per tutti", larga: true}, {t: "Che cosa osservo comunque", larga: true}], aiuto: "Per esempio fretta, mano ferma, colori, testi lunghi, parlare davanti a tutti. Se l'alternativa cambia ciò che osservi, hai cambiato l'obiettivo."}
+        - {id: altri, tipo: area, label: "Curva, aiuto che si ritira, premi (anche in bozza)"}
     - titolo: "Il prototipo di carta"
       campi:
         - {id: regole, tipo: area, label: "Le regole, al massimo una facciata", righe: 8, aiuto: "Bastano cartoncini, tappi, dadi e un foglio A3. Niente decorazioni finché la prova non è superata."}
@@ -80,7 +81,7 @@ scheda:
             - "Aiuto che si ritira: compare quando serve, poi sparisce"
             - "Premi: nominano una capacità dimostrata"
             - "Carico: si vede solo ciò che serve alla decisione"
-            - "Accessibilità: niente solo a colori, nessun tempo obbligatorio"
+            - "Accessibilità e barriere: c'è un'altra strada per la stessa sfida"
             - "Riflessione finale: la chiusura è collegata alla MC"
   criteri:
     - "La frase obiettivo contiene un comportamento"

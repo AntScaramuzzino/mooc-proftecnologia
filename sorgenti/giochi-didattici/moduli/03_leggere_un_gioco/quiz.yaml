@@ -39,3 +39,11 @@ domande:
       - "A decidere il voto di partecipazione"
     corretta: 1
     spiegazione: "Sono una lente per leggere il gioco e preparare ruoli e squadre, non un modo per classificare le persone."
+  - testo: "Il tuo gioco ha un conto alla rovescia, ma la MC chiede di confrontare materiali. Che cosa fai?"
+    opzioni:
+      - "Lo tieni, e dai più tempo solo a chi ha una certificazione"
+      - "Lo togli o lo rendi regolabile per tutti, e lasci uguale il confronto tra materiali"
+      - "Riduci i materiali da confrontare per chi è più lento"
+      - "Lo tieni: la fretta fa parte di ogni gioco"
+    corretta: 1
+    spiegazione: "La fretta non c'entra con la MC: è una barriera. Si toglie per tutti, e la sfida resta intera."

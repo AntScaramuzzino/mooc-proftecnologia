@@ -1,13 +1,15 @@
 titolo: "Modulo 3 — Leggere un gioco come un designer"
 sommario: "Smontare un gioco in meccaniche, trovare quella che porta il contenuto e cambiare una sola regola con un'intenzione precisa."
-durata_minuti: 85
+durata_minuti: 90
 figura: {file: la-gru.webp, alt: "Schermata del gioco La gru"}
 obiettivi:
   - "Scomporre un gioco nelle sue meccaniche con i codici del Game Design Lab"
   - "Riconoscere i profili motivazionali a cui il gioco parla"
   - "Indicare quale meccanica porta il contenuto della MC"
   - "Proporre una variante che cambia una sola regola e controllarla con le regole etiche"
+  - "Riconoscere le barriere nascoste in una meccanica e offrire a tutti un'altra strada"
 in_classe: "Prova la variante con la classe e annota che cosa cambia rispetto alla prima partita: un comportamento nuovo, uno che sparisce."
 risorse:
   - {nome: "Game Design Lab: glossario delle meccaniche, profili, tavola periodica", url: "https://www.proftecnologia.it/giochi/game-design"}
+  - {nome: "Giochi per tutti: meccaniche, barriere e griglia di revisione", url: "https://play.proftecnologia.it/udl"}
 prompt: "Queste sono le regole di un gioco didattico: [incolla le regole]. Elenca le meccaniche che riconosci, dalla mossa più ripetuta. Poi proponi tre varianti che cambiano una sola regola ciascuna e, per ognuna, l'effetto che dovrei osservare in classe."

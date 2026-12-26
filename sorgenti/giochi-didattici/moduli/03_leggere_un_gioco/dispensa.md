@@ -156,6 +156,73 @@ entrambi i casi la variante cambia il comportamento, ma nella direzione sbagliat
     lo si descrive senza nomi: «uno studente della squadra B», mai il nome. Le note di
     osservazione finiscono nel portfolio, e il portfolio si condivide con i colleghi.
 
+## 3.7 UDL e meccaniche: la stessa sfida, più porte d'ingresso
+
+Ogni meccanica allena qualcosa e, senza dirlo, pretende qualcos'altro. Un conto alla rovescia
+allena la decisione rapida e pretende una mano veloce. Una trattativa allena l'argomentazione e
+pretende di parlare davanti agli altri. Quando ciò che la meccanica pretende non c'entra con la MC,
+abbiamo trovato una **barriera**: qualcuno resta indietro per una ragione che non è la Tecnologia.
+
+L'**Universal Design for Learning** (UDL), le linee guida del centro di ricerca CAST, propone di
+cercare queste barriere mentre si progetta, non dopo. I principi sono tre, e un gioco li traduce
+così:
+
+| Principio | La domanda | Nel gioco |
+|---|---|---|
+| **Coinvolgimento** | Perché gioco? | Una scelta che conta, una sfida che si regola, un errore che non fa uscire |
+| **Rappresentazione** | Che cosa mi serve capire? | Lo stesso dato in figura, frase e numero; colori sempre con un simbolo |
+| **Azione ed espressione** | Come gioco, e come mostro ciò che so? | Tocco, tastiera o carte; una spiegazione a voce, scritta o disegnata |
+
+La regola che tiene insieme tutto è una: **stesso obiettivo, strade diverse per arrivarci**. Non
+esiste la versione facile per qualcuno. Le possibilità sono sul tavolo per tutta la classe, e
+ognuno prende quella che gli serve.
+
+Questa tabella aiuta a leggere un gioco dal lato delle barriere. I codici sono quelli delle Carte
+delle meccaniche.
+
+| Se il gioco usa… | può restare fuori chi… | Si può offrire a tutti… |
+|---|---|---|
+| Tempo e destrezza (X03, D01, D02) | ragiona bene ma non in fretta, o ha la mano incerta | turni senza orologio, tempo che si allunga |
+| Smistamento, sequenze, tessere (P11, P12, T03) | non riesce a trascinare o non distingue i colori | tocca e poi scegli dove; colore, simbolo e parola insieme |
+| Molte variabili (P02, P03, P05) | si perde tra i numeri e non vede più la causa | pochi indicatori, lo stesso dato in più forme, una previsione prima della mossa |
+| Indagini e storie (P10, P13, L01) | legge con fatica | testi brevi con figure, lettura ad alta voce, elenco degli indizi trovati |
+| Informazioni nascoste e memoria (D03, D09) | fatica a tenere a mente più cose | appunti permessi, carte già viste che restano scoperte |
+| Ruoli, squadre, trattative (P06, P15, P16) | ha bisogno di tempo prima di parlare | ruoli scelti e a rotazione, un minuto per scrivere la propria idea |
+| Una sola curva di difficoltà (B09, P14) | trova la salita troppo ripida, o piatta | livello a scelta, aiuti a gradini, sfide facoltative |
+| Eliminazione, attese, classifiche (K01, K02, X05) | sbaglia per primo | sconfitta che spiega, si riparte subito, confronto tra squadre |
+| Punti e stelle (R01, R03) | ha capito, ma gioca peggio | una spiegazione accanto al punteggio, con gli stessi criteri |
+
+Le barriere della tabella sono possibili, non certe: dipendono dal gioco e da come lo conduciamo.
+
+!!! example "Esempio — «Il quadro guasto» letto dal lato delle barriere"
+
+    Le tre carte ruolo non si mostrano: Schema, Circuito e Tester devono parlarsi. È la regola che
+    obbliga a usare le parole della MC, quindi non si tocca. Ma chi ha bisogno di tempo per trovare
+    le parole rischia di tacere, e gli altri due finiscono il caso senza di lui.
+
+    - **Che cosa resta uguale.** Le informazioni divise e le misure a pagamento: sono la sfida.
+    - **Che cosa si aggiunge, per tutti.** Un foglio con i nomi dei componenti e il loro simbolo;
+      mezzo minuto in cui ognuno scrive dove cercherebbe il guasto; i ruoli che girano a ogni caso.
+    - **Che cosa osserviamo comunque.** Se la squadra divide il circuito in tratti e motiva la
+      diagnosi con una misura.
+
+    È una proposta da provare, non un adattamento già sperimentato.
+
+!!! question "Che idea di apprendimento c'è dietro?"
+
+    La variabilità è la regola, non l'eccezione: in ogni classe ci sono modi diversi di leggere,
+    muoversi, concentrarsi. L'UDL non chiede di dividere gli studenti in categorie né di assegnare a
+    ciascuno uno «stile di apprendimento», un'idea che la ricerca non ha confermato. Chiede di
+    costruire un ambiente con più ingressi. È lo stesso ragionamento dello scivolo accanto alla
+    scala: serve a chi è in carrozzina, e lo usa anche chi ha il passeggino.
+
+??? abstract "Approfondimento — Che cosa sappiamo degli effetti"
+
+    Una meta-analisi del 2023 (King-Sears e altri, 20 studi) trova un effetto positivo moderato sul
+    rendimento delle lezioni progettate con l'UDL rispetto all'insegnamento abituale (g = 0,43).
+    Riguarda lezioni, non giochi: non ci dice quanto cambia una singola partita. Anche qui vale il
+    metodo del corso: si prova, si osserva, si decide.
+
 ## Riflessione finale
 
 Leggere un gioco come un designer cambia il modo in cui parliamo di quello che succede in
@@ -179,3 +246,5 @@ non subisce il gioco, lo regola.
     2. Un gioco è una molecola di meccaniche; in un gioco didattico almeno una porta la MC.
     3. Si parte da un comportamento osservato e si risale alla regola che lo ha prodotto.
     4. Una variante cambia una sola regola, con un effetto dichiarato, e passa il controllo etico.
+    5. Una barriera è ciò che la meccanica pretende senza che c'entri con la MC: si offre a tutti
+       un'altra strada, la sfida resta la stessa (UDL).
