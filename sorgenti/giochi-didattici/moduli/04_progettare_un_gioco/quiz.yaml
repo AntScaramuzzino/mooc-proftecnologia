@@ -47,3 +47,11 @@ domande:
       - "Leggere le quote ad alta voce al posto dello studente"
     corretta: 3
     spiegazione: "Leggere le quote è proprio ciò che si vuole insegnare. Gli altri tre aiuti cambiano il modo di arrivarci, non la sfida."
+  - testo: "In «Scout in tribuna» si possono prendere tre stelle senza cambiare la tattica. Qual è il problema?"
+    opzioni:
+      - "Il gioco è troppo facile: bastava alzare la soglia da 1 a 2"
+      - "Il gioco premia un miglioramento che non dipende dalla mossa, quindi insegna una causa che non c'è"
+      - "Manca una classifica che distingua chi ha ragionato"
+      - "Le stelle andrebbero tolte da ogni gioco didattico"
+    corretta: 1
+    spiegazione: "Una soglia più alta rende la fortuna più rara, ma non collega il risultato alla mossa. Serve il confronto con ciò che accade senza modifica."

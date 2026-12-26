@@ -29,4 +29,8 @@
   titolo: "Un feedback che serve"
   voci: [["Cosa", "Al secondo turno due giocatori si sono fermati"], ["Perché", "La regola sullo scambio è nella pagina dei punteggi"], ["Cosa provare", "Spostarla nel paragrafo del turno"]]
   nota: "Sul gioco, mai sulla persona."
+- tipo: esempio
+  titolo: "Un caso: Scout in tribuna"
+  img: scout-tre-stelle.webp
+  voci: ["**Idea:** cambiare una partita con tre numeri.", "**Difetto:** tre stelle senza aver cambiato la tattica.", "**Da provare:** la verifica parte solo dopo una modifica."]
 - {tipo: frase, sopra: "Da portare via", titolo: "Il gioco è un'ipotesi, e l'ipotesi si mette alla prova.", nota: "Adesso: la scheda «Brief, prototipo e prova»."}
