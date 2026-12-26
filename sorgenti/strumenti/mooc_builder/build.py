@@ -492,8 +492,10 @@ def build_mooc(corso_dir: Path, output_dir: Path) -> Path:
     has_quiz = render_quiz_finale(env, corso, modules, docs_dir)
     copy_assets(docs_dir)
     if (corso_dir / "img").exists():
-        # le schermate servono solo a materiali.py: nel sito vanno le icone
-        shutil.copytree(corso_dir / "img", docs_dir / "assets" / "img", ignore=shutil.ignore_patterns("*.webp"))
+        # nel sito vanno le icone e le schermate citate in una dispensa; le altre servono solo a materiali.py
+        testi = "".join((m["path"] / "dispensa.md").read_text(encoding="utf-8") for m in modules if (m["path"] / "dispensa.md").exists())
+        shutil.copytree(corso_dir / "img", docs_dir / "assets" / "img",
+                        ignore=lambda _, nomi: [n for n in nomi if n.endswith(".webp") and f"assets/img/{n}" not in testi])
     if (corso_dir / "dati").exists():
         for f in (corso_dir / "dati").iterdir():
             shutil.copy(f, docs_dir / "assets" / f.name)
