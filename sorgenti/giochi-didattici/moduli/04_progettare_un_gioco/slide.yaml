@@ -21,6 +21,10 @@
 - tipo: griglia
   titolo: "Controllo di qualità in dieci domande"
   voci: ["Chiarezza nel primo minuto", "Integrazione con la MC", "Feedback dopo l'errore", "Almeno due strategie", "Un'idea nuova alla volta", "Aiuto che si ritira", "Premi che nominano capacità", "Solo ciò che serve a decidere", "Accessibilità", "Riflessione finale sulla MC"]
+- tipo: confronto
+  titolo: "Raccolta differenziata: la stessa sfida, progettata due volte"
+  a: {titolo: "Gioco tradizionale", voci: ["Solo trascinamento", "Contenitori distinti dal colore", "Tempo fisso", "Conta il punteggio"]}
+  b: {titolo: "Gioco per tutti", voci: ["Trascina, tocca o tastiera", "Colore, simbolo ed etichetta", "Tempo flessibile", "Contano strategia e ragioni"]}
 - tipo: passi
   titolo: "Un feedback che serve"
   voci: [["Cosa", "Al secondo turno due giocatori si sono fermati"], ["Perché", "La regola sullo scambio è nella pagina dei punteggi"], ["Cosa provare", "Spostarla nel paragrafo del turno"]]

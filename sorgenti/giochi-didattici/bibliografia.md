@@ -9,6 +9,11 @@ Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in in
 - Sailer, M., Homner, L. (2020). *The Gamification of Learning: a Meta-analysis*. Educational Psychology Review, 32(1), 77-112.
 - Wouters, P., van Nimwegen, C., van Oostendorp, H., van der Spek, E. D. (2013). *A meta-analysis of the cognitive and motivational effects of serious games*. Journal of Educational Psychology, 105(2), 249-265.
 
+## Progettare per tutti
+
+- CAST (2024). *Universal Design for Learning Guidelines version 3.0*. [udlguidelines.cast.org](https://udlguidelines.cast.org).
+- King-Sears, M. E., Stefanidis, A., Evmenova, A. S., e altri (2023). *Achievement of learners receiving UDL instruction: A meta-analysis*. Teaching and Teacher Education, 122, 103956.
+
 ## Progettare giochi
 
 - Hunicke, R., LeBlanc, M., Zubek, R. (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.

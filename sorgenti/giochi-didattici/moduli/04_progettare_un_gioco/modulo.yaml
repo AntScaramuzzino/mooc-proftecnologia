@@ -1,14 +1,16 @@
 titolo: "Modulo 4 — Progettare o adattare un gioco"
 sommario: "Dal brief di una pagina al prototipo di carta, fino alla prova con chi non conosce il gioco."
-durata_minuti: 140
+durata_minuti: 145
 figura: {file: il-podere.webp, alt: "Schermata del gioco Il podere"}
 obiettivi:
   - "Scrivere il brief di un gioco per una MC del tuo programma"
   - "Costruire un prototipo cartaceo e provarlo con persone che non lo conoscono"
+  - "Scrivere nel brief le barriere del gioco e la loro alternativa, senza cambiare l'obiettivo"
   - "Applicare il controllo di qualità in dieci domande"
   - "Dare un feedback che dice cosa, perché e cosa provare"
 in_classe: "Sperimentazione 2. Prova il prototipo con 4-6 studenti per 20-30 minuti: osserva e non spiegare. Se con gli studenti non puoi, provalo con colleghi che non conoscono il gioco."
 risorse:
+  - {nome: "Giochi per tutti: griglia di revisione da compilare e stampare", url: "https://play.proftecnologia.it/udl"}
   - {nome: "Game Design Canvas: il progetto in sei passi", url: "https://www.proftecnologia.it/giochi/game-design"}
   - {nome: "Schede e modelli del corso, da stampare (PDF)", url: "https://www.proftecnologia.it/giochi/corso/materiali-insegnanti/schede-e-modelli.pdf"}
 prompt: "Questo è il brief del mio gioco: [incolla i cinque campi essenziali]. Comportati da collega critico: indica i punti in cui l'ipotesi non è verificabile o il contenuto non sta nella mossa. Per ogni punto dimmi cosa hai notato, perché è un problema, cosa proveresti. Non riscrivere il brief al posto mio."

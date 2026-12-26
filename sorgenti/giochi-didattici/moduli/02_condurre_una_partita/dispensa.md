@@ -140,6 +140,10 @@ tengono tutti dentro la partita fino alla fine.
   forma, una scritta o un simbolo;
 - nella versione digitale, comandi anche da tastiera e nessun tempo obbligatorio.
 
+Questi adattamenti si fanno su un gioco che esiste già. Quando il gioco lo scegliamo smontandolo, o
+lo progettiamo noi, si può fare di meglio e pensarci prima: è il principio dell'Universal Design for
+Learning, nei moduli 3 e 4.
+
 ??? abstract "Approfondimento — La cornice europea"
 
     Il quadro europeo delle competenze digitali dei docenti, DigCompEdu (Redecker 2017), dedica

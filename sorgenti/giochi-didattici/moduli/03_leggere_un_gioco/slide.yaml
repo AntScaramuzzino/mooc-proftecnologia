@@ -25,4 +25,9 @@
 - tipo: passi
   titolo: "Il controllo etico della variante"
   voci: [["Niente fretta o classifiche", "«Vince la più veloce» le introduce entrambe"], ["Nessuno resta fermo", "Niente eliminazioni"], ["Non solo colore", "Serve anche una forma, una scritta o un simbolo"], ["Un ruolo per tutti", "Che ciascuno possa svolgere"]]
+- tipo: tabella
+  titolo: "Che cosa pretende una meccanica, oltre alla MC?"
+  colonne: ["Meccanica", "Barriera possibile", "Un'altra strada, per tutti"]
+  righe: [["Conto alla rovescia", "Pretende velocità", "Turni senza orologio"], ["Smistamento", "Pretende mano ferma e colori", "Tocca e scegli; simbolo e parola"], ["Trattativa", "Pretende di parlare in pubblico", "Un minuto per scrivere, ruoli a rotazione"]]
+  nota: "Universal Design for Learning: stesso obiettivo, strade diverse."
 - {tipo: frase, sopra: "Da portare via", titolo: "Che cosa produce questa regola? E se la cambiassi?", nota: "Il docente regista non subisce il gioco: lo regola."}

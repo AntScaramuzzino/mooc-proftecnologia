@@ -39,3 +39,11 @@ domande:
       - "Perché il prototipo di carta non ha bisogno di essere provato"
     corretta: 2
     spiegazione: "È veloce, economico e onesto. La versione digitale, se serve, arriva dopo che la carta ha superato le prove."
+  - testo: "La MC chiede di leggere un disegno quotato. Quale aiuto cambia l'obiettivo, invece della strada?"
+    opzioni:
+      - "Ingrandire il disegno per tutti"
+      - "Dare più tempo"
+      - "Lasciare che si risponda indicando la quota sul foglio"
+      - "Leggere le quote ad alta voce al posto dello studente"
+    corretta: 3
+    spiegazione: "Leggere le quote è proprio ciò che si vuole insegnare. Gli altri tre aiuti cambiano il modo di arrivarci, non la sfida."

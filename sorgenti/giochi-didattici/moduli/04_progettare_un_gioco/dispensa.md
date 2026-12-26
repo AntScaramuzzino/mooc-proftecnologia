@@ -179,6 +179,70 @@ l'ha progettato.
     niente classifiche individuali, serie di giorni, premi casuali, conti alla rovescia da soli,
     eliminazioni.
 
+## 4.7 Serious game per tutti: dalla barriera alla regola
+
+In un **serious game** la mossa è anche il segno di ciò che lo studente sa. Per questo le barriere
+pesano di più che in un gioco per divertirsi. Se per fare la mossa giusta bisogna essere veloci, il
+punteggio misura la velocità, e la prova che abbiamo in mano è falsata. Togliere la barriera non
+rende il gioco più facile: rende la prova più giusta.
+
+Come si fa a togliere una barriera senza togliere la sfida? Si separano due cose che nel gioco
+arrivano insieme:
+
+- **la regola che porta la MC**, che non si tocca. Chi gestisce una rete elettrica deve sempre
+  pareggiare produzione e consumo;
+- **il modo di arrivarci**, che può avere più versioni: il comando, il tempo, il testo, l'aiuto, il
+  modo di spiegare la scelta.
+
+Un esempio che conosciamo tutti, la raccolta differenziata. L'obiettivo è decidere dove va un
+rifiuto e saper dire perché.
+
+| Che cosa | Gioco tradizionale | Gioco per tutti |
+|---|---|---|
+| Comandi | Trascinamento obbligatorio | Trascinamento, tocco o tastiera |
+| Contenitori | Distinti solo dal colore | Colore, simbolo ed etichetta |
+| Tempo | Fisso | Flessibile, o senza orologio |
+| Errore | «Giusto» o «sbagliato» | Spiegazione di che cosa succede a quel rifiuto |
+| Difficoltà | Un solo livello | Sfide progressive e aiuti a gradini |
+| Valutazione | Il punteggio | La strategia e le sue ragioni |
+
+La sfida, scegliere e motivare, è identica nelle due colonne.
+
+Nel brief basta una riga per ogni barriera, scritta **prima** di costruire il prototipo:
+
+| Barriera | Alternativa per tutti | Che cosa osservo comunque | Come la provo |
+|---|---|---|---|
+| Regole lunghe da leggere | Regole con figure e un turno già giocato | La prima scelta è motivata | Una persona gioca senza leggere il testo lungo |
+
+La seconda e la terza colonna si tengono d'occhio a vicenda. Se l'alternativa cambia ciò che
+osserviamo, abbiamo cambiato l'obiettivo, non la strada. Il caso più chiaro: se la MC chiede di
+leggere un disegno quotato, leggere le quote ad alta voce al posto dello studente non è un aiuto, è
+la risposta.
+
+Dopo il prototipo, la domanda 9 del controllo di qualità si apre in dieci:
+
+1. Chi gioca decide qualcosa che cambia la partita?
+2. Ogni dato importante arriva in almeno due modi?
+3. Ogni mossa si può fare anche senza trascinare e senza mouse, o senza manualità fine?
+4. La sfida si abbassa e si alza senza cambiare l'obiettivo?
+5. Ciò che distrae si può togliere?
+6. L'errore dice che cosa è successo, perché e che cosa provare?
+7. In squadra ognuno serve, e nessuno esce prima della fine?
+8. Si può prevedere, controllare e correggere la propria strategia?
+9. Si può mostrare ciò che si è capito in più modi, con gli stessi criteri?
+10. Alla fine si usa l'idea in una situazione che nel gioco non c'era?
+
+Si risponde con quello che si è visto, non con quello che si spera. Ciò che non è stato provato si
+segna «non provato». Il risultato è un profilo che dice da dove cominciare, non un voto. Sul Game
+Design Lab, nella pagina «Giochi per tutti» (play.proftecnologia.it/udl), c'è una griglia da
+compilare e stampare.
+
+!!! warning "Attenzione — UDL, PEI e PDP"
+
+    Progettare per tutti riduce gli adattamenti dell'ultimo minuto, ma non sostituisce le misure
+    scritte in un PEI o in un PDP: quelle restano. Nel brief e nella griglia si descrivono le
+    barriere del gioco, mai le difficoltà di uno studente riconoscibile.
+
 ## Riflessione finale
 
 Progettare un gioco insegna più di qualunque scheda a riconoscere un buon gioco. Chi ha provato a
@@ -203,3 +267,5 @@ studenti, il playtest si fa con colleghi che non conoscono il gioco.
     4. Nella prova delle 3 estranee il designer guarda e non parla: ogni dubbio è un difetto delle
        regole.
     5. Il controllo di qualità ha dieci domande; il feedback dice cosa, perché e cosa provare.
+    6. Un gioco per tutti si progetta dal brief: si scrive la barriera, l'alternativa e ciò che si
+       osserva comunque. La regola che porta la MC non cambia.
