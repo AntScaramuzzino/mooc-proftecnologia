@@ -6,4 +6,8 @@ Ogni modulo parte da una domanda della pratica in classe e finisce con un docume
 
 ## Origine
 
-Questo MOOC è la versione online e autonoma del [corso per docenti in presenza](https://www.proftecnologia.it/giochi/corso/insegnanti) di 25 ore. Usa i 60 giochi del [Book ProfTecnologIA](https://book.proftecnologia.it/giochi), ciascuno legato a una MicroCompetenza.
+Questo MOOC è la versione online e autonoma del [corso per docenti in presenza](https://www.proftecnologia.it/giochi/corso/insegnanti) di 25 ore. Usa i 62 giochi del [Book ProfTecnologIA](https://book.proftecnologia.it/giochi), ciascuno legato a una MicroCompetenza.
+
+## Se vuoi una visione d'insieme
+
+La dispensa [Dal gioco alla lezione](https://play.proftecnologia.it/giochi/dal-gioco-alla-lezione.pdf) (PDF, 16 pagine) racconta come si collegano Play, il Canvas e questo corso, e propone tre percorsi per cominciare: una lezione, due settimane, un quadrimestre.
