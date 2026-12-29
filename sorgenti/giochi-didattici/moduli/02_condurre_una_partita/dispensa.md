@@ -161,6 +161,125 @@ Learning, nei moduli 3 e 4.
     studente, né nelle schede di questo corso, né nel portfolio, né in qualunque strumento di
     intelligenza artificiale.
 
+## 2.7 Game Based Learning: un gioco nato fuori dalla scuola
+
+Finora abbiamo condotto giochi scritti per una MicroCompetenza. Ma la stessa regia funziona con un
+gioco qualsiasi, anche famoso? Sì, a una condizione: il lavoro che il gioco non fa lo deve fare il
+docente.
+
+Il **Game Based Learning** è l'uso di un gioco intero per far imparare qualcosa. Il gioco può essere
+un serious game, nato per insegnare, oppure un gioco nato per divertire. Nel primo caso il legame con
+l'argomento è già dentro le regole. Nel secondo lo costruiamo noi, con cinque passi:
+
+1. **Partire da quello che devono imparare.** Una frase che comincia con «alla fine sapranno». Se
+   la stessa cosa si impara prima con una foto o un esperimento, il gioco non serve.
+2. **Giocarci noi, con l'orologio**, sul computer della scuola.
+3. **Dare un compito, non solo il gioco**: una domanda, un dato da trovare, una previsione. Si
+   consegna prima di accendere lo schermo.
+4. **Far giocare poco e fermarli.** Quindici o venti minuti, in gruppi di tre o quattro, con ruoli
+   che girano.
+5. **Uscire dal gioco.** Il debriefing con le tre domande (2.4), più una quarta che con questi
+   giochi è indispensabile: **che cosa è documentato, che cosa è inventato, che cosa è assente?**
+
+La quarta domanda serve perché un gioco commerciale non deve essere vero: deve funzionare. Mescola
+fatti e invenzioni senza avvisare, e chi gioca di solito non se ne accorge.
+
+## 2.8 Primo caso: il Discovery Tour e la sperimentazione lombarda
+
+Il **Discovery Tour** è la versione educativa di Assassin's Creed: le città antiche ricostruite per
+il videogioco, senza combattimenti e con visite guidate. Ce ne sono tre principali: Antico Egitto, Antica Grecia ed
+Era vichinga. Per la guida di IIDEA non è un gioco in senso stretto, perché mancano regole e sfida. La
+sfida arriva dal compito che diamo.
+
+Nel 2021-22 l'Ufficio Scolastico Territoriale di Cremona, con l'Équipe Formativa Territoriale della
+Lombardia, lo ha portato in classe: 8 scuole e 24 docenti in partenza, quasi tutti delle superiori.
+Che cosa ci insegna quel lavoro?
+
+| Che cosa hanno visto | Che cosa ne ricaviamo per la nostra classe |
+|---|---|
+| I computer non adatti sono stati il problema più grande | Provare il gioco sulle macchine vere prima di progettare la lezione |
+| Due docenti su tre hanno lavorato da soli | Cercare almeno un collega: la visita è breve, il lavoro sulle fonti è di più materie |
+| La lezione frontale è rimasta tra i metodi più usati | Se lo strumento serve solo a illustrare la spiegazione, tanto vale una foto |
+| Circa 8 studenti su 10 lo rifarebbero in altre materie | Il gradimento c'è. Non dice ancora se hanno imparato |
+
+L'ultima riga è importante. Sono risposte a un questionario, circa 33 studenti secondo un nostro
+calcolo sulle percentuali del report, senza prova prima/dopo e senza una classe di confronto. Il kit
+del paragrafo 2.5 serve proprio a sapere quello che un questionario di gradimento non può dire.
+
+!!! example "Esempio — Dalla roccia al metallo"
+
+    MC-MAT-1-05, I metalli, classe prima. Due ore.
+
+    - **Prima.** Ogni gruppo disegna come si passa da una pietra a una moneta.
+    - **Durante.** Visita guidata alle miniere d'argento del Laurion («The Laurion Silver Mines»,
+      circa 16 minuti). Compito: trovare scavo, frantumazione, lavaggio, fusione e coppellazione.
+    - **Dopo.** Si corregge il disegno con un altro colore. Due informazioni della visita si
+      cercano sul libro o sul sito di un museo. La lezione successiva: quali fasi esistono ancora, e
+      con quali macchine?
+
+    **Il controesempio.** Il docente proietta la visita dall'inizio alla fine e poi fa domande sul
+    contenuto. È un documentario con i comandi in mano a una persona sola.
+
+**Come si valuta?** Un'idea nata nella sperimentazione, al Liceo Parini di Milano, è far costruire
+agli studenti **un tour che non c'è**. Noi la adattiamo al territorio: cinque tappe su un frantoio, una
+diga, il quartiere. Ogni tappa ha un'immagine, tre frasi e una fonte; una tappa dice che cosa
+non sappiamo.
+
+**Prima di chiedere le copie.** Si usa la versione separata, mai il gioco originale, che è PEGI 18.
+Antica Grecia ed Era vichinga sono PEGI 7, Antico Egitto PEGI 12. Serve un PC Windows con una scheda
+grafica vera, e una copia con il suo account per ogni computer, gestiti dalla scuola. Il programma
+Play to Learn di Ubisoft permette agli istituti di chiedere l'accesso gratuito, fino a 10 computer.
+Se i computer non ci sono, si lavora su un video della visita, fermandolo a ogni tappa.
+
+!!! info "Da dove viene questo paragrafo"
+
+    Il paragrafo 2.8 adatta [«A Serious V-Game»](https://sites.google.com/view/serious-vgame), di
+    UST Cremona ed EFT Lombardia, e il report di R. Nardella, R. Manzoni e M. Perna (2022), con
+    licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it). Abbiamo riassunto i
+    risultati, aggiunto l'attività sui metalli e cambiato quella sul tour. Solo questo paragrafo si può
+    riusare alle stesse condizioni. Gli autori originali non hanno rivisto questa versione.
+    Assassin's Creed e Discovery Tour sono marchi di Ubisoft.
+
+## 2.9 Secondo caso: CalabriaCiv, un modello da smontare
+
+[CalabriaCiv](https://calabriaciv.proftecnologia.it) è un gioco di strategia a turni sui 404 comuni
+della Calabria. Si apre nel browser, senza account. I dati sono veri: abitanti, confini, boschi,
+terremoti storici. Le regole sono inventate: turni, costi, guerre, ambasciatori. È il materiale giusto
+per la MC-DIG-3-03, «I dati del mondo», in terza.
+
+![La mappa a esagoni di CalabriaCiv](../assets/img/calabriaciv.webp)
+
+Il percorso dura tre lezioni:
+
+1. **Guardare i dati, fare una previsione.** Sulla mappa si leggono tre comuni. Metà delle squadre
+   segue il piano «Vicini», invitare i comuni del proprio ambito; metà il piano «Grandi», invitare i
+   più popolosi. Quale avrà più comuni? Quale più abitanti? Poi si giocano 10 turni.
+2. **Confrontare i piani.** Altri 10 turni, poi stop per tutti. Alla lavagna una riga per squadra:
+   comuni, percentuale di calabresi, scienza a turno. Quale regola spiega la differenza?
+3. **Uscire dal modello.** Dieci elementi da dividere in documentato, inventato, assente. Poi la
+   **regola che manca**: ogni squadra prende un fatto vero che il gioco ignora, per esempio l'acqua
+   persa dagli acquedotti, e scrive dato, effetto, costo, chi guadagna e chi perde.
+
+Il risultato della partita non diventa un voto: dipende anche dal caso e dai rivali. Si valuta come
+lo studente distingue il modello dalla realtà.
+
+| | Discovery Tour | CalabriaCiv |
+|---|---|---|
+| **Dove sta il gioco** | Quasi tutto nel compito che diamo | Nelle regole: ogni mossa ha un costo |
+| **Il rischio** | Prendere una ricostruzione per una fotografia | Prendere una regola inventata per una legge del territorio |
+| **La domanda buona** | Come fanno a saperlo? | Chi ha deciso che funziona così? |
+
+I nostri adattamenti e le tre lezioni non sono ancora stati provati in classe: i tempi sono stime.
+Le schede per i gruppi e il percorso completo sono nella pagina
+[Game Based Learning](https://play.proftecnologia.it/game-based-learning) di Play.
+
+!!! question "E se il docente spiegasse e basta?"
+
+    In un piccolo confronto dell'Università di Montréal sul Discovery Tour, 40 studenti in tutto, chi
+    ha seguito la visita nel gioco è migliorato del 44%, chi ha ascoltato una breve lezione del
+    51%. L'argomento era semplice e la prova immediata, quindi non se ne ricava una regola. Però ci
+    ricorda che il gioco non sostituisce il docente: gli dà qualcosa di cui parlare.
+
 ## Riflessione finale
 
 La qualità di un gioco si vede sulla carta; la qualità di una partita si vede in classe, e
@@ -187,3 +306,5 @@ colleghi nel ruolo di studenti: in quel caso non ci sono dati del kit. Potete an
     4. Il kit prima/dopo si legge per domanda e solo in forma aggregata.
     5. Niente classifiche individuali, serie di giorni, premi casuali, conti alla rovescia da
        soli, eliminazioni; sempre una versione cartacea e nessuna informazione solo a colori.
+    6. Con un gioco nato fuori dalla scuola il compito lo scriviamo noi, e al debriefing si aggiunge
+       una domanda: che cosa è documentato, inventato, assente?

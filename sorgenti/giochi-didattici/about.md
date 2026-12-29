@@ -23,4 +23,6 @@ Non c'è iscrizione. Al primo accesso puoi scrivere nome, email e scuola, oppure
 
 ## Diritti
 
-© 2026 Antonio Scaramuzzino. Tutti i diritti riservati. Le immagini dei giochi vengono dal Book ProfTecnologIA.
+© 2026 Antonio Scaramuzzino. Tutti i diritti riservati. Le immagini dei giochi vengono dal Book ProfTecnologIA e da CalabriaCiv.
+
+Fa eccezione il paragrafo 2.8 del modulo 2, sul Discovery Tour: adatta «A Serious V-Game» di UST Cremona ed EFT Lombardia e si può riusare con licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it), citando gli autori originali e questo corso.

@@ -244,7 +244,7 @@ def funzioni_del_corso(modules: list) -> list:
         (ha(lambda m: m["videotutorial"]), "▶️", "Video tutorial", "Video scelti per approfondire i temi del modulo."),
         (ha(lambda m: m["laboratorio"].get("esercizi")), "🎲", "Esercizi", "Un gioco da provare e casi da decidere, con una spiegazione per ogni risposta."),
         (ha(lambda m: m["laboratorio"].get("scheda")), "📝", "Scheda", "Un documento per la tua classe, che entra nel portfolio."),
-        (ha(lambda m: m["quiz"]), "❓", "Quiz", "5 domande autovalutative con feedback immediato e spiegazioni."),
+        (ha(lambda m: m["quiz"]), "❓", "Quiz", "Domande autovalutative con feedback immediato e spiegazioni."),
         (ha(lambda m: m["flashcards"]), "🃏", "Flashcard", "Carte interattive per ripassare i concetti chiave."),
         (ha(lambda m: m["glossario"]), "📚", "Glossario", "I termini del corso, con la definizione a portata di clic."),
         (ha(lambda m: m["risorse_dir"]), "⬇️", "Risorse", "Dispensa, slide e scheda vuota in PDF, da scaricare e stampare."),

@@ -36,6 +36,26 @@ esercizi:
           - {t: "Torni a un fatto alla lavagna: «Queste buste perse, nella rete vera, che fine fanno?»", ok: true, perche: "Il rilancio parte da qualcosa che la classe ha visto. Il silenzio, per qualche secondo, serve a pensare."}
           - {t: "Spieghi tu il protocollo TCP e chiudi in tempo.", ok: false, perche: "Se poi quella domanda migliora nella prova «dopo», non saprai se è merito della partita o della tua spiegazione."}
           - {t: "Passi alla prova «dopo».", ok: false, perche: "Salti proprio il passaggio che collega il gioco alla MC."}
+  - id: modello
+    titolo: "CalabriaCiv: documentato, inventato o assente?"
+    consegna: "È l'attività della terza lezione. Falla prima tu: assente vuol dire che nella realtà c'è, ma le regole del gioco non ne tengono conto."
+    opzioni: ["Documentato", "Inventato", "Assente"]
+    voci:
+      - testo: "Gli abitanti di Lamezia Terme."
+        giusta: 0
+        perche: "Vengono dai dati pubblici sui comuni."
+      - testo: "Quanto costa mandare un ambasciatore."
+        giusta: 1
+        perche: "È una regola scelta per far funzionare la partita."
+      - testo: "L'età degli abitanti."
+        giusta: 2
+        perche: "Un comune di anziani e uno di giovani valgono uguale. Nella realtà è una differenza enorme."
+      - testo: "Il terremoto del 1783."
+        giusta: 0
+        perche: "È uno dei terremoti storici inseriti nel gioco. Inventato è il turno in cui può colpire."
+      - testo: "L'acqua persa dagli acquedotti."
+        giusta: 2
+        perche: "È un buon punto di partenza per la regola che manca: il dato esiste, il gioco non lo usa."
 scheda:
   titolo: "Il mio piano di regia"
   intro: "Una pagina da tenere sulla cattedra durante la partita. Parti dal gioco scelto nel modulo 1."
