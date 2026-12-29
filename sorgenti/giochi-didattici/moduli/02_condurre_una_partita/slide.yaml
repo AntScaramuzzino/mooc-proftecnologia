@@ -26,4 +26,16 @@
   titolo: "Cinque cose da togliere"
   colonne: ["Da evitare", "Perché"]
   righe: [["Classifiche individuali", "Espongono chi fa più fatica"], ["Serie di giorni", "Si gioca per non perderle"], ["Premi casuali", "Premiano la fortuna"], ["Conti alla rovescia da soli", "Mettono fretta e basta"], ["Eliminazioni", "Fermano chi avrebbe più bisogno di giocare"]]
+- tipo: passi
+  titolo: "Game Based Learning: cinque passi"
+  voci: [["Che cosa imparano", "Prima l'obiettivo, poi il gioco"], ["Giocaci tu", "Con l'orologio, sul computer di scuola"], ["Un compito", "Dato prima di accendere"], ["Poco e in gruppo", "15-20 minuti, ruoli che girano"], ["Fuori dal gioco", "Il debriefing"]]
+- tipo: tabella
+  titolo: "Discovery Tour: che cosa insegna la prova in Lombardia"
+  colonne: ["Che cosa hanno visto", "Che cosa facciamo noi"]
+  righe: [["Computer non adatti", "Provare prima sulle macchine vere"], ["Docenti spesso soli", "Cercare almeno un collega"], ["Lezione frontale con il gioco", "Dare un compito ai gruppi"], ["Molto gradimento", "Aggiungere la prova prima/dopo"]]
+- tipo: esempio
+  titolo: "CalabriaCiv: smontare un modello"
+  img: calabriaciv.webp
+  voci: ["**Documentato.** Abitanti, confini, terremoti storici.", "**Inventato.** Turni, costi, guerre, ambasciatori.", "**Assente.** Età, reddito, acqua persa: qui nasce la regola che manca."]
+- {tipo: frase, sopra: "La quarta domanda", titolo: "Che cosa è documentato, che cosa è inventato, che cosa è assente?", nota: "Il caso Discovery Tour è adattato da «A Serious V‑Game», UST Cremona ed EFT Lombardia, CC BY-SA 4.0."}
 - {tipo: frase, sopra: "Da portare via", titolo: "Il docente regista si misura nei dieci minuti finali.", nota: "Quante parole diciamo noi, e quante ne facciamo dire?"}

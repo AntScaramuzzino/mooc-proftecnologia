@@ -9,6 +9,13 @@ Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in in
 - Sailer, M., Homner, L. (2020). *The Gamification of Learning: a Meta-analysis*. Educational Psychology Review, 32(1), 77-112.
 - Wouters, P., van Nimwegen, C., van Oostendorp, H., van der Spek, E. D. (2013). *A meta-analysis of the cognitive and motivational effects of serious games*. Journal of Educational Psychology, 105(2), 249-265.
 
+## Game Based Learning
+
+- Cantoia, M. (2022). *Imparare con i videogiochi in classe. Consigli ed esempi pratici per i docenti italiani*. [IIDEA](https://iideassociation.com/). La scheda 3 è sul Discovery Tour.
+- Nardella, R., Manzoni, R., Perna, M. (2022). *Sperimentazione Didattica del Videogioco "Discovery Tour" della Ubisoft*. UST Cremona ed EFT Lombardia, sito [A Serious V-Game](https://sites.google.com/view/serious-vgame), CC BY-SA 4.0 esclusi i materiali Ubisoft.
+- Ubisoft. *Discovery Tour, guide per i docenti*, con durata e contenuto delle visite (in inglese). [ubisoft.com](https://www.ubisoft.com/en-us/game/assassins-creed/discovery-tour).
+- Variety (2018). Articolo sullo studio di M.-A. Éthier, Université de Montréal, sul Discovery Tour (in inglese). [variety.com](https://variety.com/2018/gaming/news/assassins-creed-origins-discovery-tour-effectiveness-1202861325/).
+
 ## Progettare per tutti
 
 - CAST (2024). *Universal Design for Learning Guidelines version 3.0*. [udlguidelines.cast.org](https://udlguidelines.cast.org).

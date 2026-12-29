@@ -39,3 +39,19 @@ domande:
       - "Chiedere allo studente più bravo di spiegarla agli altri"
     corretta: 2
     spiegazione: "Il docente rilancia partendo da un fatto. La parola arriva alla fine, come nome di qualcosa che la classe ha già visto."
+  - testo: "Porti in classe una visita guidata del Discovery Tour. Che cosa la fa diventare una lezione?"
+    opzioni:
+      - "Proiettarla per intero, così tutti vedono le stesse cose"
+      - "Un compito dato prima di accendere e il controllo di due informazioni su un'altra fonte"
+      - "Lasciare che ogni gruppo esplori quello che preferisce"
+      - "Un voto a chi trova più luoghi"
+    corretta: 1
+    spiegazione: "Nelle visite mancano regole e sfida: la sfida è il compito. Il confronto con un'altra fonte insegna a distinguere una ricostruzione da un documento."
+  - testo: "In CalabriaCiv, all'inizio, servono gli stessi ambasciatori per Vibo Valentia e per Cosenza, che ha il doppio degli abitanti. Che cosa fai notare alla classe?"
+    opzioni:
+      - "Che i due comuni hanno la stessa importanza"
+      - "Che i dati sugli abitanti sono sbagliati"
+      - "Che è una regola scelta da chi ha scritto il gioco, non un fatto del territorio"
+      - "Niente: è un dettaglio che confonde"
+    corretta: 2
+    spiegazione: "Gli abitanti sono documentati, la soglia è inventata. Distinguere le due cose è l'obiettivo della lezione."
