@@ -223,6 +223,66 @@ Le barriere della tabella sono possibili, non certe: dipendono dal gioco e da co
     Riguarda lezioni, non giochi: non ci dice quanto cambia una singola partita. Anche qui vale il
     metodo del corso: si prova, si osserva, si decide.
 
+## 3.8 Perché si gioca: le quattro categorie di Caillois, dal gioco libero al gioco con regole
+
+I profili motivazionali (3.3) guardano chi gioca. C'è una domanda gemella che guarda il gioco: quale
+piacere offre? Nel 1958 lo studioso francese Roger Caillois, ne *I giochi e gli uomini*, divide i
+giochi in quattro categorie. Non conta se si gioca con carte, palla o schermo: conta la spinta
+che muove il gioco.
+
+| Categoria | Perché si gioca | Fuori dalla classe | Tra i giochi del Book |
+|---|---|---|---|
+| **Sfida** (*agon*) | Misurarsi con un avversario, un problema, il proprio record | Scacchi, una gara di corsa | «Squadra rossa, squadra blu»: una squadra attacca, l'altra difende |
+| **Caso** (*alea*) | Vedere che cosa decide la sorte | Testa o croce, la lotteria | «Il podere»: il docente pesca l'annata, uguale per tutte le squadre |
+| **Finzione** (*mimicry*) | Essere qualcun altro, stare altrove | Travestirsi, il gioco di ruolo | «Commercio mondiale»: ogni squadra è un paese |
+| **Vertigine** (*ilinx*) | Perdere per un attimo l'equilibrio | Altalena, montagne russe | Rara, e non serve aggiungerla |
+
+Le categorie si mescolano. Quasi tutti i giochi di carte uniscono sfida e caso. «Il podere» unisce
+caso, sfida e un po' di finzione. Quindi la domanda utile non è «in quale casella sta?», ma «quale
+spinta pesa di più, e a chi non basta?». Le attribuzioni ai giochi del Book sono nostre: discutetele.
+
+**Dal gioco libero al gioco con regole.** Caillois aggiunge una seconda misura, che attraversa tutte
+e quattro le categorie. A un estremo c'è la **paidia**: gioco spontaneo, improvvisato, senza un
+traguardo. All'altro c'è il **ludus**: regole, ostacoli, abilità da affinare. Non sono due categorie
+in più: sono i due capi di una stessa linea. Minecraft si sposta su questa linea quando si cambia
+modalità: in Creativa si costruisce liberamente, in Sopravvivenza ci sono vincoli e pericoli.
+
+In classe questa linea serve a decidere l'ordine. Si può partire con cinque minuti liberi, per
+provare i comandi e le carte senza punteggio, poi introdurre la sfida, e chiudere lasciando che le
+squadre cambino una regola. Chi riceve subito tutte le regole spesso le esegue senza capirle. Chi non
+ne riceve nessuna si diverte, ma rischia di non incontrare mai la MC. È vicino al recinto e al parco
+giochi di cui parliamo in 5.6, ma non è la stessa cosa: Caillois descrive com'è fatto un gioco,
+Resnick chiede quanto spazio lasciamo a chi impara.
+
+**Leggere gli squilibri.** Quando una partita non va, le quattro categorie aiutano a trovare la
+regola da cambiare. È un ragionamento di progetto, non un risultato di ricerca.
+
+| Se pesa troppo… | può succedere che… | Una sola regola da provare |
+|---|---|---|
+| La sfida | chi perde sempre smette di provare | un traguardo comune, che si raggiunge o si manca insieme |
+| Il caso | le scelte contano poco e l'errore non insegna | annunciare l'evento prima, così ci si può preparare |
+| La finzione | si recita e la MC resta sullo sfondo | dare a ogni ruolo un dato che serve per decidere |
+| La vertigine | la velocità copre il ragionamento e lascia fuori qualcuno | turni senza orologio, o velocità regolabile da tutti |
+
+!!! example "Esempio — Il caso che fa ragionare"
+
+    Nel «Podere» l'annata arriva da un mazzo: siccità, gelata, parassiti o annata normale. Se si
+    scoprisse dopo la semina, un raccolto perso sarebbe solo sfortuna. La previsione però si conosce
+    prima di seminare, e la carta è la stessa per tutte le squadre. Il caso decide il problema, la
+    squadra decide la risposta: ed è lì che si usa la MC.
+
+!!! warning "Attenzione — il caso nelle regole non è il premio a caso"
+
+    Le regole etiche del modulo 2 escludono i premi casuali, non il caso. Una carta evento cambia la
+    situazione da affrontare. Una ricompensa a sorpresa, invece, spinge a tornare per vedere che cosa
+    capita. La prima dà qualcosa su cui ragionare, la seconda trattiene.
+
+??? abstract "Approfondimento — Che cosa non dicono queste categorie"
+
+    Quella di Caillois è una classificazione nata per studiare i giochi nella società, non una misura
+    di quanto si impara. Non dice che un gioco con tutte e quattro le spinte sia migliore, e non serve a
+    classificare gli studenti. Usatela come una lente in più, accanto alle meccaniche e ai profili.
+
 ## Riflessione finale
 
 Leggere un gioco come un designer cambia il modo in cui parliamo di quello che succede in
@@ -248,3 +308,5 @@ non subisce il gioco, lo regola.
     4. Una variante cambia una sola regola, con un effetto dichiarato, e passa il controllo etico.
     5. Una barriera è ciò che la meccanica pretende senza che c'entri con la MC: si offre a tutti
        un'altra strada, la sfida resta la stessa (UDL).
+    6. Un gioco può offrire sfida, caso, finzione o vertigine (Caillois) e stare più vicino al gioco
+       libero o al gioco con regole: se una spinta pesa troppo, si cambia una regola.

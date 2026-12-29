@@ -47,3 +47,11 @@ domande:
       - "Lo tieni: la fretta fa parte di ogni gioco"
     corretta: 1
     spiegazione: "La fretta non c'entra con la MC: è una barriera. Si toglie per tutti, e la sfida resta intera."
+  - testo: "In un gioco le squadre pescano un guasto e tirano un dado per sapere se lo riparano. La classe si diverte, ma nessuno usa la MC. Quale spinta pesa troppo, e che cosa cambi?"
+    opzioni:
+      - "La sfida: tolgo la gara tra le squadre"
+      - "La finzione: tolgo i nomi dei personaggi"
+      - "Il caso: metto un premio a sorpresa per chi ripara"
+      - "Il caso: il guasto si pesca, ma la riparazione si sceglie e si motiva"
+    corretta: 3
+    spiegazione: "Il dado decide al posto delle squadre. Il caso può stabilire il problema, la risposta deve passare dalla MC. Un premio casuale aggiunge altro caso, e le regole etiche lo escludono."
