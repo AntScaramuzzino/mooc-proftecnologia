@@ -39,6 +39,26 @@ esercizi:
           - {t: "La fertilità del suolo cambia secondo le colture dell'anno prima", ok: true, perche: "È la regola che rende sensata la rotazione. Se la togli, le scelte perdono le conseguenze."}
           - {t: "La partita dura otto anni", ok: false, perche: "Dà il tempo di vedere gli effetti, ma da sola non porta il contenuto."}
           - {t: "Il gioco è ambientato in un'azienda agricola", ok: false, perche: "Quello è il tema. La prova si fa sulla meccanica."}
+  - id: spinta
+    titolo: "Quale spinta pesa di più?"
+    consegna: "Leggi la regola e scegli la categoria di Caillois che pesa di più. Molti giochi ne hanno una seconda: qui conta la principale."
+    opzioni: ["Sfida", "Caso", "Finzione", "Vertigine"]
+    voci:
+      - testo: "Due squadre ricevono lo stesso problema: vince chi lo risolve con meno mosse."
+        giusta: 0
+        perche: "Ci si misura con gli altri e con il problema. È l'agon."
+      - testo: "Si gira una carta: siccità o annata normale. Tocca a tutti allo stesso modo."
+        giusta: 1
+        perche: "La situazione la decide la sorte. È l'alea. La risposta, però, può restare una scelta."
+      - testo: "Per tutta la partita sei il sindaco, e parli come parlerebbe un sindaco."
+        giusta: 2
+        perche: "Si entra in un ruolo e in un mondo. È la mimicry."
+      - testo: "La pista accelera e si capovolge: resisti finché non perdi l'orientamento."
+        giusta: 3
+        perche: "Il piacere sta nel perdere l'equilibrio. È l'ilinx: in classe è rara e può lasciare fuori qualcuno."
+      - testo: "Un cronometro personale: batti il tuo tempo della volta scorsa."
+        giusta: 0
+        perche: "È una sfida anche senza avversari: ci si misura con sé stessi."
 scheda:
   titolo: "Scomposizione e variante"
   intro: "Scomponi il gioco che hai usato in classe. Se non l'hai ancora usato, prendi quello del modulo 1 dopo averlo giocato."
@@ -51,6 +71,10 @@ scheda:
           tipo: spunte
           label: "Profili motivazionali che trovano qualcosa da fare"
           voci: ["Pensatore: capire come funziona", "Pragmatico: fare e vedere il risultato", "Metodico: regole chiare", "Esteta: libertà di esplorare", "Individualista: mettersi alla prova", "Altruista: il bene del gruppo"]
+        - id: spinte
+          tipo: spunte
+          label: "Spinte che pesano nel gioco (categorie di Caillois)"
+          voci: ["Sfida: misurarsi con qualcuno o con un problema", "Caso: vedere che cosa decide la sorte", "Finzione: essere qualcun altro, stare altrove", "Vertigine: velocità, capogiro, spavento"]
     - titolo: "Quale meccanica porta la MC"
       campi:
         - {id: porta, tipo: area, label: "La meccanica che porta la MC, e che cosa succede se la tolgo", obbligatorio: true}

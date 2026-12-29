@@ -23,6 +23,7 @@ Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in in
 
 ## Progettare giochi
 
+- Caillois, R. (1958). *Les jeux et les hommes. Le masque et le vertige*. Gallimard. Ed. it. *I giochi e gli uomini. La maschera e la vertigine*, Bompiani.
 - Hunicke, R., LeBlanc, M., Zubek, R. (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.
 - Resnick, M. (2018). *Come i bambini. Immagina, crea, gioca e condividi*. Erickson.
 
