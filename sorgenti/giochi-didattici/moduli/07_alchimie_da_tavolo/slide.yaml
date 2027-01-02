@@ -1,0 +1,31 @@
+- {tipo: copertina}
+- {tipo: frase, sopra: "La domanda di partenza", titolo: "Che cosa succede tra le persone quando si aggiunge una sola regola?", nota: "In un gioco da tavolo le regole sono in vista: per cambiarle basta una frase."}
+- tipo: tabella
+  titolo: "Dagli elementi alla reazione"
+  colonne: ["Elementi", "Che cosa ci aspettiamo"]
+  righe: [["Riserva comune + votazione", "Il gruppo prova a darsi un limite"], ["Accordi + scelta simultanea", "Promessa e scelta possono non coincidere"], ["Cooperativo + poche parole", "Il problema è farsi capire"], ["Dado + spingi la fortuna", "Fermarsi diventa una decisione"]]
+- tipo: esempio
+  titolo: "Il pozzo del paese"
+  img: il-pozzo.webp
+  voci: ["**Una riserva di tutti:** 5 gettoni a testa.", "**Una scelta nascosta:** ognuno chiede da 0 a 3.", "**La pioggia:** torna metà di quello che resta.", "**Il traguardo:** 12 gettoni a testa in 8 giri."]
+  nota: "Gioco originale, scritto per questo modulo."
+- tipo: tabella
+  titolo: "I conti prima del tavolo"
+  colonne: ["Se tutti…", "Che cosa succede"]
+  righe: [["prendono sempre 3", "Il pozzo si svuota al secondo giro"], ["prendono sempre 1", "Dura 8 giri, ma nessuno arriva a 12"], ["alternano 1 e 2, poi 3 all'ultimo", "Dura 8 giri e ce la fanno tutti"]]
+- {tipo: frase, sopra: "Una cosa alla volta", titolo: "Se aggiungi due regole, non saprai quale ha funzionato.", nota: "Si varia un parametro e si tengono fermi gli altri."}
+- tipo: passi
+  titolo: "L'ipotesi si scrive prima"
+  voci: [["Se aggiungo…", "Una sola regola: la parola, o il voto"], ["Mi aspetto che…", "Un comportamento diverso al tavolo"], ["Lo vedo da…", "Qualcosa che si può contare"]]
+- tipo: confronto
+  titolo: "Un confronto onesto"
+  a: {titolo: "Inganna", voci: ["Tutti prima in silenzio, poi con il voto", "«È durato di più, quindi funziona»"]}
+  b: {titolo: "Aiuta", voci: ["Metà dei tavoli comincia dal voto", "«Tre tavoli su tre: un indizio, da ripetere»"]}
+- tipo: passi
+  titolo: "Il registro"
+  voci: [["Ipotesi", "Scritta prima"], ["Osservazioni", "Giri, persone a 12, frasi sentite"], ["Esito", "Confermata, smentita, non si capisce ancora"], ["Modifica", "Una sola, la prossima"]]
+- tipo: tabella
+  titolo: "La stessa sfida, più strade"
+  colonne: ["Barriera", "Alternativa"]
+  righe: [["Mostrare le dita insieme", "Bigliettini coperti da 0 a 3"], ["Dimezzare in fretta", "I conti alla LIM"], ["Parlare davanti al tavolo", "Una proposta scritta o una carta"]]
+- {tipo: frase, sopra: "Da portare via", titolo: "Qual è la regola più piccola che cambia davvero quello che le persone fanno?", nota: "Non serve la combinazione più ricca. Serve quella che sai spiegare."}

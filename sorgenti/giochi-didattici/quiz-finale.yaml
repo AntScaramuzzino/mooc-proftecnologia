@@ -1,4 +1,4 @@
-soglia: 14
+soglia: 15
 domande:
   - modulo: 1
     testo: "Una partita non ha prodotto la discussione che volevi. Secondo il modello MDA, su che cosa puoi intervenire direttamente?"
@@ -100,3 +100,13 @@ domande:
     opzioni: ["«Un collega lo usa in modo diverso»", "«La domanda 3 è rimasta ferma e nelle note nessuno ha usato le parole della MC»", "«Alcuni studenti si sono annoiati, mi pare»", "«Ne ho trovato uno più nuovo»"]
     corretta: 1
     spiegazione: "Cita due evidenze raccolte in classe e indica dove intervenire."
+  - modulo: 7
+    testo: "Vuoi sapere che cosa fa una regola nuova in un gioco da tavolo. Quale prova scegli?"
+    opzioni: ["Cambio due regole e chiedo se è piaciuto", "Cambio solo quella regola e conto lo stesso segnale nelle due versioni", "Gioco una volta con la regola nuova e decido", "Aggiungo la regola e allungo la partita"]
+    corretta: 1
+    spiegazione: "Una sola modifica e lo stesso segnale: così la differenza si può attribuire alla regola, entro i limiti di poche partite."
+  - modulo: 7
+    testo: "Tutti i tavoli giocano prima la versione vecchia e poi la nuova. Che cosa può ingannarti?"
+    opzioni: ["Il numero di gettoni", "Il fatto che la regola nuova è più lunga", "Il fatto che la seconda volta conoscono già il gioco", "Il fatto che i tavoli sono diversi"]
+    corretta: 2
+    spiegazione: "È l'effetto dell'ordine. Si riduce facendo cominciare metà dei tavoli dalla versione nuova."

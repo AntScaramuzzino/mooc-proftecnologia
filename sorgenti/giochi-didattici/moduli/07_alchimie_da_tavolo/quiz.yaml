@@ -1,0 +1,41 @@
+domande:
+  - testo: "Che cos'è una reazione tra due meccaniche?"
+    opzioni:
+      - "Una terza regola da scrivere nel regolamento"
+      - "Un comportamento che emerge al tavolo quando le due regole si incontrano"
+      - "Il punteggio ottenuto combinando due carte"
+      - "Un errore di bilanciamento"
+    corretta: 1
+    spiegazione: "È una dinamica: nessuna regola la scrive, nasce dall'incontro tra le altre."
+  - testo: "Aggiungi il voto e cambi anche il numero di gettoni. Il pozzo dura di più. Che cosa puoi concludere?"
+    opzioni:
+      - "Che il voto funziona"
+      - "Che servivano più gettoni"
+      - "Che le due modifiche insieme hanno coinciso con una durata maggiore, senza sapere quale conta"
+      - "Che il gioco ora è bilanciato"
+    corretta: 2
+    spiegazione: "Con due modifiche insieme le cause non si separano. La prossima prova ne cambia una sola."
+  - testo: "Perché far cominciare metà dei tavoli dalla versione nuova?"
+    opzioni:
+      - "Per non attribuire alla regola un miglioramento dovuto all'esperienza"
+      - "Per risparmiare tempo"
+      - "Per far vincere più persone"
+      - "Per poter confrontare i singoli studenti"
+    corretta: 0
+    spiegazione: "La seconda partita va spesso meglio perché il gioco è già noto. Con i due ordini questo effetto pesa su entrambe le versioni."
+  - testo: "Quale di queste è un'ipotesi che si può controllare?"
+    opzioni:
+      - "«Con la parola il gioco è più coinvolgente»"
+      - "«Con la parola si impara la sostenibilità»"
+      - "«Con la parola il gruppo si comporta meglio»"
+      - "«Con la parola più persone arrivano a 12 gettoni: le conto alla fine»"
+    corretta: 3
+    spiegazione: "Dice che cosa si conta. Le altre possono essere vere, ma manca il segnale."
+  - testo: "In tre tavoli su tre il voto fa durare di più il pozzo. Che cosa scrivi nel registro?"
+    opzioni:
+      - "Ipotesi dimostrata, si passa ad altro"
+      - "Ipotesi confermata in questa prova, da ripetere: tre tavoli sono pochi"
+      - "Ipotesi smentita, perché i tavoli sono pochi"
+      - "Niente, finché non hai cento partite"
+    corretta: 1
+    spiegazione: "È un buon indizio. Con tre prove su tre l'intervallo al 95% parte dal 44%."
