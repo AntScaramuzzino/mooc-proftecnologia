@@ -16,6 +16,10 @@ Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in in
 - Ubisoft. *Discovery Tour, guide per i docenti*, con durata e contenuto delle visite (in inglese). [ubisoft.com](https://www.ubisoft.com/en-us/game/assassins-creed/discovery-tour).
 - Variety (2018). Articolo sullo studio di M.-A. Éthier, Université de Montréal, sul Discovery Tour (in inglese). [variety.com](https://variety.com/2018/gaming/news/assassins-creed-origins-discovery-tour-effectiveness-1202861325/).
 
+## Risorse comuni
+
+- Ostrom, E., Walker, J., Gardner, R. (1992). *Covenants with and without a Sword: Self-Governance Is Possible*. American Political Science Review, 86(2), 404-417. Consultato il solo abstract.
+
 ## Progettare per tutti
 
 - CAST (2024). *Universal Design for Learning Guidelines version 3.0*. [udlguidelines.cast.org](https://udlguidelines.cast.org).
@@ -25,6 +29,7 @@ Le ricerche e i testi citati nelle dispense. Gli articoli scientifici sono in in
 
 - Bertolo, M., Mariani, I. (2020). *Game design. Gioco e giocare tra teoria e progetto*. Pearson Italia. È citato, con le pagine, nelle sei dispense di approfondimento.
 - Caillois, R. (1958). *Les jeux et les hommes. Le masque et le vertige*. Gallimard. Ed. it. *I giochi e gli uomini. La maschera e la vertigine*, Bompiani.
+- Engelstein, G., Shalev, I. (2022). *Building Blocks of Tabletop Game Design*, 2ª ed. CRC Press. Classificazione delle meccaniche da tavolo, riferimento del modulo 7.
 - Hunicke, R., LeBlanc, M., Zubek, R. (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.
 - Resnick, M. (2018). *Come i bambini. Immagina, crea, gioca e condividi*. Erickson.
 

@@ -1,0 +1,71 @@
+intro: "Allenati a riconoscere che cosa nasce da una regola e che cosa no, poi prepara il tuo esperimento."
+esercizi:
+  - id: reazioni
+    titolo: "Regola o reazione?"
+    consegna: "Una regola è scritta nel foglio. Una reazione nasce tra le persone quando le regole si incontrano."
+    opzioni: ["Regola", "Reazione"]
+    voci:
+      - {testo: "«Al tre ognuno mostra quanti gettoni vuole.»", giusta: 0, perche: "È scritta nel regolamento."}
+      - {testo: "«Prendo 2 perché temo che gli altri prendano 3.»", giusta: 1, perche: "Nessuno l'ha prescritto: nasce dalla riserva comune e dalla scelta nascosta."}
+      - {testo: "«In parità vince il numero più basso.»", giusta: 0, perche: "Dice che cosa fare in un caso preciso."}
+      - {testo: "«Dopo il secondo giro abbiamo cominciato a fare i turni: uno prende 2, l'altro 1.»", giusta: 1, perche: "È una strategia trovata dal gruppo. Il regolamento la permette, non la chiede."}
+      - {testo: "«Le promesse non obbligano nessuno.»", giusta: 0, perche: "È la regola che rende possibile il tradimento. Il tradimento, se arriva, è la reazione."}
+  - id: prova
+    titolo: "Questa prova regge?"
+    consegna: "Tre gruppi raccontano come hanno provato una regola. Scegli il consiglio più utile."
+    voci:
+      - testo: "«Abbiamo aggiunto il voto e due gettoni a testa. Il pozzo è durato 8 giri.»"
+        opzioni:
+          - {t: "«Bene, tenete tutte e due le modifiche.»", ok: false, perche: "Forse una delle due non serve, e non lo saprete."}
+          - {t: "«Rigiocate con il voto e i gettoni di prima: così vedete che cosa fa il voto da solo.»", ok: true, perche: "Una cosa alla volta."}
+          - {t: "«Aggiungete anche la parola e vedete se migliora ancora.»", ok: false, perche: "Con tre modifiche insieme le cause si confondono di più."}
+      - testo: "«Prima abbiamo giocato in silenzio, poi con la parola. Con la parola è andata meglio.»"
+        opzioni:
+          - {t: "«Un altro tavolo provi al contrario: prima la parola, poi il silenzio.»", ok: true, perche: "Così l'esperienza non pesa sempre sulla stessa versione."}
+          - {t: "«Allora la parola funziona.»", ok: false, perche: "La seconda partita potrebbe essere andata meglio solo perché conoscevate il gioco."}
+          - {t: "«Una partita non dice nulla, lasciate perdere.»", ok: false, perche: "È un indizio. Serve una prova costruita meglio, non rinunciare."}
+      - testo: "«La nostra ipotesi era che il gioco sarebbe stato più divertente. È confermata.»"
+        opzioni:
+          - {t: "«Chiedete un voto da 1 a 10 a ognuno, con nome e cognome.»", ok: false, perche: "I nomi non servono. E resta da decidere quale comportamento vi interessa."}
+          - {t: "«Decidete prima da che cosa lo vedrete: per esempio, quanti tavoli chiedono un'altra partita.»", ok: true, perche: "Un segnale che si può osservare trasforma un'impressione in un'ipotesi."}
+          - {t: "«Il divertimento non conta.»", ok: false, perche: "Conta, ma va osservato."}
+scheda:
+  titolo: "Il mio esperimento da tavolo"
+  intro: "Usa «Il pozzo del paese» o un gioco che conosci bene. Cambia una cosa sola. Se non hai ancora giocato, compila le prime due parti e torna dopo la prova."
+  sezioni:
+    - titolo: "Il gioco di partenza"
+      campi:
+        - {id: gioco, tipo: text, label: "Gioco da tavolo", obbligatorio: true}
+        - {id: elementi, tipo: area, label: "Da tre a cinque elementi che lo compongono", righe: 2, obbligatorio: true, aiuto: "Se ti serve un elenco, apri la Chimica dei giochi da tavolo."}
+        - {id: reazione, tipo: area, label: "La reazione principale: quali due elementi si incontrano, e che cosa fanno fare alle persone", righe: 2, obbligatorio: true}
+    - titolo: "L'ipotesi"
+      campi:
+        - {id: regola, tipo: area, label: "La regola che aggiungo, in una frase", righe: 2, obbligatorio: true}
+        - {id: ipotesi, tipo: area, label: "Se aggiungo… mi aspetto che… lo vedo da…", obbligatorio: true}
+        - id: una
+          tipo: radio
+          label: "Quante cose ho cambiato rispetto alla versione di partenza?"
+          obbligatorio: true
+          opzioni:
+            - {t: "Una sola", ok: true, msg: "Saprai a che cosa attribuire la differenza."}
+            - {t: "Due o più", ok: false, msg: "Scegline una e rimanda le altre alla prova successiva."}
+    - titolo: "La prova"
+      campi:
+        - {id: prove, tipo: tabella, label: "Partite, in ordine", righe: 4, colonne: [{t: "Tavolo e versione", larga: true}, {t: "Che cosa ho contato"}, {t: "Che cosa ho visto, senza nomi", larga: true}]}
+        - {id: barriera, tipo: area, label: "Una barriera che ho tolto, e come", righe: 2}
+    - titolo: "L'esito"
+      campi:
+        - id: esito
+          tipo: radio
+          label: "L'ipotesi è:"
+          opzioni:
+            - {t: "Confermata in questa prova", ok: true, msg: "Scrivi quante partite l'hanno mostrata e che cosa resta da ripetere."}
+            - {t: "Smentita", ok: true, msg: "È un buon risultato: adesso sai una cosa in più sul tuo gioco."}
+            - {t: "Non si capisce ancora", ok: true, msg: "Indica che cosa è mancato: partite, ordine dei tavoli o un segnale più chiaro."}
+        - {id: prossima, tipo: area, label: "La prossima modifica, una sola", righe: 2}
+  criteri:
+    - "Ho cambiato una regola sola"
+    - "L'ipotesi dice che cosa contare"
+    - "Ho scritto l'ipotesi prima di giocare"
+    - "La conclusione dichiara quante partite ho visto"
+    - "Nessun nome di studente"

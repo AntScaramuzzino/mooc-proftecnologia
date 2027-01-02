@@ -178,4 +178,4 @@ chi decide: tenere, rivedere o ritirare, e sa spiegare perché.
     3. Si scrivono conclusioni sostenute: niente generalizzazioni, confronti senza gruppo di
        confronto o frasi su singoli studenti.
     4. Tenere, rivedere o ritirare: sempre con una motivazione basata sulle evidenze.
-    5. Il corso si chiude con il portfolio e continua con tre verifiche personali a 30, 60 e 90 giorni.
+    5. Il lavoro si raccoglie nel portfolio e continua con tre verifiche personali a 30, 60 e 90 giorni.

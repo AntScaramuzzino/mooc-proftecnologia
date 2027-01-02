@@ -4,9 +4,9 @@ A docenti di Tecnologia della secondaria di primo grado. Non serve saper program
 
 ## Come si studia
 
-Ogni modulo ha le stesse parti: obiettivi, slide, dispensa, esercizi, una scheda da compilare, quiz, flashcard e risorse in PDF. Quando hai completato i sei moduli si apre il [quiz finale](quiz-finale.md). Il lavoro in classe è a parte, ed è facoltativo: per ogni attività c'è un'alternativa con i colleghi.
+Ogni modulo ha le stesse parti: obiettivi, slide, dispensa, esercizi, una scheda da compilare, quiz, flashcard e risorse in PDF. Quando hai completato i sette moduli si apre il [quiz finale](quiz-finale.md). Il lavoro in classe è a parte, ed è facoltativo: per ogni attività c'è un'alternativa con i colleghi.
 
-Consigliamo l'ordine dal modulo 1 al 6, perché le schede si appoggiano alle precedenti. I moduli sono tutti aperti: puoi cominciare da quello che ti serve.
+Consigliamo l'ordine dal modulo 1 al 6, perché le schede si appoggiano alle precedenti. Il modulo 7, sui giochi da tavolo, si può fare anche subito dopo il 4. I moduli sono tutti aperti: puoi cominciare da quello che ti serve.
 
 ## Corso online e corso in presenza
 

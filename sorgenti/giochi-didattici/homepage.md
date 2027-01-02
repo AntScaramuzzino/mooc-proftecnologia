@@ -2,7 +2,7 @@
 
 Il corso accompagna i docenti di Tecnologia della secondaria di primo grado nell'uso del **gioco come strumento didattico**: sceglierlo, condurlo, smontarlo, progettarlo, farlo progettare e capire se è servito.
 
-Ogni modulo parte da una domanda della pratica in classe e finisce con un documento che puoi usare: una scheda di scelta, un piano di regia, una variante, un brief, una griglia, una decisione. Le sei schede formano il tuo [portfolio](portfolio.md).
+Ogni modulo parte da una domanda della pratica in classe e finisce con un documento che puoi usare: una scheda di scelta, un piano di regia, una variante, un brief, una griglia, una decisione, un esperimento da tavolo. Le sette schede formano il tuo [portfolio](portfolio.md).
 
 ## Origine
 

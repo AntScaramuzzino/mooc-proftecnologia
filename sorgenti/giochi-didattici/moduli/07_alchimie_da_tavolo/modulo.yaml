@@ -1,0 +1,18 @@
+titolo: "Modulo 7 — Giochi da tavolo e alchimie di meccaniche"
+sommario: "Smontare un gioco da tavolo, aggiungere una sola meccanica e controllare con una prova che cosa cambia al tavolo."
+durata_minuti: 110
+figura: {file: il-pozzo.webp, alt: "Illustrazione del gioco Il pozzo del paese: un pozzo con i gettoni dell'acqua e quattro carte con le scelte 1, 3, 2 e 1"}
+obiettivi:
+  - "Scomporre un gioco da tavolo nei suoi elementi e riconoscere la reazione principale"
+  - "Aggiungere un solo elemento a un gioco e scrivere un'ipotesi che si può controllare"
+  - "Confrontare due versioni senza attribuire alla regola ciò che dipende dall'esperienza"
+  - "Registrare ipotesi, osservazioni ed esito, e decidere la modifica successiva"
+in_classe: "Gioca «Il pozzo del paese» in due versioni con una classe seconda che ha studiato il ciclo dell'acqua: metà dei tavoli comincia dal silenzio, metà dal voto. Se non puoi, provalo con tre o quattro colleghi."
+risorse:
+  - {nome: "Il pozzo del paese: regole e registro per i tavoli (PDF)", url: "https://play.proftecnologia.it/giochi/corso/materiali-ragazzi/gioco-il-pozzo-del-paese.pdf"}
+  - {nome: "Kit di conduzione del modulo: scaletta, barriere, registro della classe (PDF)", url: "https://play.proftecnologia.it/giochi/corso/materiali-insegnanti/modulo-giochi-da-tavolo.pdf"}
+  - {nome: "Chimica dei giochi da tavolo", url: "https://play.proftecnologia.it/chimica-dei-giochi-da-tavolo"}
+  - {nome: "Alchimia da tavolo: combina le meccaniche", url: "https://play.proftecnologia.it/alchimia-da-tavolo?el=Bc-Ss"}
+  - {nome: "Laboratorio del bilanciamento", url: "https://play.proftecnologia.it/laboratorio-bilanciamento"}
+  - {nome: "Corso ragazzi: lo stesso modulo per gli studenti", url: "https://play.proftecnologia.it/corso/ragazzi#modulo-extra"}
+prompt: "Questo è un gioco da tavolo e la regola che voglio aggiungere: [incolla regole e modifica]. La mia ipotesi è: [se aggiungo… mi aspetto… lo vedo da…]. Comportati da collega critico: dimmi se l'ipotesi si può controllare contando qualcosa, quali altre cause potrebbero spiegare il risultato e quale strategia furba potrebbe rompere il gioco. Non scrivere regole nuove al posto mio."
